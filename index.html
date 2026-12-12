@@ -1,0 +1,1048 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>อนาคตไทย 50 ปี : คาดการณ์ประชากรไทย คนรุ่นเปลี่ยน</title>
+<meta name="claude:search" content="หน้าภาพฉายประชากรไทยแบบโต้ตอบ พ.ศ. 2569–2619 จากโครงสร้างอายุรายปีและเพศ ทุกกราฟมีแถบเลื่อนปีและปุ่มเล่นทีละปี แสดงประชากรรวม อัตราเพิ่ม สัดส่วนวัย ปิรามิดแบ่งสีตามเจเนอเรชัน และปีที่ Gen Z กับรุ่นถัดไปเกินครึ่งของคนอายุ 18 ปีขึ้นไป ท้ายหน้ามีแผนที่ 77 จังหวัดที่เปลี่ยนสีเมื่อแต่ละจังหวัดเกินครึ่ง ปรับอัตราเจริญพันธุ์ อายุขัย และการย้ายถิ่นได้">
+<style>
+@font-face{font-family:'Sukhumvit Set';src:url(fonts/SukhumvitSet-Thin.ttf) format('truetype');font-weight:100 299;font-display:swap}
+@font-face{font-family:'Sukhumvit Set';src:url(fonts/SukhumvitSet-Light.ttf) format('truetype');font-weight:300;font-display:swap}
+@font-face{font-family:'Sukhumvit Set';src:url(fonts/SukhumvitSet-Text.ttf) format('truetype');font-weight:400;font-display:swap}
+@font-face{font-family:'Sukhumvit Set';src:url(fonts/SukhumvitSet-Medium.ttf) format('truetype');font-weight:500;font-display:swap}
+@font-face{font-family:'Sukhumvit Set';src:url(fonts/SukhumvitSet-SemiBold.ttf) format('truetype');font-weight:600;font-display:swap}
+@font-face{font-family:'Sukhumvit Set';src:url(fonts/SukhumvitSet-Bold.ttf) format('truetype');font-weight:700 900;font-display:swap}
+@font-face{font-family:'Khana Ratsadon';src:url(fonts/KhanaRatsadon-Regular.otf) format('opentype');font-weight:400;font-display:swap}
+/* Plan: flat civic-data look. White page, black ink, mint for tags/highlights, lilac for small labels, ultraviolet blue for the data you are editing. Sukhumvit Set body, Khana Ratsadon title. Single light theme by choice. */
+:root{
+  color-scheme:light;
+  --bg:#ffffff;--surface:#ffffff;--ink:#000000;--ink2:#5c5c68;--grid:#e8e8ec;--axis:#373746;--ring:#373746;
+  --mint:#A5EBD7;--lilac:#9B8CCD;--uv:#3A0FE0;--ink3:#373746;
+  --s1:#3A0FE0;--s2:#f47230;--s3:#00b894;--s5:#ee7fac;--s7:#6a4ce2;--band:rgba(58,15,224,.12);--good:#006c10;--bad:#b3261e;
+  --g0:#d9cfc4;--g1:#f9a27f;--g2:#a8e6c4;--g3:#c5a8f0;--g4:#fdd878;--g5:#f9b6d7;--g6:#b5c3f5;--g7:#d6e6a8;
+  --mlo:#e0f5f2;--mhi:#0b7f86;--mx:#000000;
+  --font:'Sukhumvit Set',system-ui,-apple-system,'Segoe UI',sans-serif;
+  --display:'Sukhumvit Set',system-ui,-apple-system,'Segoe UI',sans-serif;--title:'Khana Ratsadon','Sukhumvit Set',system-ui,sans-serif;
+}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font-family:var(--font);font-size:15px;line-height:1.6}
+.wrap{max-width:1080px;margin:0 auto;padding:20px 16px 48px;display:flex;flex-direction:column;gap:16px}
+h1{font-size:26px;line-height:1.3;margin:0;font-weight:700;text-wrap:balance}
+h2{font-size:16px;line-height:1.4;margin:0;font-weight:600;text-wrap:balance}
+.sub{margin:4px 0 0;color:var(--ink2);max-width:70ch}
+.card{background:var(--surface);border:1px solid var(--ring);border-radius:12px;padding:16px}
+.note{font-size:13px;color:var(--ink2);margin:0}
+
+.c4g.solo{grid-template-columns:auto minmax(0,1fr);grid-template-rows:auto auto 1fr auto;column-gap:56px;row-gap:0;height:auto}
+.c4g.solo .c4l{display:contents}
+.c4g.solo .chead{grid-column:1/span 2;grid-row:1}.c4g.solo .c4sub{grid-column:1/span 2;grid-row:2;margin-bottom:22px}.c4g.solo .stt{grid-column:1;grid-row:3;align-self:start}
+.c4g.solo .ft4{grid-column:2;grid-row:3;align-self:start;margin-top:34px}
+.c4g.solo .ft4 .ft{padding:22px 22px}
+.c4g.solo .ft4 b{font-size:40px}
+.c4g.solo .ft4 .ft .l{font-size:17px}
+.c4g.solo .src{grid-column:1 / span 2;grid-row:4;margin-top:18px}
+.c4g.solo .stt td{width:220px;min-width:220px;height:66px;font-size:36px}
+.k6g{display:grid;grid-template-columns:372px minmax(0,1fr);gap:36px;height:100%}
+.k6img{margin:0;display:flex;flex-direction:column;gap:6px;min-height:0;height:100%}
+.k6img img{width:100%;flex:1;min-height:0;object-fit:contain;object-position:top}
+.k6img figcaption{font-size:11px;line-height:1.45;color:var(--ink2)}
+.k6r{display:flex;flex-direction:column;min-height:0}
+.k6kp{display:grid;grid-template-columns:repeat(3,1fr);border-left:1px solid var(--ring)}
+.k6kp .ft{margin:0;border-left:0;padding:8px 14px}
+.k6kp .ft b{font-size:30px}
+.k6kp .ft.hl{background:var(--uv);border-color:var(--uv)}
+.k6kp .ft.hl .l,.k6kp .ft.hl b,.k6kp .ft.hl small{color:#fff}
+.k6mid{display:grid;grid-template-columns:440px minmax(0,1fr);gap:24px;margin-top:12px}
+.k6lg{display:flex;gap:16px;font-size:13px;color:var(--ink3)}
+.k6lg i{display:inline-block;width:11px;height:11px;margin-right:5px;vertical-align:-1px}
+.k6cap{font-size:13px;font-weight:600;margin:4px 0 2px;color:var(--ink3)}
+.pbar{width:440px;height:250px;display:block}
+.pbar g:hover rect[fill="#c9c6db"]{fill:#aaa6c4}
+.k6t{width:100%!important;min-width:0!important;table-layout:fixed;border-collapse:collapse;font-size:13.5px}
+.k6t td{white-space:normal!important}
+.k6t td{padding:4px 6px;border-bottom:1px solid var(--grid)}
+.k6t td:last-child{text-align:right;font-weight:600;font-variant-numeric:tabular-nums;width:40px}
+.k6t tr.hl td{background:var(--uv);color:#fff;font-weight:700}
+.k6t tr.tot td{border-top:2px solid var(--ink);border-bottom:0;font-weight:700}
+.k6nm{margin-top:8px;font-size:12.5px;line-height:1.55}
+.k6nm b{font-size:14px;color:var(--uv)}
+.k6nm p{margin:2px 0 0;color:var(--ink3)}
+</style>
+</head>
+<body>
+
+
+
+
+<style>
+.controls{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px 20px;align-items:end}
+.field{display:flex;flex-direction:column;gap:4px;min-width:0}
+@media (min-width:640px){.field.wide{grid-column:span 2}}
+.field label,.field .lab{font-size:13px;color:var(--ink2);display:flex;justify-content:space-between;gap:8px}
+.field output{color:var(--ink);font-weight:600;font-variant-numeric:tabular-nums}
+select,button{font:inherit;color:var(--ink)}
+select{width:100%;padding:8px 10px;border-radius:8px;border:1px solid var(--axis);background:var(--surface)}
+input[type=range]{width:100%;accent-color:var(--s1);margin:6px 0}
+.seg{display:flex;flex-wrap:wrap;gap:6px}
+.seg button{padding:6px 12px;border-radius:999px;border:1px solid var(--axis);background:var(--surface);cursor:pointer;font-size:13px}
+.seg button[aria-pressed=true]{background:var(--s1);border-color:var(--s1);color:#fff}
+.seg button:hover{border-color:var(--s1)}
+:focus-visible{outline:2px solid var(--s1);outline-offset:2px}
+.hint{font-size:12px;color:var(--ink2)}
+.ast{color:var(--bad);font-weight:700;margin:0 2px}
+.fn{grid-column:1/-1;margin:0}
+</style>
+
+
+<style>
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px}
+.kpi{background:var(--surface);border:1px solid var(--ring);border-radius:12px;padding:12px 14px;min-width:0}
+.kpi .l{font-size:13px;color:var(--ink2)}
+.kpi .v{font-size:26px;font-weight:600;line-height:1.25;font-variant-numeric:tabular-nums}
+.kpi .d{font-size:13px;color:var(--ink2)}
+</style>
+<style>.yearbar{position:sticky;top:0;z-index:5;padding:10px 16px}</style>
+
+
+
+<style>
+.chead{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 16px;align-items:baseline;margin-bottom:6px}
+.legend{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:13px;color:var(--ink2)}
+.legend i{display:inline-block;width:14px;height:0;border-top:2px solid;vertical-align:middle;margin-right:6px}
+.legend i.box{height:10px;border:0;width:12px;border-radius:2px}
+.chart{position:relative;width:100%;touch-action:pan-y}
+.chart svg{display:block;width:100%;height:auto;overflow:visible}
+.chart text{fill:var(--ink2);font-size:12px;font-family:var(--font)}
+.chart .gl{stroke:var(--grid);stroke-width:1}
+.chart .ax{stroke:var(--axis);stroke-width:1}
+.chart .ref{stroke:var(--ink2);stroke-width:1.5;stroke-dasharray:6 4}
+.chart .cross{stroke:var(--ink2);stroke-width:1;opacity:.6}
+.chart:focus-visible{outline:2px solid var(--s1);outline-offset:4px;border-radius:6px}
+.tip{position:absolute;pointer-events:none;background:var(--surface);border:1px solid var(--axis);border-radius:8px;padding:8px 10px;font-size:13px;line-height:1.5;box-shadow:0 4px 14px rgba(0,0,0,.14);z-index:3;min-width:150px;max-width:260px;display:none}
+.tip .t{font-weight:600;margin-bottom:2px}
+.tip .r{display:flex;justify-content:space-between;gap:14px;align-items:baseline}
+.tip .r b{font-variant-numeric:tabular-nums;font-weight:600}
+.tip .r span{color:var(--ink2)}
+.tip .k{display:inline-block;width:12px;border-top:2px solid;margin-right:6px;vertical-align:middle}
+.headline{margin:0 0 4px;font-size:15px}
+</style>
+
+
+
+
+
+
+
+
+
+
+<style>
+details.tbl summary{cursor:pointer;font-weight:600}
+.tw{overflow-x:auto;margin-top:10px}
+table{border-collapse:collapse;width:100%;font-size:13px;font-variant-numeric:tabular-nums;min-width:720px}
+th,td{padding:6px 10px;text-align:right;border-bottom:1px solid var(--grid);white-space:nowrap}
+th:first-child,td:first-child{text-align:left}
+th{color:var(--ink2);font-weight:500}
+.btn{margin-top:10px;padding:7px 14px;border-radius:8px;border:1px solid var(--axis);background:var(--surface);cursor:pointer}
+</style>
+
+
+
+<style>
+.ycw{display:flex;flex-direction:column;gap:6px;margin:2px 0 8px}
+.ycw .field{max-width:480px}
+.ro{display:flex;flex-wrap:wrap;gap:4px 18px;font-size:13px;color:var(--ink2)}
+.ro b{color:var(--ink);font-variant-numeric:tabular-nums;font-weight:600}
+.mapgrid{display:grid;grid-template-columns:1fr;gap:16px}
+@media (min-width:820px){.mapgrid{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+.mapbox{position:relative}
+.mapbox svg{display:block;width:100%;height:auto;max-height:78vh}
+.prov{stroke:var(--surface);stroke-width:.7;cursor:pointer}
+.prov:hover,.prov.on{stroke:var(--ink);stroke-width:1.6}
+.mcount .v{font-size:44px;font-weight:700;line-height:1.1;font-variant-numeric:tabular-nums}
+.mleg{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;font-size:13px;color:var(--ink2);margin-top:8px}
+.mramp{width:150px;height:12px;border-radius:3px;background:linear-gradient(90deg,var(--mlo),var(--mhi))}
+.mrl{display:flex;justify-content:space-between;font-size:12px;width:150px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.chip{font-size:13px;padding:2px 10px;border-radius:999px;background:var(--mx);color:#0b0b0b}
+</style>
+
+
+<style>
+.refs{display:flex;flex-direction:column;gap:10px}
+.refs p{margin:0;padding-left:2em;text-indent:-2em;font-size:14px;line-height:1.7;overflow-wrap:anywhere}
+</style>
+
+
+
+<style>
+#tbl{min-width:900px}
+#tbl td{border-bottom:2px solid var(--surface);border-right:2px solid var(--surface)}
+#tbl th{font-size:12px;line-height:1.3;white-space:normal;vertical-align:bottom;border-bottom:3px solid var(--ink)}
+#tbl td:first-child{font-weight:700;background:none}
+#tbl td.gz{font-weight:700}
+.tleg{display:flex;flex-wrap:wrap;align-items:center;gap:8px;font-size:12px;color:var(--ink2);margin-top:8px}
+.tleg .ramp{display:inline-block;width:120px;height:12px;background:linear-gradient(90deg,#f4f1fd,#3A0FE0)}
+.tleg .sw{display:inline-block;width:14px;height:14px;margin-left:12px}
+.tleg .sw.k{background:#000}
+</style>
+
+
+<style>
+/* ---------- flat civic look: overrides on top of the section styles above ---------- */
+body{font-size:16px;line-height:1.5}
+.wrap{max-width:1120px;padding:0 24px 64px;gap:0}
+header{padding:56px 0 40px;border-bottom:4px solid var(--ink)}
+header h1{font-family:var(--title);font-weight:400;font-synthesis:none;font-size:clamp(40px,7vw,92px);line-height:1.08;letter-spacing:-.01em;text-wrap:balance}
+header .h1a{color:var(--ink)}
+header .hn{font-family:var(--title);font-weight:400;font-synthesis:none;font-size:1.4em;line-height:.8}
+header .h1b{color:var(--uv);font-weight:400}
+header .h1c{background:linear-gradient(transparent 22%,var(--mint) 22%,var(--mint) 92%,transparent 92%);padding:0 .08em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+header .note{margin-top:20px!important;font-size:14px}
+a{color:var(--ink3)}
+.note{color:var(--ink2)}
+.card,.kpi{border-radius:0!important;box-shadow:none!important}
+.card{border:0;border-top:1px solid var(--ring);padding:32px 0 36px;background:transparent}
+section.card:first-of-type{border-top:0}
+.chead{margin-bottom:12px;align-items:flex-end}
+h2{font-family:var(--display);font-weight:700;font-size:26px;line-height:1.25;color:var(--ink)}
+.chead h2,.refs h2,#mapsec h2:first-child{display:inline-block;border-top:4px solid var(--ink3);padding-top:8px}
+.legend{font-size:14px;color:var(--ink3)}
+.legend i.box{border-radius:0}
+.headline{font-family:var(--display);font-size:20px;line-height:1.5;font-weight:400;margin:4px 0 12px}
+.field label,.field .lab{font-size:14px;color:var(--ink3)}
+select{border-radius:0;border:1px solid var(--ink3);padding:9px 10px}
+input[type=range]{accent-color:var(--ink)}
+.seg button{border-radius:0;border:.8px solid var(--mint);background:transparent;font-size:14px;padding:6px 12px}
+.seg button:hover{border-color:var(--ink)}
+.seg button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}
+.play{border-radius:0!important;background:var(--ink)!important;width:44px;height:44px}
+.chk input{accent-color:var(--ink)}
+:focus-visible{outline:2px solid var(--uv);outline-offset:2px}
+.kpis{gap:0;border-top:1px solid var(--ring);border-left:1px solid var(--ring);margin:0}
+.kpi{border:0;border-right:1px solid var(--ring);border-bottom:1px solid var(--ring);background:#fff;padding:16px 18px}
+.kpi .l{font-size:14px;color:var(--ink3)}
+.kpi .v{font-family:var(--display);font-weight:700;font-size:26px;line-height:1.2}
+.kpi:first-child{background:var(--mint)}
+.dec div,.dec2 div{border-radius:0!important;border:1px solid var(--ring)!important}
+.agebar{border-radius:0}
+.tip{border-radius:0;box-shadow:none;border:1px solid var(--ink)}
+.btn{border-radius:0!important;background:var(--ink)!important;color:#fff!important;border:0!important;padding:10px 22px!important}
+.chip{border-radius:0!important;background:var(--ink)!important;color:#fff!important;padding:2px 8px}
+.mramp{border-radius:0}
+.majinfo{border-left:4px solid var(--mint)}
+details summary{font-family:var(--display);font-weight:700;font-size:18px}
+table th{color:var(--ink3);font-weight:700}
+.refs p{font-size:15px}
+.refs h2,#mapsec h2{align-self:flex-start}
+.mcount .v{font-family:var(--display);font-weight:700}
+#mBigY{font-family:var(--display);font-weight:700!important}
+</style>
+
+
+<div id="deck">
+<div class="frame s-k1"><div class="slide dk"><div class="sin"><img class="bg" src="img/protest-night.jpg" alt="ผู้ชุมนุมยามค่ำคืน ผู้หญิงชูป้ายข้อความ ระบอบสีน้ำเงินออกไป">
+<p class="evt">MATICHON ONLY FANCLUB: ไฮปาร์คประเทศไทย 2027</p>
+<div class="c1t"><h2 class="ktitle">เสียงคนรุ่นใหม่<br><span>ยังมีที่ยืนไหม?</span></h2><p class="byl">สิรภพ พุ่มพึ่งพุทธ</p></div><p class="pcred">ภาพโดย : กันต์ แสงทอง</p></div></div></div>
+<div class="frame s-k2"><div class="slide dk"><div class="sin"><img class="bg" src="img/protest-stage.jpg" alt="ผู้ปราศรัยในเสื้อดำยืนหันหลัง หันหน้าเข้าหาผู้ชุมนุมจำนวนมาก">
+<blockquote class="bq"><span class="qm">“</span>ให้มันจบที่รุ่นเรา<span class="qm">”</span></blockquote><p class="pcred">ภาพโดย : กันต์ แสงทอง</p></div></div></div>
+<div class="frame s-tl"><div class="slide"><div class="sin"><section class="card"><div class="chead"><h2>ปี 2563: การชุมนุมรายวันและเหตุการณ์สำคัญ</h2></div>
+<p class="headline">การชุมนุมเพิ่มขึ้นชัดตั้งแต่กลางปี ข้อเรียกร้องปฏิรูปสถาบัน (สีฟ้า) เริ่มปรากฏตั้งแต่เดือนสิงหาคม และพุ่งสูงสุดช่วงตุลาคม–พฤศจิกายน</p>
+<div class="tlg"><figure class="tlimg"><img src="img/timeline-2020.png" alt="กราฟจำนวนการชุมนุมรายวัน ค.ศ. 2020 แบ่งตามข้อเรียกร้องทางสังคมและข้อเรียกร้องปฏิรูปสถาบัน พร้อมป้ายเหตุการณ์สำคัญ"><figcaption>สถิติการชุมนุมแบ่งตามข้อเรียกร้อง ค.ศ. 2020 · แดง: ข้อเรียกร้องทางสังคม · ฟ้า: ข้อเรียกร้องปฏิรูปสถาบัน · เทา: รวมทุกการชุมนุม</figcaption></figure>
+<ol class="evl"><li><b>ม.ค. 2563</b><span>วิ่งไล่ลุง</span></li><li><b>ก.พ.</b><span>ศาลรัฐธรรมนูญยุบพรรคอนาคตใหม่ ตามด้วยแฟลชม็อบนักศึกษาทั่วประเทศ</span></li><li><b>มี.ค.–พ.ค.</b><span>รัฐบาลประกาศ พ.ร.ก.ฉุกเฉิน การชุมนุมเว้นว่างช่วงโควิด-19</span></li><li><b>10 ส.ค.</b><span>ชุมนุมที่ มธ. รังสิต ประกาศข้อเรียกร้อง 10 ข้อ ปฏิรูปสถาบัน</span></li><li><b>14–15 ต.ค.</b><span>ชุมนุมที่ทำเนียบรัฐบาล ประกาศ พ.ร.ก.ฉุกเฉินร้ายแรง สลายการชุมนุม</span></li><li><b>17 พ.ย.</b><span>ชุมนุมหน้ารัฐสภาเรื่องร่างรัฐธรรมนูญฉบับประชาชน ถูกสลายอย่างรุนแรง</span></li><li><b>ปลาย พ.ย.</b><span>นายกรัฐมนตรีประกาศใช้กฎหมายทุกมาตรา รวมถึง ม.112</span></li></ol></div></section></div><div class="sfoot"><span>เสียงคนรุ่นใหม่ ยังมีที่ยืนไหม? · สิรภพ พุ่มพึ่งพุทธ</span></div></div></div>
+<div class="frame s-k4"><div class="slide"><div class="sin"><div class="c4g solo">
+<section class="c4l"><div class="chead"><h2>สถิติการชุมนุม</h2></div><p class="c4sub">ตั้งแต่กรกฎาคม 2563 – ปี 2566</p>
+<table class="stt"><thead><tr><th>ปี</th><th>จำนวนการชุมนุม</th><th>จำนวนสลายการชุมนุม</th></tr></thead><tbody><tr><th>2563</th><td class="a">799</td><td class="b">7</td></tr><tr><th>2564</th><td class="a">1,516</td><td class="b">60</td></tr><tr><th>2565</th><td class="a">753</td><td class="b">7</td></tr><tr><th>2566</th><td class="a">514</td><td class="b">–</td></tr></tbody></table>
+<div class="ft4"><div class="ft"><span class="l">ใช้แก๊สน้ำตา</span><span class="q">ไม่ต่ำกว่า&nbsp;</span><b>13 <small>ครั้ง</small></b></div><div class="ft"><span class="l">ใช้รถฉีดน้ำแรงดันสูง</span><span class="q">ไม่ต่ำกว่า&nbsp;</span><b>15 <small>ครั้ง</small></b></div><div class="ft"><span class="l">ฉีดน้ำผสมสารเคมี</span><span class="q">&nbsp;</span><b>5 <small>ครั้ง</small></b></div><div class="ft"><span class="l">ใช้กระสุนยาง</span><span class="q">ไม่ต่ำกว่า&nbsp;</span><b>29 <small>ครั้ง</small></b></div></div>
+<p class="note src">ที่มา: Mob Data Thailand (https://www.mobdatathailand.org/)</p></section>
+
+</div></div><div class="sfoot"><span>เสียงคนรุ่นใหม่ ยังมีที่ยืนไหม? · สิรภพ พุ่มพึ่งพุทธ</span></div></div></div>
+<div class="frame s-k6"><div class="slide"><div class="sin"><div class="k6g">
+<figure class="k6img"><img src="img/tlhr-prisoners-2569-11-30.jpg" alt="ภาพสรุปสถานการณ์ผู้ต้องขังคดีการเมือง 51 ราย ข้อมูลวันที่ 30 พ.ย. 2569 ของศูนย์ทนายความเพื่อสิทธิมนุษยชน แบ่งเป็นระหว่างพิจารณาคดีและคดีสิ้นสุด พร้อมภาพและชื่อผู้ต้องขังแต่ละคน">
+<figcaption>ผู้ต้องขังคดีการเมือง 51 ราย ข้อมูล ณ 30 พ.ย. 2569<br>ภาพ: ศูนย์ทนายความเพื่อสิทธิมนุษยชน (TLHR) · tlhr2014.com/archives/80978</figcaption></figure>
+<section class="k6r"><div class="chead"><h2>ผู้ต้องขังคดีการเมือง</h2></div>
+<p class="c4sub" style="margin-bottom:12px">ฐานข้อมูล Freedom Bridge มี 73 คน ยังถูกคุมขัง 26 คน <span style="color:var(--ink2);font-size:14px">(ข้อมูล ณ 12 ธ.ค. 2569)</span></p>
+<div class="k6kp"><div class="ft"><span class="l">ผู้ต้องขังทั้งหมดในฐานข้อมูล</span><b>73 <small>คน</small></b></div><div class="ft"><span class="l">ปีแรกที่มีผู้ถูกคุมขัง</span><b>2558 <small>(ค.ศ. 2015)</small></b></div><div class="ft hl"><span class="l">ยังถูกคุมขังอยู่ในปัจจุบัน</span><b>26 <small>คน</small></b></div></div>
+<div class="k6mid"><div><div class="k6lg"><span><i style="background:var(--uv)"></i>ยังถูกคุมขัง</span><span><i style="background:#c9c6db"></i>ออกจากเรือนจำหรือสถานะอื่น</span></div><p class="k6cap">จำนวนคนแยกตามปีที่ถูกคุมขัง (พ.ศ.)</p><svg class="pbar" viewBox="0 0 440 250" role="img" aria-label="จำนวนผู้ต้องขังคดีการเมืองแยกตามปีที่ถูกคุมขัง พ.ศ. 2558 ถึง 2568"><line x1="0" x2="440" y1="200" y2="200" stroke="#373746" stroke-width="1"/><g><title>พ.ศ. 2558: ทั้งหมด 6 คน · ยังถูกคุมขัง 2 คน · ออกแล้ว/สถานะอื่น 4 คน</title><rect x="9.4" y="164.0" width="44" height="22.0" fill="#c9c6db"/><rect x="9.4" y="188.0" width="44" height="12.0" fill="var(--uv)"/><rect x="0.0" y="0" width="62.9" height="250" fill="transparent"/><text x="31.4" y="158.0" text-anchor="middle" font-size="15" font-weight="700" fill="#000">6</text><text x="31.4" y="219" text-anchor="middle" font-size="14" fill="#000">2558</text><text x="31.4" y="238" text-anchor="middle" font-size="12.5" fill="var(--uv)" font-weight="600">ขังอยู่ 2</text></g><g><title>พ.ศ. 2563: ทั้งหมด 1 คน · ยังถูกคุมขัง 1 คน · ออกแล้ว/สถานะอื่น 0 คน</title><rect x="72.3" y="194.0" width="44" height="6.0" fill="var(--uv)"/><rect x="62.9" y="0" width="62.9" height="250" fill="transparent"/><text x="94.3" y="188.0" text-anchor="middle" font-size="15" font-weight="700" fill="#000">1</text><text x="94.3" y="219" text-anchor="middle" font-size="14" fill="#000">2563</text><text x="94.3" y="238" text-anchor="middle" font-size="12.5" fill="var(--uv)" font-weight="600">ขังอยู่ 1</text></g><g><title>พ.ศ. 2564: ทั้งหมด 1 คน · ยังถูกคุมขัง 0 คน · ออกแล้ว/สถานะอื่น 1 คน</title><rect x="135.1" y="194.0" width="44" height="6.0" fill="#c9c6db"/><rect x="125.7" y="0" width="62.9" height="250" fill="transparent"/><text x="157.1" y="188.0" text-anchor="middle" font-size="15" font-weight="700" fill="#000">1</text><text x="157.1" y="219" text-anchor="middle" font-size="14" fill="#000">2564</text><text x="157.1" y="238" text-anchor="middle" font-size="12.5" fill="#5c5c68" font-weight="400">ขังอยู่ 0</text></g><g><title>พ.ศ. 2565: ทั้งหมด 5 คน · ยังถูกคุมขัง 0 คน · ออกแล้ว/สถานะอื่น 5 คน</title><rect x="198.0" y="170.0" width="44" height="30.0" fill="#c9c6db"/><rect x="188.6" y="0" width="62.9" height="250" fill="transparent"/><text x="220.0" y="164.0" text-anchor="middle" font-size="15" font-weight="700" fill="#000">5</text><text x="220.0" y="219" text-anchor="middle" font-size="14" fill="#000">2565</text><text x="220.0" y="238" text-anchor="middle" font-size="12.5" fill="#5c5c68" font-weight="400">ขังอยู่ 0</text></g><g><title>พ.ศ. 2566: ทั้งหมด 29 คน · ยังถูกคุมขัง 9 คน · ออกแล้ว/สถานะอื่น 20 คน</title><rect x="260.9" y="26.0" width="44" height="118.0" fill="#c9c6db"/><rect x="260.9" y="146.0" width="44" height="54.0" fill="var(--uv)"/><rect x="251.4" y="0" width="62.9" height="250" fill="transparent"/><text x="282.9" y="20.0" text-anchor="middle" font-size="15" font-weight="700" fill="#000">29</text><text x="282.9" y="219" text-anchor="middle" font-size="14" fill="#000">2566</text><text x="282.9" y="238" text-anchor="middle" font-size="12.5" fill="var(--uv)" font-weight="600">ขังอยู่ 9</text></g><g><title>พ.ศ. 2567: ทั้งหมด 26 คน · ยังถูกคุมขัง 13 คน · ออกแล้ว/สถานะอื่น 13 คน</title><rect x="323.7" y="44.0" width="44" height="76.0" fill="#c9c6db"/><rect x="323.7" y="122.0" width="44" height="78.0" fill="var(--uv)"/><rect x="314.3" y="0" width="62.9" height="250" fill="transparent"/><text x="345.7" y="38.0" text-anchor="middle" font-size="15" font-weight="700" fill="#000">26</text><text x="345.7" y="219" text-anchor="middle" font-size="14" fill="#000">2567</text><text x="345.7" y="238" text-anchor="middle" font-size="12.5" fill="var(--uv)" font-weight="600">ขังอยู่ 13</text></g><g><title>พ.ศ. 2568: ทั้งหมด 5 คน · ยังถูกคุมขัง 1 คน · ออกแล้ว/สถานะอื่น 4 คน</title><rect x="386.6" y="170.0" width="44" height="22.0" fill="#c9c6db"/><rect x="386.6" y="194.0" width="44" height="6.0" fill="var(--uv)"/><rect x="377.1" y="0" width="62.9" height="250" fill="transparent"/><text x="408.6" y="164.0" text-anchor="middle" font-size="15" font-weight="700" fill="#000">5</text><text x="408.6" y="219" text-anchor="middle" font-size="14" fill="#000">2568</text><text x="408.6" y="238" text-anchor="middle" font-size="12.5" fill="var(--uv)" font-weight="600">ขังอยู่ 1</text></g></svg></div>
+<div><p class="k6cap" style="margin-top:0">สถานะปัจจุบันของทั้ง 73 คน</p><table class="k6t"><tr class="hl"><td>ยังถูกคุมขัง</td><td>26</td></tr><tr><td>ได้รับพระราชทานอภัยโทษ</td><td>20</td></tr><tr><td>พ้นโทษครบกำหนดแล้ว</td><td>14</td></tr><tr><td>ได้รับการประกันตัว</td><td>6</td></tr><tr><td>ปล่อยตัวเพราะคดีถูกยกเลิก</td><td>4</td></tr><tr><td>ปล่อยตัวก่อนกำหนด (กำไล EM)</td><td>1</td></tr><tr><td>รอการลงโทษ</td><td>1</td></tr><tr><td>เสียชีวิตในเรือนจำ</td><td>1</td></tr><tr class="tot"><td>รวม</td><td>73</td></tr></table></div></div>
+<div class="k6nm"><b>26 คนที่ยังถูกคุมขัง</b><p>อานนท์ นำภา · โสภณ สุรฤทธิ์ธำรง · อุดม · วุฒิ · เวหา แสนชนชนะศึก · กัลยา · สุขสันต์ · ไพฑูรย์ · จิรวัฒน์ · มงคล ถิรโคตร · แม็กกี้ · อุกฤษฏ์ · ชินวัตร จันทร์กระจ่าง · พรชัย วิมลศุภวงศ์ · กันต์ฤทัย · ทิวากร วิถีตน · เชน ชีวบัญชา · เงินตา (มานี) · อัฐสิษฎ · ณวรรษ เลี้ยงวัฒนา · จตุภัทร บุญภัทรรักษา · อรรถพล บัวพัฒน์ · จินนี่ จิรัชยา · กฤดา · ยุทธนา เย็นภิญโญ · มหาหิน ขุนทอง</p></div>
+<p class="note src" style="margin:4px 0 0;font-size:11.5px">ที่มา: Freedom Bridge (freedombridge.network/thai-political-prisoners) · นับปีจาก “วันที่ถูกจำคุก” ครั้งแรกที่เว็บไซต์ระบุ · ตัวเลขต่างจาก TLHR เพราะเกณฑ์การนับต่างกัน</p>
+</section></div></div><div class="sfoot"><span>เสียงคนรุ่นใหม่ ยังมีที่ยืนไหม? · สิรภพ พุ่มพึ่งพุทธ</span></div></div></div>
+<div class="frame s-title"><div class="slide"><div class="sin"><header>
+  <h1><span class="h1a">อนาคตไทย <span class="hn">๕๐</span> ปี</span> <span class="h1b">: คาดการณ์ประชากรไทย</span> <span class="h1c">คนรุ่นเปลี่ยน</span></h1>
+  <p class="note" style="margin-top:6px">ข้อมูลตั้งต้น: <i>จำนวนประชากรคาดประมาณเป็นรายอายุ</i> [ชุดข้อมูล], 2569 · ภาพฉาย พ.ศ. 2570–2619 คำนวณโดยผู้จัดทำ · <a href="#refs" id="toRefs">ดูรายการอ้างอิง</a></p>
+<p class="hint2">กดปุ่ม ▼ หรือลูกศรบนคีย์บอร์ดเพื่อเลื่อนดูทีละตอน</p></header></div><div class="sfoot"><span>เสียงคนรุ่นใหม่ ยังมีที่ยืนไหม? · สิรภพ พุ่มพึ่งพุทธ</span></div></div></div>
+<div class="frame s-set"><div class="slide"><div class="sin"><div class="chead"><h2>ปรับสมมติฐานของภาพฉาย</h2></div><section class="card" aria-label="ตั้งค่าสถานการณ์">
+  <div class="controls">
+    <div class="field"><label for="geo">พื้นที่</label><select id="geo"></select></div>
+    <div class="field wide"><span class="lab">สถานการณ์เจริญพันธุ์ (ภายใน 20 ปี)</span>
+      <div class="seg" id="presets">
+        <button type="button" data-p="hold" aria-pressed="true">คงที่ตามข้อมูล</button>
+        <button type="button" data-p="0.9" aria-pressed="false">ลดลงถึง 0.9</button>
+        <button type="button" data-p="1.8" aria-pressed="false">ฟื้นตัวถึง 1.8</button>
+        <button type="button" data-p="2.1" aria-pressed="false">ระดับทดแทน 2.1</button>
+      </div></div>
+    <div class="field"><label for="tfr"><span>TFR<b class="ast">*</b> เป้าหมาย (ระดับประเทศ)</span> <output id="tfrO"></output></label><input id="tfr" type="range" min="0.6" max="2.4" step="0.01" value="1.36"><span class="hint" id="tfrHint"></span></div>
+    <div class="field"><label for="imp">อัตราตายลดลงต่อปี <output id="impO"></output></label><input id="imp" type="range" min="0" max="2" step="0.1" value="0.8"><span class="hint" id="impHint"></span></div>
+    <div class="field"><label for="mig">ย้ายถิ่นสุทธิเข้าประเทศ (พันคน/ปี) <output id="migO"></output></label><input id="mig" type="range" min="-100" max="300" step="10" value="0"><span class="hint" id="migHint">ระดับพื้นที่คิดตามสัดส่วนประชากร</span></div>
+    <p class="note fn"><b class="ast" style="margin-left:0">*</b> TFR (Total Fertility Rate) คืออัตราเจริญพันธุ์รวม หมายถึงจำนวนลูกเฉลี่ยที่ผู้หญิงหนึ่งคนจะมีตลอดวัยเจริญพันธุ์ (อายุ 15–49 ปี) ระดับทดแทนคือราว 2.1 คน</p>
+  </div>
+</section><section class="card" aria-label="เลือกปีของตัวเลขสรุป" style="padding:10px 16px"><div class="yc" data-n="2"></div></section><section class="kpis" id="kpis" aria-label="ตัวเลขสรุป"></section></div><div class="sfoot"><span>เสียงคนรุ่นใหม่ ยังมีที่ยืนไหม? · สิรภพ พุ่มพึ่งพุทธ</span></div></div></div>
+<div class="frame s-c1"><div class="slide"><div class="sin"><section class="card">
+  <div class="chead"><h2 id="h1">ประชากรรวม (ล้านคน)</h2>
+    <div class="legend"><span><i style="border-color:var(--s1)"></i>สถานการณ์ที่เลือก</span><span><i class="box" style="background:var(--band)"></i>ช่วง TFR 0.9–1.8</span></div></div>
+  <p class="headline" id="sum1"></p>
+  <div class="yc" data-n="4"></div>
+  <div class="chart" id="c1" tabindex="0" role="img" aria-label="กราฟเส้นประชากรรวมรายปี"></div>
+  <style>.dec{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:8px;margin-top:12px}.dec div{border:1px solid var(--ring);border-radius:8px;padding:6px 10px;font-size:13px;color:var(--ink2);font-variant-numeric:tabular-nums}.dec b{display:block;font-size:18px;font-weight:600}</style>
+  <div class="dec" id="dec1" aria-label="การเปลี่ยนแปลงประชากรทุก 10 ปี"></div>
+</section></div><div class="sfoot"><span>เสียงคนรุ่นใหม่ ยังมีที่ยืนไหม? · สิรภพ พุ่มพึ่งพุทธ</span></div></div></div>
+<div class="frame s-c2"><div class="slide"><div class="sin"><section class="card">
+  <div class="chead"><h2>อัตราเพิ่มประชากรต่อปี (%)</h2>
+    <div class="legend"><span><i style="border-color:var(--s1)"></i>สถานการณ์ที่เลือก</span><span><i class="box" style="background:var(--band)"></i>ช่วง TFR 0.9–1.8</span></div></div>
+  <p class="headline" id="sum2"></p>
+  <p class="note" style="margin-bottom:4px">ต่ำกว่าเส้น 0 หมายถึงประชากรลดลงในปีนั้น (เกิด − ตาย + ย้ายถิ่นสุทธิ)</p>
+  <div class="yc" data-n="5"></div>
+  <div class="chart" id="c2" tabindex="0" role="img" aria-label="กราฟเส้นอัตราเพิ่มประชากรรายปี"></div>
+  <div class="dec" id="dec2" aria-label="อัตราเพิ่มเฉลี่ยต่อปีในแต่ละช่วง 10 ปี"></div>
+</section></div><div class="sfoot"><span>เสียงคนรุ่นใหม่ ยังมีที่ยืนไหม? · สิรภพ พุ่มพึ่งพุทธ</span></div></div></div>
+<div class="frame s-c3"><div class="slide"><div class="sin"><section class="card">
+  <div class="chead"><h2>สัดส่วนประชากรตามช่วงวัย (%)</h2>
+    <div class="legend"><span><i class="box" style="background:var(--g2)"></i>0–14 ปี</span><span><i class="box" style="background:var(--g6)"></i>15–64 ปี</span><span><i class="box" style="background:var(--g1)"></i>65 ปีขึ้นไป</span></div></div>
+  <div class="field" style="max-width:480px;margin-bottom:6px"><label for="yr3">เลือกปี <output id="yr3O"></output></label>
+    <div style="display:flex;gap:12px;align-items:center"><button class="play" id="play3" type="button" aria-label="เล่นทีละปี"><svg viewBox="0 0 24 24"><path d="M7 4l13 8-13 8z"/></svg></button>
+    <input id="yr3" type="range" min="0" max="50" step="1" value="0" style="flex:1;min-width:0"></div></div>
+  <style>.agebar{display:flex;height:34px;border-radius:6px;overflow:hidden;gap:2px;margin:4px 0 6px}.agebar div{display:flex;align-items:center;justify-content:center;color:#191919;font-weight:600;font-size:14px;font-variant-numeric:tabular-nums;white-space:nowrap;overflow:hidden;transition:flex-grow .3s}
+  .agestats{display:flex;flex-wrap:wrap;gap:4px 18px;font-size:13px;color:var(--ink2);margin-bottom:8px}.agestats b{color:var(--ink);font-variant-numeric:tabular-nums}</style>
+  <div class="agebar" id="ageBar" aria-hidden="true"><div style="background:var(--g2)"></div><div style="background:var(--g6)"></div><div style="background:var(--g1)"></div></div>
+  <div class="agestats" id="ageStats"></div>
+  <div class="chart" id="c3" tabindex="0" role="img" aria-label="กราฟพื้นที่สัดส่วนประชากรตามช่วงวัย"></div>
+</section></div><div class="sfoot"><span>เสียงคนรุ่นใหม่ ยังมีที่ยืนไหม? · สิรภพ พุ่มพึ่งพุทธ</span></div></div></div>
+<div class="frame s-pyr"><div class="slide"><div class="sin"><section class="card"><div class="chead"><h2>ปิรามิดประชากร <span id="pyY"></span></h2>
+    <div class="legend" id="pyLeg"></div></div><div class="pgrid"><div class="pl"><div class="chart" id="c4" tabindex="0" role="img" aria-label="ปิรามิดประชากรตามอายุและเพศ"></div></div><div class="pr">
+  
+  <p class="note" style="margin-bottom:6px">สีแบ่งตามปีเกิด ซ้ายคือชาย ขวาคือหญิง เส้นประคือโครงสร้าง พ.ศ. 2569 เส้นดำหนาคือรอยต่อ Gen Y กับ Gen Z ลูกศรชี้ฝั่งที่เป็นเสียงข้างมากของคนอายุ 18 ปีขึ้นไป</p>
+  <div class="field" style="max-width:480px;margin-bottom:6px"><label for="yr">เลือกปี <output id="yrO"></output></label>
+    <div style="display:flex;gap:12px;align-items:center"><button class="play" id="play" type="button" aria-label="เล่นทีละปี"><svg viewBox="0 0 24 24" id="playIco"><path d="M7 4l13 8-13 8z"/></svg></button>
+    <input id="yr" type="range" min="0" max="50" step="1" value="0" style="flex:1;min-width:0"></div></div>
+  <div class="majbox">
+    <label class="chk"><input type="checkbox" id="maj"> แสดงเส้นเสียงข้างมาก 50% ของคนอายุ 18 ปีขึ้นไป</label>
+    <div id="majInfo" class="majinfo" hidden>
+      <p id="majNow"></p>
+      <p id="majCross"></p>
+      <button type="button" class="btn" id="majGo"></button>
+    </div>
+  </div>
+  <style>.majbox{margin:4px 0 8px;display:flex;flex-direction:column;gap:6px}.chk{display:inline-flex;gap:8px;align-items:center;cursor:pointer;font-size:14px}.chk input{width:18px;height:18px;accent-color:var(--s1)}
+  .majinfo{border-left:3px solid var(--ink);padding:4px 0 4px 12px;font-size:14px}.majinfo p{margin:0 0 4px}.majinfo b{font-variant-numeric:tabular-nums}
+  .btn{margin-top:6px;padding:7px 14px;border-radius:8px;border:1px solid var(--axis);background:var(--surface);cursor:pointer;font:inherit;color:var(--ink)}</style>
+  <style>.play{flex:none;width:44px;height:44px;border-radius:50%;border:0;background:var(--s1);color:#fff;cursor:pointer;display:grid;place-items:center}.play svg{width:18px;height:18px;fill:currentColor}</style>
+  
+  <p class="note" id="majNote" style="margin-top:6px">เมื่อติ๊ก: เส้นทึบคืออายุที่แบ่งคนอายุ 18+ เป็นสองครึ่งเท่ากัน เส้นจุดสีทองคือขอบบนของ Gen Z (เกิด พ.ศ. 2540) เมื่อเส้นจุดอยู่สูงกว่าเส้นทึบ แปลว่า Gen Z และรุ่นถัดไปเกินครึ่งแล้ว</p>
+</div></div></section></div><div class="sfoot"><span>เสียงคนรุ่นใหม่ ยังมีที่ยืนไหม? · สิรภพ พุ่มพึ่งพุทธ</span></div></div></div>
+<div class="frame s-map"><div class="slide"><div class="sin"><section class="card" id="mapsec">
+<div class="mapgrid">
+    <div>
+      <div class="mapbox" id="map" role="img" aria-label="แผนที่ประเทศไทยรายจังหวัด สีตามสัดส่วน Gen Z และรุ่นถัดไปในคนอายุ 18 ปีขึ้นไป"></div>
+      <div class="mleg"><div><div class="mramp"></div><div class="mrl"><span>≤ 10%</span><span>50%</span></div></div><span><i class="box" style="display:inline-block;width:14px;height:14px;border-radius:3px;vertical-align:middle;margin-right:6px;background:var(--mx)"></i>เกิน 50% แล้ว</span></div>
+    </div>
+    <div class="mr">  <div class="chead"><h2>แผนที่รายจังหวัด: Gen Z และรุ่นถัดไปเกินครึ่งของคนอายุ 18 ปีขึ้นไป</h2></div>
+  <p class="note" style="margin-bottom:4px">ใช้สมมติฐาน TFR และอัตราตายเดียวกับด้านบน แต่ละจังหวัดฉายแยกกัน ไม่รวมการย้ายถิ่นระหว่างจังหวัด ขอบเขตจังหวัดจาก <a href="https://github.com/chingchai/OpenGISData-Thailand" target="_blank" rel="noopener">OpenGISData-Thailand</a></p>
+  <div class="yc" data-n="7"></div>
+  <div style="display:flex;flex-direction:column;gap:14px;min-width:0">
+      <div class="mcount"><span class="v" id="mCnt"></span> <span class="note">จาก 77 จังหวัด เกินครึ่งแล้ว</span></div>
+      <p class="note" id="mSum"></p>
+      <div><h2 style="font-size:15px">ปีสำคัญ (กดเพื่อไปที่ปีนั้น)</h2><div class="seg" id="mKey" style="margin-top:6px"></div></div>
+      <div><h2 id="mNewH" style="font-size:15px"></h2><div class="chips" id="mNew"></div></div>
+      <div><h2 style="font-size:15px">เร็วที่สุดและช้าที่สุด</h2><p class="note" id="mEnds"></p></div></div></div></section></div><div class="sfoot"><span>เสียงคนรุ่นใหม่ ยังมีที่ยืนไหม? · สิรภพ พุ่มพึ่งพุทธ</span></div></div></div>
+<div class="frame s-vot"><div class="slide"><div class="sin"><section class="card" id="voters">
+  <div class="chead"><h2>ผู้มีอายุ 18 ปีขึ้นไป แยกตามเจเนอเรชัน (%)</h2>
+    <div class="legend" id="vLeg"></div></div>
+  <p class="headline" id="sumV"></p>
+  <p class="note" id="sumV2" style="margin-bottom:4px"></p>
+  <p class="note" style="margin-bottom:4px">เส้นทึบคือสัดส่วนรวมของ Gen Z และรุ่นถัดไป เส้นประคือ 50% (เสียงข้างมาก)</p>
+  <div class="yc" data-n="6"></div>
+  <div class="chart" id="c5" tabindex="0" role="img" aria-label="กราฟพื้นที่สัดส่วนผู้มีอายุ 18 ปีขึ้นไปตามเจเนอเรชัน"></div>
+</section></div><div class="sfoot"><span>เสียงคนรุ่นใหม่ ยังมีที่ยืนไหม? · สิรภพ พุ่มพึ่งพุทธ</span></div></div></div>
+<div class="frame s-tbl"><div class="slide"><div class="sin"><section class="card" id="tblsec">
+  <div class="chead"><h2>ตารางสรุปรายห้าปี</h2></div>
+  <p class="note" id="tblNote" style="margin-bottom:6px"></p>
+  <div class="tw"><table id="tbl"></table></div>
+  <div class="tleg" aria-hidden="true"><span>น้อย</span><i class="ramp"></i><span>มาก</span><span class="sw k"></span><span>Gen Z และรุ่นถัดไปเกินครึ่งของคนอายุ 18+</span></div>
+  <button class="btn" id="copy" type="button">คัดลอกเป็น CSV (ทุกปี)</button> <span class="note" id="copyMsg" role="status"></span>
+</section></div><div class="sfoot"><span>เสียงคนรุ่นใหม่ ยังมีที่ยืนไหม? · สิรภพ พุ่มพึ่งพุทธ</span></div></div></div>
+<div class="frame s-ref"><div class="slide"><div class="sin"><section class="card refs" id="refs">
+  <h2>รายการอ้างอิง</h2>
+  <p><i>จำนวนประชากรคาดประมาณเป็นรายอายุ</i> [ชุดข้อมูล]. (2569). Government Data Catalog. สืบค้นเมื่อ 11 ธันวาคม 2569, จาก <a href="https://gdcatalog.go.th/dataset/gdpublish-0403-01-0002" target="_blank" rel="noopener">https://gdcatalog.go.th/dataset/gdpublish-0403-01-0002</a></p>
+  <p>chingchai. (ม.ป.ป.). <i>OpenGISData-Thailand</i> [ชุดข้อมูล]. GitHub. สืบค้นเมื่อ 11 ธันวาคม 2569, จาก <a href="https://github.com/chingchai/OpenGISData-Thailand" target="_blank" rel="noopener">https://github.com/chingchai/OpenGISData-Thailand</a></p>
+
+  <p>Mob Data Thailand. (ม.ป.ป.). <i>Mob Data Thailand</i> [ฐานข้อมูล]. สืบค้นเมื่อ 12 ธันวาคม 2569, จาก <a href="https://www.mobdatathailand.org/" target="_blank" rel="noopener">https://www.mobdatathailand.org/</a></p>
+  <p>ศูนย์ทนายความเพื่อสิทธิมนุษยชน. (2569). <i>สถานการณ์ผู้ต้องขังคดีการเมือง ข้อมูล ณ วันที่ 30 พฤศจิกายน 2569</i> [ภาพอินโฟกราฟิก]. สืบค้นเมื่อ 12 ธันวาคม 2569, จาก <a href="https://tlhr2014.com/archives/80978" target="_blank" rel="noopener">https://tlhr2014.com/archives/80978</a></p>
+  <p>Freedom Bridge. (ม.ป.ป.). <i>Thai political prisoners</i> [ฐานข้อมูล]. สืบค้นเมื่อ 12 ธันวาคม 2569, จาก <a href="https://freedombridge.network/thai-political-prisoners/?showall=1" target="_blank" rel="noopener">https://freedombridge.network/thai-political-prisoners/?showall=1</a></p>
+</section></div><div class="sfoot"><span>เสียงคนรุ่นใหม่ ยังมีที่ยืนไหม? · สิรภพ พุ่มพึ่งพุทธ</span></div></div></div>
+<div class="frame s-k5"><div class="slide dk"><div class="sin"><img class="bg" src="img/protest-sign.jpg" alt="มือชูป้าย WE GOT GTA 6 BEFORE OUR FUTURE. หน้าอนุสาวรีย์ประชาธิปไตย">
+<blockquote class="bq5"><span class="qm o">“</span>มันจะไม่จบ<br>ถ้าเราไม่จบ<br><span>มันไปด้วยกัน</span><span class="qm c">”</span></blockquote><p class="pcred">ภาพโดย : กันต์ แสงทอง</p></div></div></div>
+</div>
+<div id="rot">หมุนจอเป็นแนวนอนเพื่อดูสไลด์ให้ใหญ่ขึ้น</div><nav id="dn" aria-label="เลื่อนตอน"><button type="button" id="dup" aria-label="ตอนก่อนหน้า"><svg viewBox="0 0 24 24"><path d="M12 7l8 9H4z"/></svg></button><span id="dcount" aria-live="polite"></span><button type="button" id="ddn" aria-label="ตอนถัดไป"><svg viewBox="0 0 24 24"><path d="M12 17L4 8h16z"/></svg></button></nav><div id="ddots" role="tablist" aria-label="สารบัญตอน"></div>
+<style>
+/* ---------- deck: 16:9 slides (1280x720 design units, scaled to the screen: 1920x1080 on a full-HD display) ---------- */
+html,body{height:100%;overflow:hidden;background:#e9e7f1}
+body{font-size:16px}
+#deck{position:fixed;inset:0;overflow-y:auto;overflow-x:hidden;scroll-snap-type:y mandatory;scroll-behavior:smooth;overscroll-behavior:contain;scrollbar-width:none}
+#deck::-webkit-scrollbar{display:none}
+.frame{position:relative;width:100vw;height:100vh;height:100dvh;scroll-snap-align:start;scroll-snap-stop:always;overflow:hidden}
+.slide{position:absolute;left:50%;top:50%;width:1280px;height:720px;background:#fff;transform:translate(-50%,-50%) scale(var(--s,1));transform-origin:center center;box-shadow:0 0 0 1px #d9d6e6;overflow:hidden}
+.sin{position:absolute;left:0;right:0;top:0;bottom:0;padding:32px 56px 44px;display:flex;flex-direction:column;gap:8px;min-height:0}
+.sfoot{position:absolute;left:56px;right:56px;bottom:12px;font-size:11px;color:var(--ink2);border-top:1px solid var(--grid);padding-top:5px}
+.sin>.card{border:0!important;padding:0!important;margin:0;flex:1;min-height:0;display:flex;flex-direction:column;background:transparent}
+.sin>.card>*{flex:none}
+.sin .chead{margin-bottom:6px}
+.sin h2{font-size:24px}
+.sin .headline{font-size:17px;margin:0 0 6px;line-height:1.45}
+.sin .note{font-size:13px}
+.sin .ycw{margin:0 0 6px}
+.sin .ycw .field{max-width:520px}
+.sin .ycw .field label{font-size:13px}
+.sin .ro{font-size:13px}
+.sin .play{width:38px;height:38px}
+.sin .btn{padding:8px 18px!important;margin-top:8px}
+/* title slide */
+.s-title .sin{justify-content:center;padding-bottom:60px}
+.s-title header{padding:0;border-bottom:0}
+.s-title header h1{font-size:84px;line-height:1.12;text-wrap:balance}
+.s-title header .note{font-size:16px;margin-top:28px!important}
+.s-title header .hint2{margin:36px 0 0;font-size:15px;color:var(--ink3);border-top:4px solid var(--ink);padding-top:10px;display:inline-block}
+/* settings slide */
+.s-set .controls{grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:16px 28px}
+.s-set .field.wide{grid-column:span 2!important}
+.s-set .kpis{grid-template-columns:repeat(6,minmax(0,1fr));margin-top:6px}
+.s-set .kpi .v{font-size:25px}
+.s-set .ycw{margin-top:8px}
+.s-set .sin{gap:14px}
+/* charts */
+.chart text{font-size:12px}
+.dec{margin-top:8px!important;grid-template-columns:repeat(5,minmax(0,1fr))!important}
+.dec b{font-size:17px}
+.dec div{font-size:12px;padding:5px 8px!important}
+/* pyramid */
+.pgrid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:36px;flex:1;min-height:0}
+.pr{display:flex;flex-direction:column;gap:6px}
+.pr .majinfo{font-size:13px}
+.s-pyr .legend{font-size:12px}
+/* map */
+.s-map .sin{padding-top:28px}
+.mapgrid{display:grid!important;grid-template-columns:320px minmax(0,1fr)!important;gap:44px!important;flex:1;min-height:0}
+.s-map .mapbox svg{max-height:590px;margin:0 auto}
+.s-map .mapgrid>div:first-child{display:flex;flex-direction:column;align-items:center}
+.mr{display:flex;flex-direction:column;gap:12px;min-width:0}
+.mr>div{min-width:0}
+.mcount .v{font-size:40px}
+.s-map h2[style]{font-size:15px}
+/* table */
+.s-tbl #tbl{min-width:0;font-size:13.5px}
+.s-tbl #tbl td{padding:4px 8px}
+.s-tbl #tbl th{padding:5px 8px;font-size:12px}
+.s-tbl .tw{overflow:visible;margin-top:6px}
+.s-tbl .tleg{margin-top:6px}
+/* refs */
+.s-ref .refs{gap:12px}
+.s-ref .refs p{font-size:15px}
+
+/* ---------- part two: protest slides ---------- */
+.slide.dk{background:#000}
+.s-ph1 .sin{padding:0}
+.s-ph1 img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 60%}
+.s-ph1 .ovl{position:absolute;left:0;bottom:0;top:0;width:640px;padding:0 56px 64px;display:flex;flex-direction:column;justify-content:flex-end;background:linear-gradient(90deg,rgba(0,0,0,.88),rgba(0,0,0,.55) 70%,transparent);color:#fff}
+.kick{font-size:15px;letter-spacing:.08em;margin:0 0 8px;color:var(--mint);font-weight:700}
+.ktitle{font-family:var(--title)!important;font-weight:400!important;font-size:84px!important;line-height:1.12!important;color:#fff!important;border:0!important;padding:0!important;margin:0}
+.ktitle span{color:var(--mint)}
+.lede{font-size:19px;line-height:1.55;margin:18px 0 0;max-width:30em}
+.tlg{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:28px;flex:1;min-height:0}
+.tlimg{margin:0;display:flex;flex-direction:column;gap:6px;min-width:0}
+.tlimg img{width:100%;height:auto;display:block}
+.tlimg figcaption{font-size:12px;color:var(--ink2)}
+.evl{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:7px;border-left:4px solid var(--ink)}
+.evl li{padding-left:12px;font-size:13px;line-height:1.4;display:flex;flex-direction:column}
+.evl b{font-size:13px;color:var(--uv)}
+.stg{display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:36px;flex:1;min-height:0}
+.bpair{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.bcol h3,.fts h3,.wg h3{font-size:16px;margin:0 0 6px;font-weight:700}
+.bsvg{width:100%;height:auto;display:block}
+.bsvg .bx{font-size:16px;fill:var(--ink)}
+.bsvg .bv{font-size:22px;font-weight:700;fill:var(--ink)}
+.bsvg .bn{font-size:12px;fill:var(--ink2)}
+.fts{display:flex;flex-direction:column;gap:0}
+.ft{border:1px solid var(--ring);margin:-1px 0 0 0;padding:10px 14px;display:flex;flex-direction:column}
+.ft .l{font-size:14px;color:var(--ink3)}
+.ft .q{font-size:12px;color:var(--ink2)}
+.ft b{font-size:30px;line-height:1.15}
+.ft small{font-size:14px;font-weight:400;color:var(--ink3)}
+.fts .ft:first-of-type{background:var(--mint)}
+.src{margin-top:auto!important}
+.todo{color:var(--bad);font-weight:700}
+.s-ph2 .sin{padding:32px 56px 44px}
+.pp{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:32px;height:100%}
+.pp figure{margin:0;min-height:0;overflow:hidden}
+.pp .p1 img{width:100%;height:100%;object-fit:cover;display:block}
+.pq{display:flex;flex-direction:column;gap:12px;min-height:0}
+.kick2{font-size:14px;color:var(--ink3);margin:0;border-top:4px solid var(--ink);padding-top:8px;align-self:flex-start}
+.pq blockquote{margin:0;font-size:40px;line-height:1.15;font-weight:700;letter-spacing:-.01em}
+.pq .p2{flex:1;display:flex;flex-direction:column;gap:6px}
+.pq .p2 img{width:100%;flex:1;min-height:0;object-fit:cover;display:block}
+.pq figcaption{font-size:12px;color:var(--ink2)}
+.wgs{display:grid;grid-template-columns:1fr 1fr;gap:48px;margin-top:4px}
+.wg h3 b{font-size:22px}
+.wg .note{margin:0 0 8px}
+.wf{display:grid;grid-template-columns:repeat(10,46px);gap:7px}
+.wf i{width:46px;height:46px;display:block}
+.w112{background:var(--uv)}.w110{background:#f47230}.wo{background:#fff;box-shadow:inset 0 0 0 1.5px #000}
+.pts{display:grid;grid-template-columns:repeat(4,1fr);margin-top:18px;border-left:1px solid var(--ring)}
+.pts .ft{margin:0;border-left:0}
+.pts .ft:first-child{background:var(--mint)}
+/* nav */
+
+/* ---------- canva-layout slides ---------- */
+.s-k1 .sin,.s-k2 .sin,.s-k5 .sin{padding:0}
+.slide.dk img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.pcred{z-index:3;position:absolute;left:28px;bottom:16px;margin:0;color:#fff;font-size:15px;text-shadow:0 1px 4px rgba(0,0,0,.7)}
+.evt{z-index:3;position:absolute;left:64px;top:44px;margin:0;color:#fff;font-size:17px;letter-spacing:.02em;opacity:.9}
+.s-k1 img.bg{width:66%!important;object-position:center 55%}
+.s-k1 .sin::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,transparent 38%,#000 66%);pointer-events:none}
+.c1t{position:absolute;right:48px;top:50%;transform:translateY(-50%);z-index:2;text-align:center;max-width:620px}
+.s-k1 .ktitle{font-size:96px!important;color:#fff!important;line-height:1.1!important}
+.byl{color:#fff;font-size:22px;margin:22px 0 0}
+.s-k2 .sin::after{content:"";position:absolute;inset:0;background:rgba(0,0,0,.55)}
+.bq{position:absolute;left:0;right:0;top:34%;margin:0;text-align:center;z-index:2;font-family:var(--title);font-size:108px;line-height:1.1;color:var(--mint)}
+.bq .qm,.bq5 .qm{font-family:'Sukhumvit Set',sans-serif;font-weight:700;color:#fff}
+.s-k5 img.bg{object-position:70% center}
+.s-k5 .sin::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.82) 25%,rgba(0,0,0,.35) 55%,transparent 75%)}
+.bq5{position:absolute;left:64px;top:50%;transform:translateY(-50%);margin:0;z-index:2;font-family:var(--title);font-size:100px;line-height:1.08;color:#fff}
+.bq5 span{color:var(--mint)}
+.bq5 .qm{color:var(--mint)!important;font-size:120px;line-height:0;position:relative}
+.bq5 .qm.o{position:absolute;left:-34px;top:-20px}
+.bq5 .qm.c{margin-left:8px;top:.25em}
+.c4g{display:grid;grid-template-columns:minmax(0,1fr) 452px;gap:40px;height:100%}
+.c4l{display:flex;flex-direction:column;min-height:0}
+.c4sub{font-size:18px;margin:0 0 10px;color:var(--ink3)}
+.stt{width:max-content!important;table-layout:fixed;border-collapse:separate;border-spacing:6px;min-width:0!important;width:auto;margin-left:-6px;font-size:14px}
+.stt th{border:0!important;padding:0 8px!important;text-align:center!important;font-weight:700;color:var(--ink3);white-space:normal}
+.stt tbody th{width:80px;font-size:22px;color:var(--ink);text-align:left!important;padding-right:14px!important}
+.stt td{width:190px;min-width:190px;height:52px;text-align:center!important;font-size:30px;font-weight:700;border:0!important;padding:0!important}
+.stt td.a{background:var(--uv);color:#fff}.stt td.b{background:var(--mint);color:#000}
+.ft4{display:grid;grid-template-columns:1fr 1fr;margin-top:12px;border-left:1px solid var(--ring)}
+.ft4 .ft{margin:-1px 0 0 0;border-left:0;padding:8px 14px}
+.ft4 b{font-size:26px}
+.c4r{margin:0;display:flex;flex-direction:column;gap:6px;min-height:0;height:100%}
+.c4r img{width:100%;flex:1;min-height:0;object-fit:contain;object-position:top;background:#111}
+.c4r figcaption{font-size:11.5px;line-height:1.45;color:var(--ink2)}
+#dn{position:fixed;right:18px;bottom:18px;z-index:20;display:flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--ink);padding:4px 6px}
+#dn button{width:38px;height:38px;border:0;background:var(--ink);color:#fff;cursor:pointer;display:grid;place-items:center;padding:0}
+#dn button:hover{background:var(--uv)}
+#dn button:disabled{opacity:.25;cursor:default}
+#dn svg{width:18px;height:18px;fill:currentColor}
+#dcount{font-size:14px;min-width:54px;text-align:center;font-variant-numeric:tabular-nums;font-weight:600}
+#ddots{position:fixed;left:14px;top:50%;transform:translateY(-50%);z-index:20;display:flex;flex-direction:column;gap:9px}
+#ddots button{width:10px;height:10px;padding:0;border:1.5px solid var(--ink);background:#fff;cursor:pointer}
+#ddots button[aria-current=true]{background:var(--ink)}
+#ddots button:hover{background:var(--mint)}
+@media (max-width:900px){#ddots{display:none}}
+
+.s-set .sin>.card{flex:none}
+.sin .btn{align-self:flex-start}
+.mapgrid{grid-template-columns:350px minmax(0,1fr)!important}
+.s-map .mapbox svg{max-height:610px}
+.s-tbl #tbl td{padding:6px 8px}
+.s-set .sin{justify-content:center;gap:20px}
+.s-set .kpi .v{font-size:28px}
+.s-set .kpi{padding:20px 20px}
+#rot{display:none}
+@media (orientation:portrait) and (max-width:700px){#rot{display:block;position:fixed;left:0;right:0;top:0;z-index:30;background:var(--ink);color:#fff;font-size:13px;padding:8px 12px;text-align:center}}
+
+</style>
+<script>
+(function(){
+var deck=document.getElementById('deck'),frames=[].slice.call(document.querySelectorAll('.frame')),cur=0;
+var names=['เสียงคนรุ่นใหม่ ยังมีที่ยืนไหม?','ให้มันจบที่รุ่นเรา','การชุมนุมปี 2563','สถิติการชุมนุม','ผู้ต้องขังคดีการเมือง','อนาคตไทย 50 ปี','ตั้งค่าสถานการณ์','ประชากรรวม','อัตราเพิ่ม','สัดส่วนตามช่วงวัย','ปิรามิดประชากร','แผนที่รายจังหวัด','ผู้มีอายุ 18+ ตามเจเนอเรชัน','ตารางสรุป','รายการอ้างอิง','มันจะไม่จบ ถ้าเราไม่จบ'];
+function fit(){var s=Math.min(innerWidth/1280,innerHeight/720);document.documentElement.style.setProperty('--s',s);}
+fit();window.addEventListener('resize',fit);
+function go(i){i=Math.max(0,Math.min(frames.length-1,i));deck.scrollTo({top:frames[i].offsetTop,behavior:'smooth'});}
+function mark(i){cur=i;document.getElementById('dcount').textContent=(i+1)+' / '+frames.length;
+  document.getElementById('dup').disabled=i===0;document.getElementById('ddn').disabled=i===frames.length-1;
+  [].forEach.call(document.querySelectorAll('#ddots button'),function(b,k){if(k===i)b.setAttribute('aria-current','true');else b.removeAttribute('aria-current');});}
+var dots=document.getElementById('ddots');
+frames.forEach(function(f,i){var b=document.createElement('button');b.type='button';b.title=(i+1)+'. '+(names[i]||'');b.setAttribute('aria-label','ไปตอนที่ '+(i+1)+': '+(names[i]||''));b.onclick=function(){go(i);};dots.appendChild(b);});
+document.getElementById('dup').onclick=function(){go(cur-1);};
+document.getElementById('ddn').onclick=function(){go(cur+1);};
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting&&e.intersectionRatio>=.55)mark(frames.indexOf(e.target));});},{root:deck,threshold:[.55,.8]});
+frames.forEach(function(f){io.observe(f);});mark(0);
+document.addEventListener('keydown',function(e){
+  var t=e.target,tag=t&&t.tagName;if(e.altKey||e.ctrlKey||e.metaKey)return;
+  if(tag==='SELECT'||tag==='TEXTAREA'||(tag==='INPUT'&&t.type!=='checkbox'))return;
+  var k=e.key;
+  if(tag==='BUTTON'&&(k===' '||k==='Enter'))return;
+  if(k==='ArrowDown'||k==='PageDown'||k==='ArrowRight'||k===' '){e.preventDefault();go(cur+1);}
+  else if(k==='ArrowUp'||k==='PageUp'||k==='ArrowLeft'){e.preventDefault();go(cur-1);}
+  else if(k==='Home'){e.preventDefault();go(0);}
+  else if(k==='End'){e.preventDefault();go(frames.length-1);}
+});
+var tr=document.getElementById('toRefs');if(tr)tr.addEventListener('click',function(e){e.preventDefault();var r=document.querySelector('.frame.s-ref');go(r?Array.prototype.indexOf.call(frames,r):frames.length-1);});
+
+})();
+</script>
+
+<script>
+(function(){
+'use strict';
+var YEAR0=2569, N=50, PYH=580;
+function SC(){return Math.min(innerWidth/1280,innerHeight/720)||1;}
+var P={M:[3.05638305e-05,0.100735375],F:[2.94227638e-06,0.121873884]};
+function haz(p,x){return 0.0004+p[0]*Math.exp(p[1]*x)+0.010*Math.exp(-1.2*x);}
+var MU={M:[],F:[]};
+for(var a=0;a<96;a++){var x=a===95?97:a+0.5;MU.M.push(haz(P.M,x));MU.F.push(haz(P.F,x));}
+var RATES=[24,50,55,52,30,8,0.5], W=new Array(96).fill(0), rs=0;
+for(var a=15;a<50;a++){W[a]=RATES[Math.floor((a-15)/5)];rs+=W[a];}
+for(var a=0;a<96;a++)W[a]/=rs;
+var SRB=1.05/2.05;
+function sbirth(sex){return Math.exp(-0.5*haz(P[sex],0.25));}
+function e0(mu){var S=1,e=0;for(var a=0;a<95;a++){e+=S*(1-Math.exp(-mu[a]))/mu[a];S*=Math.exp(-mu[a]);}return e+S/mu[95];}
+function sum(arr,a,b){var s=0;for(var i=a;i<b;i++)s+=arr[i];return s;}
+function tfr0(m,f){var d=0;for(var a=0;a<96;a++)d+=f[a]*W[a];return (m[0]/sbirth('M')+f[0]/sbirth('F'))/d;}
+
+function project(m0,f0,o){ // o:{target,imp,mig,tYears}
+  var m=Float64Array.from(m0),f=Float64Array.from(f0),t0=tfr0(m0,f0),out=[];
+  for(var t=0;t<=N;t++){
+    var k=Math.exp(-o.imp*t),pm=new Float64Array(96),pf=new Float64Array(96),mum=new Float64Array(96),muf=new Float64Array(96);
+    for(var a=0;a<96;a++){mum[a]=MU.M[a]*k;muf[a]=MU.F[a]*k;pm[a]=Math.exp(-mum[a]);pf[a]=Math.exp(-muf[a]);}
+    var tm=sum(m,0,96),tf=sum(f,0,96),tot=tm+tf;
+    var a014=sum(m,0,15)+sum(f,0,15),a1564=sum(m,15,65)+sum(f,15,65),a65=sum(m,65,96)+sum(f,65,96);
+    var cum=0,med=0,prev=0;for(var a=0;a<96;a++){cum+=m[a]+f[a];if(cum/tot>=0.5){med=a+(0.5*tot-prev)/(m[a]+f[a]);break;}prev=cum;}
+    var tfr=t0+(o.target-t0)*Math.min(1,t/o.tYears),fb=0;for(var a=15;a<50;a++)fb+=f[a]*W[a];
+    var births=fb*tfr,deaths=0;for(var a=0;a<96;a++)deaths+=m[a]*(1-pm[a])+f[a]*(1-pf[a]);
+    out.push({t:t,yr:YEAR0+t,total:tot,a014:a014,a1564:a1564,a65:a65,median:med,tfr:tfr,births:births,deaths:deaths,mig:o.mig,
+      e0m:e0(mum),e0f:e0(muf),m:Float64Array.from(m),f:Float64Array.from(f)});
+    var nm=new Float64Array(96),nf=new Float64Array(96);
+    for(var a=1;a<96;a++){nm[a]=m[a-1]*pm[a-1];nf[a]=f[a-1]*pf[a-1];}
+    nm[95]+=m[95]*pm[95];nf[95]+=f[95]*pf[95];
+    nm[0]=births*SRB*Math.exp(-0.5*haz(P.M,0.25)*k);nf[0]=births*(1-SRB)*Math.exp(-0.5*haz(P.F,0.25)*k);
+    for(var a=20;a<40;a++){nm[a]+=o.mig*0.5/20;nf[a]+=o.mig*0.5/20;}
+    m=nm;f=nf;
+  }
+  for(var i=0;i<N;i++)out[i].g=(out[i+1].total/out[i].total-1)*100;
+  out[N].g=out[N-1].g;
+  return out;
+}
+window.__project=project; window.__tfr0=tfr0;
+
+/* ---------- generations (ปีเกิด พ.ศ.; ช่วงตาม Pew + McCrindle) ---------- */
+var GENS=[
+ {n:'Builders / Silent',r:'เกิดก่อน 2489',hi:2488,c:'var(--g0)'},
+ {n:'Baby Boomer',r:'2489–2507',hi:2507,c:'var(--g1)'},
+ {n:'Gen X',r:'2508–2523',hi:2523,c:'var(--g2)'},
+ {n:'Gen Y',r:'2524–2539',hi:2539,c:'var(--g3)'},
+ {n:'Gen Z',r:'2540–2555',hi:2555,c:'var(--g4)'},
+ {n:'Gen Alpha',r:'2556–2567',hi:2567,c:'var(--g5)'},
+ {n:'Gen Beta',r:'2568–2582',hi:2582,c:'var(--g6)'},
+ {n:'หลัง Beta',r:'เกิด 2583 ขึ้นไป',hi:1e9,c:'var(--g7)'}];
+var ZI=4,VOTE=18;
+function genOf(bBE){for(var i=0;i<GENS.length;i++)if(bBE<=GENS[i].hi)return i;return GENS.length-1;}
+function genAdults(r){ // counts of age 18+ by generation, and total population by generation
+  var ad=new Array(GENS.length).fill(0),all=new Array(GENS.length).fill(0),T=0;
+  for(var a=0;a<96;a++){var g=genOf(r.yr-a),v=r.m[a]+r.f[a];all[g]+=v;if(a>=VOTE){ad[g]+=v;T+=v;}}
+  return {ad:ad,all:all,T:T};}
+function zPlus(arr){var s=0;for(var i=ZI;i<arr.length;i++)s+=arr[i];return s;}
+function crossYear(rows,key){ // first year Gen Z+ share >50%
+  for(var i=0;i<rows.length;i++){var G=rows[i].gen,sh=key==='ad'?zPlus(G.ad)/G.T:zPlus(G.all)/rows[i].total;if(sh>0.5)return rows[i].yr;}return null;}
+function legend(el,idxs){el.textContent='';idxs.forEach(function(i){var sp=document.createElement('span'),k=document.createElement('i');k.className='box';k.style.background=GENS[i].c;sp.appendChild(k);sp.appendChild(document.createTextNode(GENS[i].n));el.appendChild(sp);});}
+
+/* ---------- state ---------- */
+var DATA=[],geo=null,nat=null,T0nat=1.36,state={mode:'hold',tfr:1.36,imp:0.8,mig:0,yr:0},R={},LO=null,HI=null;
+var $=function(id){return document.getElementById(id);};
+function fm(v,d){return v.toLocaleString('th-TH',{minimumFractionDigits:d||0,maximumFractionDigits:d||0});}
+function mil(v){return fm(v/1e6,1);}
+function thn(v){var a=Math.abs(v);if(a>=1e6)return fm(v/1e6,2)+' ล้าน';if(a>=1e5)return fm(v/1e5,1)+' แสน';if(a>=1e4)return fm(v/1e4,1)+' หมื่น';return fm(v)+' ';}
+function be(yr){return 'พ.ศ. '+yr+' (ค.ศ. '+(yr-543)+')';}
+
+function run(target){
+  var share=(sum(geo.m,0,96)+sum(geo.f,0,96))/(sum(nat.m,0,96)+sum(nat.f,0,96));
+  var T=target===null?T0nat:target;
+  var t0=tfr0(geo.m,geo.f),tg=t0*(T/T0nat);
+  return project(geo.m,geo.f,{target:tg,imp:state.imp/100,mig:state.mig*1000*share,tYears:20});
+}
+function compute(){
+  var T=state.mode==='hold'?null:state.tfr;
+  R=run(T);LO=run(0.9);HI=run(1.8);[R,LO,HI].forEach(function(S){S.forEach(function(r){r.gen=genAdults(r);});});
+  render();
+}
+
+/* ---------- chart infra ---------- */
+function niceTicks(lo,hi,n){var span=hi-lo,step=Math.pow(10,Math.floor(Math.log10(span/n))),err=span/n/step;
+  step*= err>=7?10:err>=3?5:err>=1.5?2:1;var s=Math.floor(lo/step)*step,e=Math.ceil(hi/step)*step,r=[];
+  for(var v=s;v<=e+step/2;v+=step)r.push(+v.toFixed(10));return r;}
+var tipEl={};
+function mkTip(host){var d=document.createElement('div');d.className='tip';host.appendChild(d);return d;}
+function setTip(host,tip,i,xPix,info){
+  tip.textContent='';
+  var t=document.createElement('div');t.className='t';t.textContent=info.title;tip.appendChild(t);
+  info.rows.forEach(function(r){var row=document.createElement('div');row.className='r';var l=document.createElement('span');
+    if(r.color){var k=document.createElement('i');k.className='k';k.style.borderColor=r.color;l.appendChild(k);}
+    l.appendChild(document.createTextNode(r.label));var v=document.createElement('b');v.textContent=r.value;row.appendChild(l);row.appendChild(v);tip.appendChild(row);});
+  tip.style.display='block';
+  var w=tip.offsetWidth,hw=host.clientWidth,left=xPix+14;if(left+w>hw)left=xPix-w-14;if(left<0)left=0;
+  tip.style.left=left+'px';tip.style.top='8px';
+}
+/* generic year-axis chart. cfg:{h,yMin,yMax,yFmt,marks(sx,sy,W,H)->svg string,tip(i)->info,yTitle,ref} */
+function drawXY(host,cfg){
+  var W=Math.max(300,host.clientWidth),H=cfg.h||260,m={l:48,r:18,t:10,b:26},iw=W-m.l-m.r,ih=H-m.t-m.b;
+  var ticks=niceTicks(cfg.yMin,cfg.yMax,5),lo=ticks[0],hi=ticks[ticks.length-1];
+  var sx=function(i){return m.l+iw*i/N;},sy=function(v){return m.t+ih*(1-(v-lo)/(hi-lo));};
+  var s='<svg viewBox="0 0 '+W+' '+H+'" width="'+W+'" height="'+H+'" aria-hidden="true">';
+  ticks.forEach(function(v){s+='<line class="gl" x1="'+m.l+'" x2="'+(W-m.r)+'" y1="'+sy(v)+'" y2="'+sy(v)+'"/><text x="'+(m.l-8)+'" y="'+(sy(v)+4)+'" text-anchor="end">'+cfg.yFmt(v)+'</text>';});
+  var xs=W<520?25:10;for(var i=0;i<=N;i+=xs){s+='<text x="'+sx(i)+'" y="'+(H-6)+'" text-anchor="'+(i===0?'start':i===N?'end':'middle')+'">'+(YEAR0+i)+'</text>';}
+  s+='<line class="ax" x1="'+m.l+'" x2="'+(W-m.r)+'" y1="'+sy(lo)+'" y2="'+sy(lo)+'"/>';
+  s+=cfg.marks(sx,sy,W,H,lo,hi);
+  s+='<line class="yrm" x1="'+sx(state.yr)+'" x2="'+sx(state.yr)+'" y1="'+m.t+'" y2="'+(m.t+ih)+'" stroke="var(--ink)" stroke-width="1.5" opacity=".45"/>';
+  s+='<line class="cross" id="'+host.id+'x" y1="'+m.t+'" y2="'+(m.t+ih)+'" x1="0" x2="0" style="display:none"/></svg>';
+  var tip=host.querySelector('.tip');host.innerHTML=s;tip=mkTip(host);host._sx=sx;host._sy=sy;
+  var cross=host.querySelector('.cross'),svg=host.querySelector('svg'),cur=-1;
+  function show(i){i=Math.max(0,Math.min(N,i));cur=i;var x=sx(i);cross.setAttribute('x1',x);cross.setAttribute('x2',x);cross.style.display='';setTip(host,tip,i,x,cfg.tip(i));}
+  function hide(){cross.style.display='none';tip.style.display='none';}
+  function fromEvent(e){var r=svg.getBoundingClientRect(),x=(e.clientX-r.left)*(W/r.width);return Math.round((x-m.l)/iw*N);}
+  host.onpointermove=function(e){show(fromEvent(e));};host.onpointerdown=function(e){show(fromEvent(e));};
+  host.onpointerleave=hide;host.onblur=hide;
+  host.onkeydown=function(e){if(e.key==='ArrowRight'){show((cur<0?0:cur)+1);e.preventDefault();}else if(e.key==='ArrowLeft'){show((cur<0?N:cur)-1);e.preventDefault();}else if(e.key==='Escape')hide();};
+}
+function path(sx,sy,arr){return arr.map(function(v,i){return (i?'L':'M')+sx(i).toFixed(1)+' '+sy(v).toFixed(1);}).join('');}
+function bandPath(sx,sy,lo,hi){var up=hi.map(function(v,i){return (i?'L':'M')+sx(i).toFixed(1)+' '+sy(v).toFixed(1);}).join('');
+  var dn=lo.map(function(v,i){return 'L'+sx(N-i).toFixed(1)+' '+sy(lo[N-i]).toFixed(1);}).join('');return up+dn+'Z';}
+function decMarks(sx,sy,tot){var s='';for(var i=10;i<=N;i+=10){var p=(tot[i]/tot[i-10]-1)*100,col=p<0?'var(--bad)':'var(--good)',x=sx(i),y=sy(tot[i]);
+  s+=endDot(x,y,col)+'<text x="'+x.toFixed(1)+'" y="'+(y-12).toFixed(1)+'" text-anchor="'+(i===N?'end':'middle')+'" style="fill:'+col+';font-weight:700;paint-order:stroke;stroke:var(--surface);stroke-width:4px">'+(p>=0?'+':'−')+fm(Math.abs(p),1)+'%</text>';}return s;}
+function drawDec(){var el=$('dec1');if(!el)return;el.textContent='';for(var i=10;i<=N;i+=10){var a=R[i-10],b=R[i],p=(b.total/a.total-1)*100,d=document.createElement('div'),v=document.createElement('b');
+  v.textContent=(p>=0?'+':'−')+fm(Math.abs(p),1)+'%';v.style.color=p<0?'var(--bad)':'var(--good)';d.appendChild(document.createTextNode('พ.ศ. '+a.yr+'–'+b.yr));d.appendChild(v);
+  d.appendChild(document.createTextNode((b.total>=a.total?'+':'−')+mil(Math.abs(b.total-a.total))+' ล้านคน'));el.appendChild(d);}}
+function decG(sx,sy,g){var s='';for(var i=0;i<=N;i+=10){var v=g[i],col=v<0?'var(--bad)':'var(--good)',x=sx(i),y=sy(v);
+  s+=endDot(x,y,col)+'<text x="'+x.toFixed(1)+'" y="'+(v<0?y+20:y-12).toFixed(1)+'" text-anchor="'+(i===0?'start':i===N?'end':'middle')+'" style="fill:'+col+';font-weight:700;paint-order:stroke;stroke:var(--surface);stroke-width:4px">'+(v>=0?'+':'−')+fm(Math.abs(v),2)+'%</text>';}return s;}
+function drawDec2(){var el=$('dec2');if(!el)return;el.textContent='';for(var i=10;i<=N;i+=10){var a=R[i-10],b=R[i],p=(Math.pow(b.total/a.total,0.1)-1)*100,d=document.createElement('div'),v=document.createElement('b');
+  var bi=0,de=0;for(var j=i-10;j<i;j++){bi+=R[j].births;de+=R[j].deaths;}
+  v.textContent=(p>=0?'+':'−')+fm(Math.abs(p),2)+'% ต่อปี';v.style.color=p<0?'var(--bad)':'var(--good)';d.appendChild(document.createTextNode('พ.ศ. '+a.yr+'–'+b.yr));d.appendChild(v);
+  [['👶 เกิดรวม ',bi],['💀 ตายรวม ',de]].forEach(function(x){var s=document.createElement('span');s.style.display='block';s.textContent=x[0]+mil(x[1])+' ล้านคน (เฉลี่ยปีละ '+thn(x[1]/10)+'คน)';d.appendChild(s);});el.appendChild(d);}}
+function endDot(x,y,col){return '<circle cx="'+x.toFixed(1)+'" cy="'+y.toFixed(1)+'" r="4.5" fill="'+col+'" stroke="var(--surface)" stroke-width="2"/>';}
+
+/* ---------- renderers ---------- */
+function render(){
+  var tot=R.map(function(r){return r.total/1e6;}),lo=LO.map(function(r){return r.total/1e6;}),hi=HI.map(function(r){return r.total/1e6;});
+  var all=tot.concat(lo,hi),mn=Math.min.apply(null,all),mx=Math.max.apply(null,all);
+  var peak=R.reduce(function(b,r){return r.total>b.total?r:b;},R[0]),last=R[N],first=R[0];
+  // KPIs
+  var chg=(last.total/first.total-1)*100,sh65=last.a65/last.total*100,sh65a=first.a65/first.total*100;
+  drawKpis();
+  var k=[['ประชากร '+YEAR0,mil(first.total)+' ล้านคน','ข้อมูลตั้งต้น'],
+    ['จุดสูงสุด',mil(peak.total)+' ล้านคน','พ.ศ. '+peak.yr],
+    ['ประชากร '+last.yr,mil(last.total)+' ล้านคน',(chg>=0?'+':'−')+fm(Math.abs(chg),1)+'% จาก '+YEAR0],
+    ['อายุ 65 ปีขึ้นไป '+last.yr,fm(sh65,1)+'%','จาก '+fm(sh65a,1)+'% ใน '+YEAR0],
+    ['อายุกลางของประชากร '+last.yr,fm(last.median,1)+' ปี','จาก '+fm(first.median,1)+' ปี ใน '+YEAR0]];
+  var cy=crossYear(R,'ad');
+  k.unshift(['Gen Z+ เกินครึ่งของคนอายุ 18+',cy?'พ.ศ. '+cy:'ไม่ถึงภายใน '+last.yr,cy?'ค.ศ. '+(cy-543)+' · ตอนนี้ '+fm(zPlus(first.gen.ad)/first.gen.T*100,1)+'%':'ตอนนี้ '+fm(zPlus(first.gen.ad)/first.gen.T*100,1)+'%']);
+  if(false)k.forEach(function(x){var d=document.createElement('div');d.className='kpi';['l','v','d'].forEach(function(c,j){var e=document.createElement('div');e.className=c;e.textContent=x[j];d.appendChild(e);});kp.appendChild(d);});
+  var peakTxt=peak.t===0?'ประชากรเริ่มลดลงตั้งแต่ปีแรก':peak.t===N?'ประชากรยังเพิ่มขึ้นตลอดช่วงที่ฉาย':'ประชากรถึงจุดสูงสุดราว พ.ศ. '+peak.yr+' ที่ '+mil(peak.total)+' ล้านคน';
+  $('sum1').textContent=peakTxt+' แล้ว'+(peak.t===N?'':'ลดเหลือ '+mil(last.total)+' ล้านคนใน พ.ศ. '+last.yr+' ('+(chg>=0?'+':'−')+fm(Math.abs(chg),1)+'% จากปัจจุบัน)')+' เมื่อ TFR '+(state.mode==='hold'?'คงที่ที่ '+fm(R[0].tfr,2):'ไปที่ '+fm(R[20].tfr,2))+' (พื้นที่นี้: '+geo.n+')';
+  if(peak.t===N)$('sum1').textContent='ประชากรยังเพิ่มขึ้นตลอดช่วงที่ฉาย ถึง '+mil(last.total)+' ล้านคนใน พ.ศ. '+last.yr+' (พื้นที่นี้: '+geo.n+')';
+  if(peak.t===0&&false)$('sum1').textContent='';
+
+  drawXY($('c1'),{h:380,yMin:mn*0.97,yMax:mx*1.02,yFmt:function(v){return fm(v,v<10?1:0);},
+    marks:function(sx,sy){return '<path d="'+bandPath(sx,sy,lo,hi)+'" fill="var(--band)"/><path d="'+path(sx,sy,tot)+'" fill="none" stroke="var(--s1)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>'+endDot(sx(0),sy(tot[0]),'var(--s1)')+decMarks(sx,sy,tot);},
+    tip:function(i){var r=R[i];return {title:be(r.yr),rows:[{label:'สถานการณ์ที่เลือก',value:mil(r.total)+' ล้านคน',color:'var(--s1)'},{label:'TFR 0.9',value:mil(LO[i].total)+' ล้านคน'},{label:'TFR 1.8',value:mil(HI[i].total)+' ล้านคน'},{label:'เทียบ '+YEAR0,value:(r.total>=first.total?'+':'−')+fm(Math.abs(r.total/first.total-1)*100,1)+'%'}]};}});
+
+  var g=R.map(function(r){return r.g;}),gl=LO.map(function(r){return r.g;}),gh=HI.map(function(r){return r.g;});
+  var gall=g.concat(gl,gh),gmn=Math.min.apply(null,gall.concat([0])),gmx=Math.max.apply(null,gall.concat([0]));
+  drawXY($('c2'),{h:290,yMin:gmn-0.1,yMax:gmx+0.1,yFmt:function(v){return fm(v,1);},
+    marks:function(sx,sy){var z=sy(0);return '<path d="'+bandPath(sx,sy,gl,gh)+'" fill="var(--band)"/><line class="ref" x1="'+sx(0)+'" x2="'+sx(N)+'" y1="'+z+'" y2="'+z+'"/><text x="'+(sx(N))+'" y="'+(z-6)+'" text-anchor="end">0% = ประชากรคงที่</text><path d="'+path(sx,sy,g)+'" fill="none" stroke="var(--s1)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>'+decG(sx,sy,g);},
+    tip:function(i){var r=R[i];return {title:be(r.yr),rows:[{label:'อัตราเพิ่ม',value:(r.g>=0?'+':'−')+fm(Math.abs(r.g),2)+'%',color:'var(--s1)'},{label:'เกิด',value:fm(r.births/r.total*1000,1)+' ต่อพันคน'},{label:'ตาย',value:fm(r.deaths/r.total*1000,1)+' ต่อพันคน'},{label:'ผู้เกิดทั้งปี',value:thn(r.births)+'คน'},{label:'ผู้เสียชีวิตทั้งปี',value:thn(r.deaths)+'คน'},{label:'TFR',value:fm(r.tfr,2)}]};}});
+
+  var s014=R.map(function(r){return r.a014/r.total*100;}),s65=R.map(function(r){return r.a65/r.total*100;}),s1564=R.map(function(r){return r.a1564/r.total*100;});
+  drawXY($('c3'),{h:400,yMin:0,yMax:100,yFmt:function(v){return fm(v)+'%';},
+    marks:function(sx,sy){
+      var bot=s014.map(function(){return 0;});
+      function layer(lowArr,highArr,col){return '<path d="'+bandPath(sx,sy,lowArr,highArr)+'" fill="'+col+'" stroke="var(--surface)" stroke-width="2"/>';}
+      var c1=s014,c2=s014.map(function(v,i){return v+s1564[i];}),c3=c2.map(function(){return 100;});
+      return layer(bot,c1,'var(--g2)')+layer(c1,c2,'var(--g6)')+layer(c2,c3,'var(--g1)')+
+        '<text x="'+(sx(N)-6)+'" y="'+(sy(100-s65[N]/2)+4)+'" text-anchor="end" style="fill:#191919;font-weight:600">'+fm(s65[N],0)+'%</text>'+
+        '<text x="'+(sx(0)+6)+'" y="'+(sy(100-s65[0]/2)+4)+'" style="fill:#191919;font-weight:600">'+fm(s65[0],0)+'%</text>';},
+    tip:function(i){var r=R[i];return {title:be(r.yr),rows:[{label:'0–14 ปี',value:fm(s014[i],1)+'%',color:'var(--g2)'},{label:'15–64 ปี',value:fm(s1564[i],1)+'%',color:'var(--g6)'},{label:'65 ปีขึ้นไป',value:fm(s65[i],1)+'%',color:'var(--g1)'},{label:'ภาระพึ่งพิง',value:fm((r.a014+r.a65)/r.a1564*100,0)+' ต่อ 100'},{label:'ผู้สูงอายุต่อเด็ก',value:fm(r.a65/r.a014*100,0)+' ต่อ 100'},{label:'อายุกลางของประชากร',value:fm(r.median,1)+' ปี'},{label:'อายุคาดเฉลี่ย ช/ญ',value:fm(r.e0m,1)+' / '+fm(r.e0f,1)}]};}});
+
+  var neg=-1;for(var i2=0;i2<=N;i2++){if(R[i2].g<0){neg=i2;break;}}var gmin=Math.min.apply(null,g),gminY=R[g.indexOf(gmin)].yr;
+  $('sum2').textContent=(neg<0?'อัตราเพิ่มยังเป็นบวกตลอดช่วงที่ฉาย':neg===0?'ประชากรลดลงตั้งแต่ปีแรก':'อัตราเพิ่มเริ่มติดลบตั้งแต่ พ.ศ. '+R[neg].yr)+(gmin<0?' และลดลงเร็วที่สุด '+fm(Math.abs(gmin),2)+'% ต่อปี ใน พ.ศ. '+gminY:'')+' (พื้นที่นี้: '+geo.n+')';
+  drawDec();drawDec2();
+  drawPyramid();
+  drawVoters();
+  drawAgeNow();
+  drawRO();
+  mapCompute();
+  drawTable();
+}
+
+function drawKpis(){
+  var r=R[state.yr],first=R[0],last=R[N],peak=R.reduce(function(b,x){return x.total>b.total?x:b;},R[0]),cy=crossYear(R,'ad'),sh=zPlus(r.gen.ad)/r.gen.T*100,ch=(r.total/first.total-1)*100;
+  if($('yr2O'))$('yr2O').textContent='พ.ศ. '+r.yr;
+  var k=[['Gen Z+ เกินครึ่งของคนอายุ 18+',cy?'พ.ศ. '+cy:'ไม่ถึงภายใน '+last.yr,'พ.ศ. '+r.yr+': '+fm(sh,1)+'%'+(cy?' · เกินครึ่ง ค.ศ. '+(cy-543):'')],
+    ['ประชากร พ.ศ. '+r.yr,mil(r.total)+' ล้านคน',state.yr===0?'ข้อมูลตั้งต้น':(ch>=0?'+':'−')+fm(Math.abs(ch),1)+'% จาก '+YEAR0],
+    ['จุดสูงสุด',mil(peak.total)+' ล้านคน','พ.ศ. '+peak.yr],
+    ['อัตราเพิ่ม พ.ศ. '+r.yr,(r.g>=0?'+':'−')+fm(Math.abs(r.g),2)+'%','เกิด '+thn(r.births)+'คน · ตาย '+thn(r.deaths)+'คน'],
+    ['อายุ 65 ปีขึ้นไป '+r.yr,fm(r.a65/r.total*100,1)+'%','จาก '+fm(first.a65/first.total*100,1)+'% ใน '+YEAR0],
+    ['อายุกลางของประชากร '+r.yr,fm(r.median,1)+' ปี','ครึ่งหนึ่งอายุน้อยกว่านี้ · จาก '+fm(first.median,1)+' ปี ใน '+YEAR0]];
+  var kp=$('kpis');kp.textContent='';
+  k.forEach(function(x){var d=document.createElement('div');d.className='kpi';['l','v','d'].forEach(function(c,j){var e=document.createElement('div');e.className=c;e.textContent=x[j];d.appendChild(e);});kp.appendChild(d);});
+}
+function markYears(){['c1','c2','c3','c5'].forEach(function(id){var h=$(id),l=h.querySelector('.yrm');if(l&&h._sx){var x=h._sx(state.yr);l.setAttribute('x1',x);l.setAttribute('x2',x);}});}
+var timer=null,ICO_P='<path d="M7 4l13 8-13 8z"/>',ICO_S='<path d="M6 4h4v16H6zM14 4h4v16h-4z"/>';
+function setIcons(p){Array.prototype.forEach.call(document.querySelectorAll('button.play'),function(b){b.querySelector('svg').innerHTML=p?ICO_S:ICO_P;b.setAttribute('aria-label',p?'หยุด':'เล่นทีละปี');});}
+function stop(){if(timer){clearInterval(timer);timer=null;}setIcons(false);}
+function drawAgeNow(){var r=R[state.yr],t=r.total,v=[r.a014/t*100,r.a1564/t*100,r.a65/t*100],bar=$('ageBar').children;
+  for(var i=0;i<3;i++){bar[i].style.flexGrow=v[i];bar[i].textContent=v[i]>=7?fm(v[i],1)+'%':'';}
+  $('yr3O').textContent='พ.ศ. '+r.yr;$('yr3').value=state.yr;
+  var st=$('ageStats');st.textContent='';
+  [['0–14 ปี',fm(v[0],1)+'% · '+mil(r.a014)+' ล้าน'],['15–64 ปี',fm(v[1],1)+'% · '+mil(r.a1564)+' ล้าน'],['65 ปีขึ้นไป',fm(v[2],1)+'% · '+mil(r.a65)+' ล้าน'],['ภาระพึ่งพิง',fm((r.a014+r.a65)/r.a1564*100,0)+' ต่อวัยทำงาน 100 คน'],['ผู้สูงอายุต่อเด็ก 100 คน',fm(r.a65/r.a014*100,0)]].forEach(function(x){
+    var sp=document.createElement('span');sp.appendChild(document.createTextNode(x[0]+' '));var b=document.createElement('b');b.textContent=x[1];sp.appendChild(b);st.appendChild(sp);});}
+function buildYC(){Array.prototype.forEach.call(document.querySelectorAll('.yc'),function(h){var n=h.dataset.n;
+  h.className='ycw';h.innerHTML='<div class="field"><label for="yr'+n+'">เลือกปี <output id="yr'+n+'O"></output></label><div style="display:flex;gap:12px;align-items:center"><button class="play" id="play'+n+'" type="button" aria-label="เล่นทีละปี"><svg viewBox="0 0 24 24"><path d="M7 4l13 8-13 8z"/></svg></button><input id="yr'+n+'" type="range" min="0" max="50" step="1" value="0" style="flex:1;min-width:0"></div></div><div class="ro" id="ro'+n+'"></div>';
+  $('play'+n).onclick=play;$('yr'+n).oninput=function(){stop();state.yr=+this.value;showYear();};});}
+function roSet(n,items){var el=$('ro'+n);if(!el)return;el.textContent='';$('yr'+n+'O').textContent='พ.ศ. '+(YEAR0+state.yr);$('yr'+n).value=state.yr;
+  items.forEach(function(x){var sp=document.createElement('span');sp.appendChild(document.createTextNode(x[0]+' '));var b=document.createElement('b');b.textContent=x[1];sp.appendChild(b);el.appendChild(sp);});}
+function sgn(v,d){return (v>=0?'+':'−')+fm(Math.abs(v),d);}
+function drawRO(){var i=state.yr,r=R[i],f=R[0];
+  roSet(4,[['ประชากร',mil(r.total)+' ล้านคน'],['เทียบ 2569',sgn((r.total/f.total-1)*100,1)+'%'],['ช่วง TFR 0.9–1.8',mil(LO[i].total)+'–'+mil(HI[i].total)+' ล้าน'],['ชาย / หญิง',mil(sum(r.m,0,96))+' / '+mil(sum(r.f,0,96))+' ล้าน']]);
+  roSet(5,[['อัตราเพิ่ม',sgn(r.g,2)+'%'],['เกิด',thn(r.births)+'คน'],['ตาย',thn(r.deaths)+'คน'],['เกิดลบตาย',(r.births>=r.deaths?'+':'−')+thn(Math.abs(r.births-r.deaths))+'คน'],['TFR',fm(r.tfr,2)]]);
+  var G=r.gen,z=zPlus(G.ad);
+  roSet(6,[['Gen Z+ ในคนอายุ 18+',fm(z/G.T*100,1)+'% · '+mil(z)+' ล้าน'],['Gen Z',fm(G.ad[ZI]/G.T*100,1)+'%'],['Gen Y',fm(G.ad[3]/G.T*100,1)+'%'],['Gen X',fm(G.ad[2]/G.T*100,1)+'%'],['คนอายุ 18+',mil(G.T)+' ล้าน']]);
+  markDots();}
+function markDots(){var defs=[['c1',function(i){return R[i].total/1e6;}],['c2',function(i){return R[i].g;}],['c5',function(i){return zPlus(R[i].gen.ad)/R[i].gen.T*100;}]];
+  defs.forEach(function(d){var h=$(d[0]);if(!h||!h._sx||!h._sy)return;var svg=h.querySelector('svg'),c=svg.querySelector('.yrdot');
+    if(!c){c=document.createElementNS('http://www.w3.org/2000/svg','circle');c.setAttribute('class','yrdot');c.setAttribute('r','6');c.setAttribute('fill','var(--ink)');c.setAttribute('stroke','var(--surface)');c.setAttribute('stroke-width','2');svg.appendChild(c);}
+    c.setAttribute('cx',h._sx(state.yr));c.setAttribute('cy',h._sy(d[1](state.yr)));});}
+function showYear(){['yr','yr2','yr3'].forEach(function(id){if($(id))$(id).value=state.yr;});drawKpis();drawPyramid();markYears();drawAgeNow();drawRO();mapYear();}
+function play(){if(timer){stop();return;}if(state.yr>=N)state.yr=0;setIcons(true);showYear();timer=setInterval(function(){if(state.yr>=N){stop();return;}state.yr++;showYear();},400);}
+
+function drawPyramid(){
+  var host=$('c4'),r=R[state.yr],b=R[0];$('yrO').textContent='พ.ศ. '+r.yr;$('pyY').textContent='พ.ศ. '+r.yr;
+  var W=Math.max(300,host.clientWidth),H=PYH,m={l:16,r:16,t:24,b:30},cx=W/2,half=(W-m.l-m.r)/2-24,rowH=(H-m.t-m.b)/96;
+  var mx=0;[r,b].forEach(function(z){for(var a=0;a<96;a++){mx=Math.max(mx,z.m[a],z.f[a]);}});
+  var ticks=niceTicks(0,mx/1000,3),top=ticks[ticks.length-1]*1000,sw=function(v){return half*v/top;};
+  var yA=function(a){return m.t+(95-a)*rowH;};
+  var s='<svg viewBox="0 0 '+W+' '+H+'" width="'+W+'" height="'+H+'" aria-hidden="true">';
+  ticks.forEach(function(t){var d=sw(t*1000);[-1,1].forEach(function(sg){var x=cx+sg*d;s+='<line class="gl" x1="'+x+'" x2="'+x+'" y1="'+m.t+'" y2="'+(H-m.b)+'"/><text x="'+x+'" y="'+(H-m.b+16)+'" text-anchor="middle">'+fm(t)+'K</text>';});});
+  [0,20,40,60,80,95].forEach(function(a){s+='<text x="'+m.l+'" y="'+(yA(a)+rowH/2+4)+'" text-anchor="start" style="paint-order:stroke;stroke:var(--surface);stroke-width:4px">'+(a===95?'95+':a)+' ปี</text>';});
+  var rows='',band={};for(var a=0;a<96;a++){var y=yA(a),g=genOf(r.yr-a),col=GENS[g].c;
+    rows+='<rect x="'+(cx-sw(r.m[a]))+'" y="'+y+'" width="'+sw(r.m[a])+'" height="'+(rowH-0.6)+'" fill="'+col+'"/><rect x="'+cx+'" y="'+y+'" width="'+sw(r.f[a])+'" height="'+(rowH-0.6)+'" fill="'+col+'"/>';
+    if(!band[g])band[g]={lo:a,hi:a};band[g].hi=a;}
+  s+=rows;
+  var present=Object.keys(band).map(Number).sort(function(x,y){return x-y;});
+  present.forEach(function(g){var b2=band[g];if(b2.hi>b2.lo){var yb=yA(b2.lo)+rowH;s+='<line x1="'+m.l+'" x2="'+(W-m.r)+'" y1="'+yb+'" y2="'+yb+'" stroke="var(--ink2)" stroke-width="1" opacity=".35"/>';}
+    var hgt=(b2.hi-b2.lo+1)*rowH;if(hgt>=16){var ym=(yA(b2.hi)+yA(b2.lo)+rowH)/2;
+      var ageR=(b2.lo===b2.hi?b2.lo:b2.lo+'–'+(b2.hi===95?'95+':b2.hi));
+      s+='<text x="'+(W-m.r)+'" y="'+(ym+4)+'" text-anchor="end" style="fill:var(--ink);font-weight:600;paint-order:stroke;stroke:var(--surface);stroke-width:4px">'+GENS[g].n+'</text>';
+      if(hgt>=34)s+='<text x="'+(W-m.r)+'" y="'+(ym+19)+'" text-anchor="end" style="paint-order:stroke;stroke:var(--surface);stroke-width:4px">อายุ '+ageR+'</text>';}});
+  var y18=yA(VOTE)+rowH;s+='<line class="ref" x1="'+m.l+'" x2="'+(W-m.r)+'" y1="'+y18+'" y2="'+y18+'" style="stroke:var(--ink)"/><text x="'+(m.l+44)+'" y="'+(y18-4)+'" style="fill:var(--ink);font-weight:600;paint-order:stroke;stroke:var(--surface);stroke-width:4px">อายุ 18 (เลือกตั้งได้)</text>';
+  var zB=r.yr-2540;if(zB>=VOTE&&zB<95){var yB=yA(zB),zN=zPlus(r.gen.ad),zW=zN>r.gen.T/2,shB=(zW?zN:r.gen.T-zN)/r.gen.T*100;
+    s+='<line x1="'+m.l+'" x2="'+(W-m.r)+'" y1="'+yB+'" y2="'+yB+'" stroke="var(--ink)" stroke-width="3"/>';
+    s+='<text x="'+cx+'" y="'+(zW?yB+17:yB-7)+'" text-anchor="middle" style="fill:var(--ink);font-weight:700;paint-order:stroke;stroke:var(--surface);stroke-width:4px">'+(zW?'▼ เสียงข้างมาก: Gen Z และรุ่นถัดไป ':'▲ เสียงข้างมาก: Gen Y ขึ้นไป ')+fm(shB,1)+'%</text>';}
+  if($('maj').checked){
+    var T18=0;for(var a2=VOTE;a2<96;a2++)T18+=r.m[a2]+r.f[a2];
+    var acc=0,a50=VOTE;for(a2=VOTE;a2<96;a2++){acc+=r.m[a2]+r.f[a2];if(acc>=T18/2){a50=a2;break;}}
+    var y50=yA(a50);
+    s+='<line x1="'+m.l+'" x2="'+(W-m.r)+'" y1="'+y50+'" y2="'+y50+'" stroke="var(--ink)" stroke-width="2.5"/>';
+    s+='<text x="'+(m.l+44)+'" y="'+(y50-5)+'" style="fill:var(--ink);font-weight:700;paint-order:stroke;stroke:var(--surface);stroke-width:4px">ครึ่งหนึ่งของคนอายุ 18+ อายุไม่เกิน '+a50+' ปี ('+fm(T18/2e6,1)+' ล้านคน)</text>';
+    var zTop=r.yr-2540;if(zTop>=VOTE&&zTop<95){var yz=yA(zTop);s+='<line x1="'+m.l+'" x2="'+(W-m.r)+'" y1="'+yz+'" y2="'+yz+'" stroke="#b8860b" stroke-width="2.5" stroke-dasharray="2 3"/>';}
+  }
+  legend($('pyLeg'),present);
+  updMaj(r);
+  function outline(arr,sg){var d='';for(var a=0;a<96;a++){var y=yA(a),x=cx+sg*sw(arr[a]);d+=(a?'L':'M')+x+' '+(y+rowH)+'L'+x+' '+y;}return '<path d="'+d+'" fill="none" stroke="var(--ink2)" stroke-width="1.5" stroke-dasharray="6 4"/>';}
+  if(state.yr>0)s+=outline(b.m,-1)+outline(b.f,1);
+  s+='<line class="ax" x1="'+cx+'" x2="'+cx+'" y1="'+m.t+'" y2="'+(H-m.b)+'"/><text x="'+(cx-8)+'" y="'+(m.t-8)+'" text-anchor="end">ชาย</text><text x="'+(cx+8)+'" y="'+(m.t-8)+'">หญิง</text>';
+  s+='<rect id="pyhl" x="'+m.l+'" width="'+(W-m.l-m.r)+'" height="'+rowH+'" fill="var(--ink2)" opacity=".15" style="display:none"/></svg>';
+  host.innerHTML=s;var tip=mkTip(host),hl=host.querySelector('#pyhl'),svg=host.querySelector('svg'),cur=-1;
+  function show(a,px){a=Math.max(0,Math.min(95,a));cur=a;hl.setAttribute('y',yA(a));hl.style.display='';
+    var gg=GENS[genOf(r.yr-a)];setTip(host,tip,a,px,{title:'อายุ '+(a===95?'95 ปีขึ้นไป':a+' ปี')+' · พ.ศ. '+r.yr,rows:[{label:'เจเนอเรชัน',value:gg.n,color:gg.c},{label:'เกิดราว',value:'พ.ศ. '+(r.yr-a)},{label:'ชาย',value:fm(r.m[a])+' คน'},{label:'หญิง',value:fm(r.f[a])+' คน'},{label:'ชาย พ.ศ. '+YEAR0,value:fm(b.m[a])},{label:'หญิง พ.ศ. '+YEAR0,value:fm(b.f[a])}]});}
+  function ev(e){var rc=svg.getBoundingClientRect(),y=(e.clientY-rc.top)*(H/rc.height),x=(e.clientX-rc.left)*(W/rc.width);show(95-Math.floor((y-m.t)/rowH),x);}
+  host.onpointermove=ev;host.onpointerdown=ev;host.onpointerleave=function(){hl.style.display='none';tip.style.display='none';};host.onblur=host.onpointerleave;
+  host.onkeydown=function(e){if(e.key==='ArrowUp'){show((cur<0?0:cur)+1,W/2);e.preventDefault();}else if(e.key==='ArrowDown'){show((cur<0?95:cur)-1,W/2);e.preventDefault();}};
+}
+
+function drawVoters(){
+  var used=[];GENS.forEach(function(_,g){if(R.some(function(r){return r.gen.ad[g]>0;}))used.push(g);});
+  legend($('vLeg'),used);
+  var sh=R.map(function(r){return r.gen.ad.map(function(v){return v/r.gen.T*100;});});
+  var zp=sh.map(function(x){return zPlus(x);}),cy=crossYear(R,'ad'),cyAll=crossYear(R,'all');
+  var zOnly=sh.map(function(x){return x[ZI];}),zMax=Math.max.apply(null,zOnly),zMaxY=R[zOnly.indexOf(zMax)].yr;
+  var lowC=crossYear(LO,'ad'),hiC=crossYear(HI,'ad');
+  var f0=R[0],z0=zPlus(f0.gen.ad),sp=$('sumV');sp.textContent='';
+  function add(t,b){sp.appendChild(document.createTextNode(t));if(b){var e=document.createElement('b');e.textContent=b;sp.appendChild(e);}}
+  add('ปัจจุบัน พ.ศ. '+f0.yr+' Gen Z และรุ่นถัดไปที่อายุ 18 ปีขึ้นไป (วัยที่มีสิทธิเลือกตั้ง) มี ',fm(z0/1e6,1)+' ล้านคน');
+  add(' คิดเป็น ',fm(zp[0],1)+'%');add(' ของคนอายุ 18 ปีขึ้นไปทั้งหมด '+fm(f0.gen.T/1e6,1)+' ล้านคน ');
+  if(cy){var cR=R[cy-YEAR0],cz=zPlus(cR.gen.ad);add('ต้องใช้เวลาอีก ',(cy-YEAR0)+' ปี');add(' จึงจะเป็นเสียงข้างมาก คือใน ','พ.ศ. '+cy+' (ค.ศ. '+(cy-543)+')');add(' ตอนนั้นจะมี '+fm(cz/1e6,1)+' ล้านคน หรือ '+fm(cz/cR.gen.T*100,1)+'% ของคนอายุ 18 ปีขึ้นไป');}
+  else add('และยังไม่เป็นเสียงข้างมากภายใน พ.ศ. '+R[N].yr);
+  var txt='Gen Z กลุ่มเดียว';
+  txt+=''+' · Gen Z กลุ่มเดียวมีสัดส่วนสูงสุด '+fm(zMax,1)+'% ราว พ.ศ. '+zMaxY+' จึงไม่มีทางเป็นเสียงข้างมากได้ลำพัง';
+  if(lowC&&hiC&&lowC!==hiC)txt+=' · ช่วง TFR 0.9–1.8 ให้ปีที่เกินครึ่งต่างกันไม่มาก ('+Math.min(lowC,hiC)+'–'+Math.max(lowC,hiC)+') เพราะคนส่วนใหญ่ที่จะอายุ 18+ ในช่วงนั้นเกิดแล้ว';
+  else if(lowC&&lowC===hiC)txt+=' · ปีนี้แทบไม่ขึ้นกับ TFR (ช่วง 0.9–1.8 ให้ปีเดียวกัน) เพราะคนส่วนใหญ่ที่จะอายุ 18+ ในปีนั้นเกิดแล้ว';
+  if(cyAll)txt+=' · หากนับประชากรทุกวัย Gen Z+ เกินครึ่งตั้งแต่ พ.ศ. '+cyAll;
+  txt=txt.replace('Gen Z กลุ่มเดียว · ','');$('sumV2').textContent=txt;
+  drawXY($('c5'),{h:340,yMin:0,yMax:100,yFmt:function(v){return fm(v)+'%';},
+    marks:function(sx,sy){
+      var order=used.slice().reverse(),base=R.map(function(){return 0;}),out='';
+      order.forEach(function(g){var top=base.map(function(b,i){return b+sh[i][g];});
+        out+='<path d="'+bandPath(sx,sy,base,top)+'" fill="'+GENS[g].c+'" stroke="var(--surface)" stroke-width="1.5"/>';base=top;});
+      var y50=sy(50);
+      out+='<line class="ref" x1="'+sx(0)+'" x2="'+sx(N)+'" y1="'+y50+'" y2="'+y50+'"/>';
+      out+='<path d="'+path(sx,sy,zp)+'" fill="none" stroke="var(--ink)" stroke-width="2.5" stroke-linejoin="round"/>';
+      out+='<text x="'+(sx(0)+6)+'" y="'+(y50-6)+'" style="fill:var(--ink);font-weight:600;paint-order:stroke;stroke:var(--surface);stroke-width:4px">50% เสียงข้างมาก</text>';
+      if(cy){var i=cy-YEAR0,x=sx(i),y=sy(zp[i]);
+        out+='<line x1="'+x+'" x2="'+x+'" y1="'+sy(100)+'" y2="'+sy(0)+'" stroke="var(--ink)" stroke-width="1"/>'+endDot(x,y,'var(--ink)');
+        var anc=i>N*0.7?'end':'start',dx=anc==='end'?-8:8;
+        out+='<text x="'+(x+dx)+'" y="'+(sy(100)+16)+'" text-anchor="'+anc+'" style="fill:var(--ink);font-weight:700;paint-order:stroke;stroke:var(--surface);stroke-width:4px">พ.ศ. '+cy+' Gen Z+ เกินครึ่ง</text>';}
+      return out;},
+    tip:function(i){var r=R[i],rows=[{label:'Gen Z และรุ่นถัดไป',value:fm(zp[i],1)+'%'}];
+      used.slice().reverse().forEach(function(g){if(r.gen.ad[g]>0)rows.push({label:GENS[g].n,value:fm(sh[i][g],1)+'% · '+fm(r.gen.ad[g]/1e6,1)+' ล้าน',color:GENS[g].c});});
+      rows.push({label:'คนอายุ 18+ ทั้งหมด',value:fm(r.gen.T/1e6,1)+' ล้าน'});
+      return {title:be(r.yr),rows:rows};}});
+}
+function updMaj(r){
+  var box=$('majInfo');box.hidden=!$('maj').checked;if(box.hidden)return;
+  var G=r.gen,z=zPlus(G.ad),cy=crossYear(R,'ad');
+  $('majNow').textContent='';
+  var p=$('majNow');p.appendChild(document.createTextNode('พ.ศ. '+r.yr+': Gen Z และรุ่นถัดไปที่อายุ 18+ '));var b1=document.createElement('b');b1.textContent=fm(z/1e6,1)+' ล้านคน ('+fm(z/G.T*100,1)+'%)';p.appendChild(b1);
+  p.appendChild(document.createTextNode(' จากคนอายุ 18+ ทั้งหมด '+fm(G.T/1e6,1)+' ล้านคน'+(z>G.T/2?' · เกินครึ่งแล้ว':' · ต้องการอีก '+fm((G.T/2-z)/1e6,1)+' ล้านคนจึงจะถึงครึ่ง')));
+  var q=$('majCross');q.textContent='';
+  if(cy){var c=R[cy-YEAR0],cz=zPlus(c.gen.ad);q.appendChild(document.createTextNode('เกินครึ่งครั้งแรก: '));var b2=document.createElement('b');b2.textContent='พ.ศ. '+cy+' (ค.ศ. '+(cy-543)+')';q.appendChild(b2);
+    q.appendChild(document.createTextNode(' ตอนนั้น Gen Z+ อายุ 18+ มี '+fm(cz/1e6,2)+' ล้านคน จากคนอายุ 18+ '+fm(c.gen.T/1e6,2)+' ล้านคน ('+fm(cz/c.gen.T*100,1)+'%) ประชากรทั้งพื้นที่ '+fm(c.total/1e6,2)+' ล้านคน'));
+    $('majGo').hidden=false;$('majGo').textContent='ไปที่ พ.ศ. '+cy;$('majGo').onclick=function(){stop();state.yr=cy-YEAR0;showYear();};}
+  else{q.textContent='ไม่เกินครึ่งภายใน พ.ศ. '+R[N].yr+' ตามสมมติฐานนี้';$('majGo').hidden=true;}
+}
+/* ---------- province map ---------- */
+var GEO=null,MP=[],MRES={},MCUM=[],mpaths={};
+function hex2rgb(h){h=h.trim().replace('#','');return [parseInt(h.slice(0,2),16),parseInt(h.slice(2,4),16),parseInt(h.slice(4,6),16)];}
+function lin(c){c/=255;return c<=0.04045?c/12.92:Math.pow((c+0.055)/1.055,2.4);}
+function unlin(c){c=c<=0.0031308?12.92*c:1.055*Math.pow(c,1/2.4)-0.055;return Math.round(Math.max(0,Math.min(1,c))*255);}
+function toLab(rgb){var r=lin(rgb[0]),g=lin(rgb[1]),b=lin(rgb[2]);var l=Math.cbrt(0.4122214708*r+0.5363325363*g+0.0514459929*b),m=Math.cbrt(0.2119034982*r+0.6806995451*g+0.1073969566*b),s2=Math.cbrt(0.0883024619*r+0.2817188376*g+0.6299787005*b);
+  return [0.2104542553*l+0.7936177850*m-0.0040720468*s2,1.9779984951*l-2.4285922050*m+0.4505937099*s2,0.0259040371*l+0.7827717662*m-0.8086757660*s2];}
+function fromLab(L){var l=Math.pow(L[0]+0.3963377774*L[1]+0.2158037573*L[2],3),m=Math.pow(L[0]-0.1055613458*L[1]-0.0638541728*L[2],3),s2=Math.pow(L[0]-0.0894841775*L[1]-1.2914855480*L[2],3);
+  return 'rgb('+unlin(4.0767416621*l-3.3077115913*m+0.2309699292*s2)+','+unlin(-1.2684380046*l+2.6097574011*m-0.3413193965*s2)+','+unlin(-0.0041960863*l-0.7034186147*m+1.7076147010*s2)+')';}
+var MLO,MHI,MX;
+function mapColors(){var cs=getComputedStyle(document.documentElement);MLO=toLab(hex2rgb(cs.getPropertyValue('--mlo')));MHI=toLab(hex2rgb(cs.getPropertyValue('--mhi')));MX=cs.getPropertyValue('--mx').trim();}
+function mcol(v){if(v>0.5)return MX;var t=Math.max(0,Math.min(1,(v-0.10)/0.40));return fromLab([MLO[0]+(MHI[0]-MLO[0])*t,MLO[1]+(MHI[1]-MLO[1])*t,MLO[2]+(MHI[2]-MLO[2])*t]);}
+function zShares(m0,f0,target,imp){ // Gen Z+ share of 18+, years 0..N
+  var m=Float64Array.from(m0),f=Float64Array.from(f0),t0=tfr0(m0,f0),out=new Float64Array(N+1);
+  for(var t=0;t<=N;t++){var yr=YEAR0+t,z=0,T=0;for(var a=VOTE;a<96;a++){var v=m[a]+f[a];T+=v;if(yr-a>=2540)z+=v;}out[t]=z/T;if(t===N)break;
+    var k=Math.exp(-imp*t),tfr=t0+(target-t0)*Math.min(1,t/20),fb=0;for(a=15;a<50;a++)fb+=f[a]*W[a];
+    var births=fb*tfr,nm=new Float64Array(96),nf=new Float64Array(96);
+    for(a=1;a<96;a++){nm[a]=m[a-1]*Math.exp(-MU.M[a-1]*k);nf[a]=f[a-1]*Math.exp(-MU.F[a-1]*k);}
+    nm[95]+=m[95]*Math.exp(-MU.M[95]*k);nf[95]+=f[95]*Math.exp(-MU.F[95]*k);
+    nm[0]=births*SRB*Math.exp(-0.5*haz(P.M,0.25)*k);nf[0]=births*(1-SRB)*Math.exp(-0.5*haz(P.F,0.25)*k);m=nm;f=nf;}
+  return out;}
+function mapCompute(){if(!GEO)return;var T=state.mode==='hold'?T0nat:state.tfr;
+  MP.forEach(function(p){var s=zShares(p.m,p.f,tfr0(p.m,p.f)*(T/T0nat),state.imp/100),cy=null;for(var i=0;i<=N;i++)if(s[i]>0.5){cy=YEAR0+i;break;}MRES[p.n]={s:s,cy:cy,reg:p.reg};});
+  MCUM=[];for(var i=0;i<=N;i++){var c=0;MP.forEach(function(p){if(MRES[p.n].s[i]>0.5)c++;});MCUM.push(c);}
+  var all=MP.map(function(p){return MRES[p.n].cy;}).filter(Boolean).sort(function(a,b){return a-b;});
+  var t=all.length?'จังหวัดแรกเกินครึ่งใน พ.ศ. '+all[0]:'ยังไม่มีจังหวัดใดเกินครึ่งภายใน พ.ศ. '+(YEAR0+N);
+  if(all.length>=39)t+=' · ครบครึ่งประเทศ (39 จังหวัด) ใน พ.ศ. '+all[38];
+  t+=all.length===77?' · ครบทุกจังหวัดใน พ.ศ. '+all[76]:' · '+(77-all.length)+' จังหวัดยังไม่เกินภายใน พ.ศ. '+(YEAR0+N);
+  $('mSum').textContent=t;
+  var ks=[];function addK(y,l){if(!y)return;for(var q=0;q<ks.length;q++)if(ks[q][0]===y){ks[q][1]+=' · '+l;return;}ks.push([y,l]);}
+  if(all.length)addK(all[0],'จังหวัดแรกเกินครึ่ง');
+  var jump=0,jy=null;for(var q=1;q<=N;q++){var dq=MCUM[q]-MCUM[q-1];if(dq>jump){jump=dq;jy=YEAR0+q;}}
+  if(jy)addK(jy,'เพิ่มมากที่สุด '+jump+' จังหวัด');
+  if(all.length>=39)addK(all[38],'ครบครึ่งประเทศ');
+  addK(crossYear(R,'ad'),'ระดับประเทศเกินครึ่ง');
+  if(all.length===77)addK(all[76],'ครบทุกจังหวัด');
+  ks.sort(function(a,b){return a[0]-b[0];});
+  var kel=$('mKey');kel.textContent='';
+  ks.forEach(function(k){var b=document.createElement('button');b.type='button';b.dataset.y=k[0];b.setAttribute('aria-pressed','false');b.textContent='พ.ศ. '+k[0]+' · '+k[1];b.onclick=function(){stop();state.yr=k[0]-YEAR0;showYear();};kel.appendChild(b);});
+  var srt=MP.slice().sort(function(a,b){return (MRES[a.n].cy||9999)-(MRES[b.n].cy||9999)||MRES[b.n].s[0]-MRES[a.n].s[0];});
+  function nm(l){return l.map(function(p){return p.n+' ('+(MRES[p.n].cy||'ไม่เกิน')+')';}).join(', ');}
+  $('mEnds').textContent='เร็วสุด: '+nm(srt.slice(0,5))+' · ช้าสุด: '+nm(srt.slice(-5).reverse());
+  mapYear();}
+function mapYear(){if(!GEO||!MCUM.length)return;var i=state.yr,yr=YEAR0+i;
+  MP.forEach(function(p){mpaths[p.n].setAttribute('fill',mcol(MRES[p.n].s[i]));});
+  Array.prototype.forEach.call(document.querySelectorAll('#mKey button'),function(b){b.setAttribute('aria-pressed',String(+b.dataset.y===yr));});
+  $('mBigY').textContent=yr;$('mBigS').textContent='เกินครึ่ง '+MCUM[i]+' จังหวัด';$('mCnt').textContent=MCUM[i];
+  var nw=MP.filter(function(p){return MRES[p.n].cy===yr;}).map(function(p){return p.n;}).sort(function(a,b){return a.localeCompare(b,'th');});
+  $('mNewH').textContent='เพิ่งเกินครึ่งใน พ.ศ. '+yr+' ('+nw.length+' จังหวัด)';var el=$('mNew');el.textContent='';
+  if(!nw.length){var sp=document.createElement('span');sp.className='note';sp.textContent='ไม่มีจังหวัดที่ข้ามในปีนี้';el.appendChild(sp);}
+  nw.forEach(function(n){var c=document.createElement('span');c.className='chip';c.textContent=n;el.appendChild(c);});
+  roSet(7,[['จังหวัดที่เกินครึ่ง',MCUM[i]+' จาก 77'],['ระดับประเทศ',fm(zPlus(R[i].gen.ad)/R[i].gen.T*100,1)+'%']]);}
+function mapInit(g){GEO=g;var host=$('map'),w=GEO.w,h=GEO.h;
+  host.innerHTML='<svg viewBox="0 0 '+w+' '+h+'" aria-hidden="true"><text id="mBigY" x="'+(w-8)+'" y="'+(h*0.72)+'" text-anchor="end" font-size="64" style="font-weight:700;fill:var(--ink)"></text><text id="mBigS" x="'+(w-8)+'" y="'+(h*0.72+30)+'" text-anchor="end" font-size="18" style="fill:var(--ink2)"></text><g id="mprovs"></g></svg>';
+  var gEl=host.querySelector('#mprovs'),NS='http://www.w3.org/2000/svg';
+  MP=DATA.filter(function(d){return GEO.p[d.k];}).map(function(d){var reg=d.g.indexOf('(')>=0?d.g.slice(d.g.indexOf('(')+1,-1):'ภาคกลาง';return {n:d.k,m:d.m,f:d.f,reg:reg};});
+  MP.forEach(function(p){var el=document.createElementNS(NS,'path');el.setAttribute('d',GEO.p[p.n].d);el.setAttribute('class','prov');el.dataset.n=p.n;gEl.appendChild(el);mpaths[p.n]=el;});
+  var tip=mkTip(host),cur=null;
+  function show(n,e){if(cur&&cur!==n)mpaths[cur].classList.remove('on');cur=n;mpaths[n].classList.add('on');mpaths[n].parentNode.appendChild(mpaths[n]);var r=MRES[n],i=state.yr;
+    var rc=host.getBoundingClientRect();setTip(host,tip,0,(e.clientX-rc.left)/SC(),{title:n,rows:[{label:'พ.ศ. '+(YEAR0+i),value:fm(r.s[i]*100,1)+'%'},{label:'ตอนนี้ (2569)',value:fm(r.s[0]*100,1)+'%'},{label:'เกินครึ่งใน',value:r.cy?'พ.ศ. '+r.cy:'ไม่เกินภายใน '+(YEAR0+N)},{label:'ภาค',value:r.reg}]});
+    var th=tip.offsetHeight,top=(e.clientY-rc.top)/SC()-th/2;if(top<0)top=0;if(top+th>rc.height/SC())top=rc.height/SC()-th;tip.style.top=top+'px';}
+  function hide(){if(cur)mpaths[cur].classList.remove('on');cur=null;tip.style.display='none';}
+  gEl.addEventListener('pointermove',function(e){var n=e.target.dataset&&e.target.dataset.n;if(n)show(n,e);else hide();});
+  gEl.addEventListener('pointerdown',function(e){var n=e.target.dataset&&e.target.dataset.n;if(n)show(n,e);});
+  host.addEventListener('pointerleave',hide);
+  mapColors();mapCompute();
+  try{window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change',function(){mapColors();mapYear();});}catch(e){}
+  new MutationObserver(function(){mapColors();mapYear();}).observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});}
+function rowsFor(idxs){return idxs.map(function(i){var r=R[i];return [r.yr,mil(r.total),(r.g>=0?'+':'−')+fm(Math.abs(r.g),2),fm(r.births/1000),fm(r.deaths/1000),fm(r.a014/r.total*100,1),fm(r.a1564/r.total*100,1),fm(r.a65/r.total*100,1),fm((r.a014+r.a65)/r.a1564*100,0),fm(r.median,1),fm(zPlus(r.gen.ad)/r.gen.T*100,1),fm(r.e0m,1)+' / '+fm(r.e0f,1)];});}
+function drawTable(){
+  var idx=[];for(var i=0;i<=N;i+=5)idx.push(i);var head=['พ.ศ.','ประชากร (ล้านคน)','อัตราเพิ่ม (%)','เกิด (พันคน)','ตาย (พันคน)','0–14 ปี (%)','15–64 ปี (%)','65+ ปี (%)','ภาระพึ่งพิง (ต่อ 100)','อายุกลาง (ปี)','Gen Z+ ในคนอายุ 18+ (%)','อายุคาดเฉลี่ย ช/ญ'];
+  var t=$('tbl');if(!t)return;t.textContent='';var th=document.createElement('thead'),tr=document.createElement('tr');head.forEach(function(h){var c=document.createElement('th');c.textContent=h;tr.appendChild(c);});th.appendChild(tr);t.appendChild(th);
+  var txt=rowsFor(idx);
+  var raw=idx.map(function(i){var r=R[i];return [r.yr,r.total,r.g,r.births,r.deaths,r.a014/r.total*100,r.a1564/r.total*100,r.a65/r.total*100,(r.a014+r.a65)/r.a1564*100,r.median,zPlus(r.gen.ad)/r.gen.T*100,null];});
+  var lo=[],hi=[];for(var c=1;c<=10;c++){var v=raw.map(function(r){return r[c];});lo[c]=Math.min.apply(null,v);hi[c]=Math.max.apply(null,v);}
+  function mix(a,b,u){return 'rgb('+[0,1,2].map(function(k){return Math.round(a[k]+(b[k]-a[k])*u);}).join(',')+')';}
+  var W=[255,255,255],UV=[58,15,224],MT=[165,235,215],OR=[244,114,48];
+  var tb=document.createElement('tbody'),cross=null;
+  txt.forEach(function(row,ri){var tr=document.createElement('tr');
+    row.forEach(function(v,c){var td=document.createElement('td');td.textContent=v;
+      if(c>=1&&c<=10){var x=raw[ri][c],u,bg,dark=false;
+        if(c===10){td.className='gz';if(x>=50){bg='#000';dark=true;if(cross===null)cross=raw[ri][0];}else{u=(x-lo[c])/(50-lo[c]||1);bg=mix(W,UV,.06+.5*u);dark=false;}}
+        else if(c===2){var m=Math.max(Math.abs(lo[c]),Math.abs(hi[c]))||1;u=Math.min(1,Math.abs(x)/m);bg=x>=0?mix(W,MT,.15+.85*u):mix(W,OR,.12+.6*u);}
+        else{u=(x-lo[c])/((hi[c]-lo[c])||1);var a=.06+.84*u;bg=mix(W,UV,a);dark=a>.65;}
+        td.style.background=bg;td.style.color=dark?'#fff':'#000';}
+      tr.appendChild(td);});
+    tb.appendChild(tr);});
+  t.appendChild(tb);
+  var ex=null;for(var q=0;q<R.length;q++){if(zPlus(R[q].gen.ad)/R[q].gen.T>=.5){ex=R[q].yr;break;}}
+  var n=$('tblNote');if(n)n.textContent='สีเข้มแสดงค่ามากในแต่ละคอลัมน์ (ไล่สีแยกตามคอลัมน์) ช่องสีดำคือปีที่ Gen Z และรุ่นถัดไปเกินครึ่งของคนอายุ 18 ปีขึ้นไป'+(ex!==null?' โดยปีแรกที่เกินครึ่งคือ พ.ศ. '+ex+' (ตารางแสดงทุกห้าปี จึงเห็นช่องดำเริ่มที่ พ.ศ. '+cross+')':' ยังไม่เกินครึ่งภายในช่วงที่คาดการณ์')+' อัตราเพิ่ม: เขียวมิ้นต์คือเพิ่ม ส้มคือลด';
+}
+function csv(){var all=[];for(var i=0;i<=N;i++)all.push(i);var head=['year_BE','population','growth_pct','births','deaths','pop_0_14','pop_15_64','pop_65plus','median_age','tfr','adults_18plus','genZplus_share_of_18plus'];
+  var lines=[head.join(',')];R.forEach(function(r){lines.push([r.yr,Math.round(r.total),r.g.toFixed(3),Math.round(r.births),Math.round(r.deaths),Math.round(r.a014),Math.round(r.a1564),Math.round(r.a65),r.median.toFixed(2),r.tfr.toFixed(3),Math.round(r.gen.T),(zPlus(r.gen.ad)/r.gen.T*100).toFixed(2)].join(','));});return lines.join('\n');}
+
+/* ---------- wiring ---------- */
+function syncCtl(){
+  $('tfr').value=state.mode==='hold'?T0nat.toFixed(2):state.tfr;$('tfrO').textContent=fm(+$('tfr').value,2);
+  $('imp').value=state.imp;$('impO').textContent=fm(state.imp,1)+'%';$('mig').value=state.mig;$('migO').textContent=(state.mig>0?'+':'')+fm(state.mig);
+  document.querySelectorAll('#presets button').forEach(function(b){var p=b.dataset.p;b.setAttribute('aria-pressed',String(p==='hold'?state.mode==='hold':state.mode!=='hold'&&Math.abs(+p-state.tfr)<0.005));});
+}
+function wire(){
+  var sel=$('geo'),groups={};
+  DATA.forEach(function(d,i){var g=groups[d.g];if(!g){g=groups[d.g]=document.createElement('optgroup');g.label=d.g;sel.appendChild(g);}var o=document.createElement('option');o.value=i;o.textContent=d.n;g.appendChild(o);});
+  sel.onchange=function(){geo=DATA[+sel.value];compute();};
+  document.querySelectorAll('#presets button').forEach(function(b){b.onclick=function(){var p=b.dataset.p;if(p==='hold'){state.mode='hold';}else{state.mode='custom';state.tfr=+p;}syncCtl();compute();};});
+  $('tfr').oninput=function(){state.mode='custom';state.tfr=+this.value;syncCtl();compute();};
+  $('imp').oninput=function(){state.imp=+this.value;syncCtl();compute();};
+  $('mig').oninput=function(){state.mig=+this.value;syncCtl();compute();};
+  $('play').onclick=play;$('play3').onclick=play;
+  $('yr3').oninput=function(){stop();state.yr=+this.value;showYear();};
+  $('maj').onchange=function(){drawPyramid();};
+  $('yr').oninput=function(){stop();state.yr=+this.value;showYear();};
+  if($('copy'))$('copy').onclick=function(){var msg=$('copyMsg');try{navigator.clipboard.writeText(csv()).then(function(){msg.textContent='คัดลอกแล้ว';},function(){msg.textContent='คัดลอกไม่สำเร็จ ให้เลือกตารางแล้วคัดลอกเอง';});}catch(e){msg.textContent='คัดลอกไม่สำเร็จ ให้เลือกตารางแล้วคัดลอกเอง';}};
+  var rt;window.addEventListener('resize',function(){clearTimeout(rt);rt=setTimeout(render,120);});
+}
+function start(d){
+  DATA=d;nat=d[0];geo=nat;T0nat=tfr0(nat.m,nat.f);state.tfr=T0nat;
+  $('tfrHint').innerHTML='ข้อมูลชุดนี้สะท้อน TFR<b class="ast">*</b> ≈ '+fm(T0nat,2)+' (คำนวณย้อนจากเด็กอายุ 0 ปี)';
+  $('impHint').textContent='0.8% ต่อปี ≈ อายุคาดเฉลี่ยเพิ่มราว 4 ปีใน 50 ปี';
+  buildYC();wire();syncCtl();compute();
+  fetch('geo.json').then(function(r){return r.json();}).then(mapInit).catch(function(){$('mSum').textContent='โหลดแผนที่ไม่สำเร็จ ลองโหลดหน้านี้ใหม่';});
+}
+fetch('pop.json').then(function(r){return r.json();}).then(start).catch(function(){
+  $('sum1').textContent='โหลดข้อมูลไม่สำเร็จ ลองโหลดหน้านี้ใหม่';});
+})();
+</script>
+</body>
+</html>

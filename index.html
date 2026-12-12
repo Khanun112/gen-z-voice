@@ -16,11 +16,11 @@
 /* Plan: flat civic-data look. White page, black ink, mint for tags/highlights, lilac for small labels, ultraviolet blue for the data you are editing. Sukhumvit Set body, Khana Ratsadon title. Single light theme by choice. */
 :root{
   color-scheme:light;
-  --bg:#ffffff;--surface:#ffffff;--ink:#000000;--ink2:#5c5c68;--grid:#e8e8ec;--axis:#373746;--ring:#373746;
-  --mint:#A5EBD7;--lilac:#9B8CCD;--uv:#3A0FE0;--ink3:#373746;
-  --s1:#3A0FE0;--s2:#f47230;--s3:#00b894;--s5:#ee7fac;--s7:#6a4ce2;--band:rgba(58,15,224,.12);--good:#006c10;--bad:#b3261e;
-  --g0:#d9cfc4;--g1:#f9a27f;--g2:#a8e6c4;--g3:#c5a8f0;--g4:#fdd878;--g5:#f9b6d7;--g6:#b5c3f5;--g7:#d6e6a8;
-  --mlo:#e0f5f2;--mhi:#0b7f86;--mx:#000000;
+  --bg:#FAF5EA;--surface:#FFFCF5;--ink:#16161D;--ink2:#5F5A52;--grid:#E6DECD;--axis:#3A3F4E;--ring:#3A3F4E;--red:#D7263D;
+  --mint:#8FE6FF;--lilac:#7FA6D9;--uv:#1C3D8C;--ink3:#3A3F4E;
+  --s1:#1C3D8C;--s2:#f47230;--s3:#00b894;--s5:#ee7fac;--s7:#6a4ce2;--band:rgba(28,61,140,.13);--good:#006c10;--bad:#b3261e;
+  --g0:#cfc4b0;--g1:#f9a27f;--g2:#a8e6c4;--g3:#c5a8f0;--g4:#E8424F;--g5:#f9b6d7;--g6:#a9ddf2;--g7:#d6e6a8;
+  --mlo:#DDF6FC;--mhi:#1C3D8C;--mx:#D7263D;
   --font:'Sukhumvit Set',system-ui,-apple-system,'Segoe UI',sans-serif;
   --display:'Sukhumvit Set',system-ui,-apple-system,'Segoe UI',sans-serif;--title:'Khana Ratsadon','Sukhumvit Set',system-ui,sans-serif;
 }
@@ -52,22 +52,22 @@ h2{font-size:16px;line-height:1.4;margin:0;font-weight:600;text-wrap:balance}
 .k6kp{display:grid;grid-template-columns:repeat(3,1fr);border-left:1px solid var(--ring)}
 .k6kp .ft{margin:0;border-left:0;padding:8px 14px}
 .k6kp .ft b{font-size:30px}
-.k6kp .ft.hl{background:var(--uv);border-color:var(--uv)}
+.k6kp .ft.hl{background:var(--red);border-color:var(--red)}
 .k6kp .ft.hl .l,.k6kp .ft.hl b,.k6kp .ft.hl small{color:#fff}
 .k6mid{display:grid;grid-template-columns:440px minmax(0,1fr);gap:24px;margin-top:12px}
 .k6lg{display:flex;gap:16px;font-size:13px;color:var(--ink3)}
 .k6lg i{display:inline-block;width:11px;height:11px;margin-right:5px;vertical-align:-1px}
 .k6cap{font-size:13px;font-weight:600;margin:4px 0 2px;color:var(--ink3)}
 .pbar{width:440px;height:250px;display:block}
-.pbar g:hover rect[fill="#c9c6db"]{fill:#aaa6c4}
+.pbar g:hover rect[fill="#CFC6B4"]{fill:#B5AA94}
 .k6t{width:100%!important;min-width:0!important;table-layout:fixed;border-collapse:collapse;font-size:13.5px}
 .k6t td{white-space:normal!important}
 .k6t td{padding:4px 6px;border-bottom:1px solid var(--grid)}
 .k6t td:last-child{text-align:right;font-weight:600;font-variant-numeric:tabular-nums;width:40px}
-.k6t tr.hl td{background:var(--uv);color:#fff;font-weight:700}
+.k6t tr.hl td{background:var(--red);color:#fff;font-weight:700}
 .k6t tr.tot td{border-top:2px solid var(--ink);border-bottom:0;font-weight:700}
 .k6nm{margin-top:8px;font-size:12.5px;line-height:1.55}
-.k6nm b{font-size:14px;color:var(--uv)}
+.k6nm b{font-size:14px;color:var(--red)}
 .k6nm p{margin:2px 0 0;color:var(--ink3)}
 </style>
 </head>
@@ -184,9 +184,9 @@ th{color:var(--ink2);font-weight:500}
 #tbl td:first-child{font-weight:700;background:none}
 #tbl td.gz{font-weight:700}
 .tleg{display:flex;flex-wrap:wrap;align-items:center;gap:8px;font-size:12px;color:var(--ink2);margin-top:8px}
-.tleg .ramp{display:inline-block;width:120px;height:12px;background:linear-gradient(90deg,#f4f1fd,#3A0FE0)}
+.tleg .ramp{display:inline-block;width:120px;height:12px;background:linear-gradient(90deg,#f2efe9,#1C3D8C)}
 .tleg .sw{display:inline-block;width:14px;height:14px;margin-left:12px}
-.tleg .sw.k{background:#000}
+.tleg .sw.k{background:#D7263D}
 </style>
 
 
@@ -198,7 +198,7 @@ header{padding:56px 0 40px;border-bottom:4px solid var(--ink)}
 header h1{font-family:var(--title);font-weight:400;font-synthesis:none;font-size:clamp(40px,7vw,92px);line-height:1.08;letter-spacing:-.01em;text-wrap:balance}
 header .h1a{color:var(--ink)}
 header .hn{font-family:var(--title);font-weight:400;font-synthesis:none;font-size:1.4em;line-height:.8}
-header .h1b{color:var(--uv);font-weight:400}
+header .h1b{color:var(--red);font-weight:400}
 header .h1c{background:linear-gradient(transparent 22%,var(--mint) 22%,var(--mint) 92%,transparent 92%);padding:0 .08em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
 header .note{margin-top:20px!important;font-size:14px}
 a{color:var(--ink3)}
@@ -265,7 +265,7 @@ table th{color:var(--ink3);font-weight:700}
 <section class="k6r"><div class="chead"><h2>ผู้ต้องขังคดีการเมือง</h2></div>
 <p class="c4sub" style="margin-bottom:12px">ฐานข้อมูล Freedom Bridge มี 73 คน ยังถูกคุมขัง 26 คน <span style="color:var(--ink2);font-size:14px">(ข้อมูล ณ 12 ธ.ค. 2569)</span></p>
 <div class="k6kp"><div class="ft"><span class="l">ผู้ต้องขังทั้งหมดในฐานข้อมูล</span><b>73 <small>คน</small></b></div><div class="ft"><span class="l">ปีแรกที่มีผู้ถูกคุมขัง</span><b>2558 <small>(ค.ศ. 2015)</small></b></div><div class="ft hl"><span class="l">ยังถูกคุมขังอยู่ในปัจจุบัน</span><b>26 <small>คน</small></b></div></div>
-<div class="k6mid"><div><div class="k6lg"><span><i style="background:var(--uv)"></i>ยังถูกคุมขัง</span><span><i style="background:#c9c6db"></i>ออกจากเรือนจำหรือสถานะอื่น</span></div><p class="k6cap">จำนวนคนแยกตามปีที่ถูกคุมขัง (พ.ศ.)</p><svg class="pbar" viewBox="0 0 440 250" role="img" aria-label="จำนวนผู้ต้องขังคดีการเมืองแยกตามปีที่ถูกคุมขัง พ.ศ. 2558 ถึง 2568"><line x1="0" x2="440" y1="200" y2="200" stroke="#373746" stroke-width="1"/><g><title>พ.ศ. 2558: ทั้งหมด 6 คน · ยังถูกคุมขัง 2 คน · ออกแล้ว/สถานะอื่น 4 คน</title><rect x="9.4" y="164.0" width="44" height="22.0" fill="#c9c6db"/><rect x="9.4" y="188.0" width="44" height="12.0" fill="var(--uv)"/><rect x="0.0" y="0" width="62.9" height="250" fill="transparent"/><text x="31.4" y="158.0" text-anchor="middle" font-size="15" font-weight="700" fill="#000">6</text><text x="31.4" y="219" text-anchor="middle" font-size="14" fill="#000">2558</text><text x="31.4" y="238" text-anchor="middle" font-size="12.5" fill="var(--uv)" font-weight="600">ขังอยู่ 2</text></g><g><title>พ.ศ. 2563: ทั้งหมด 1 คน · ยังถูกคุมขัง 1 คน · ออกแล้ว/สถานะอื่น 0 คน</title><rect x="72.3" y="194.0" width="44" height="6.0" fill="var(--uv)"/><rect x="62.9" y="0" width="62.9" height="250" fill="transparent"/><text x="94.3" y="188.0" text-anchor="middle" font-size="15" font-weight="700" fill="#000">1</text><text x="94.3" y="219" text-anchor="middle" font-size="14" fill="#000">2563</text><text x="94.3" y="238" text-anchor="middle" font-size="12.5" fill="var(--uv)" font-weight="600">ขังอยู่ 1</text></g><g><title>พ.ศ. 2564: ทั้งหมด 1 คน · ยังถูกคุมขัง 0 คน · ออกแล้ว/สถานะอื่น 1 คน</title><rect x="135.1" y="194.0" width="44" height="6.0" fill="#c9c6db"/><rect x="125.7" y="0" width="62.9" height="250" fill="transparent"/><text x="157.1" y="188.0" text-anchor="middle" font-size="15" font-weight="700" fill="#000">1</text><text x="157.1" y="219" text-anchor="middle" font-size="14" fill="#000">2564</text><text x="157.1" y="238" text-anchor="middle" font-size="12.5" fill="#5c5c68" font-weight="400">ขังอยู่ 0</text></g><g><title>พ.ศ. 2565: ทั้งหมด 5 คน · ยังถูกคุมขัง 0 คน · ออกแล้ว/สถานะอื่น 5 คน</title><rect x="198.0" y="170.0" width="44" height="30.0" fill="#c9c6db"/><rect x="188.6" y="0" width="62.9" height="250" fill="transparent"/><text x="220.0" y="164.0" text-anchor="middle" font-size="15" font-weight="700" fill="#000">5</text><text x="220.0" y="219" text-anchor="middle" font-size="14" fill="#000">2565</text><text x="220.0" y="238" text-anchor="middle" font-size="12.5" fill="#5c5c68" font-weight="400">ขังอยู่ 0</text></g><g><title>พ.ศ. 2566: ทั้งหมด 29 คน · ยังถูกคุมขัง 9 คน · ออกแล้ว/สถานะอื่น 20 คน</title><rect x="260.9" y="26.0" width="44" height="118.0" fill="#c9c6db"/><rect x="260.9" y="146.0" width="44" height="54.0" fill="var(--uv)"/><rect x="251.4" y="0" width="62.9" height="250" fill="transparent"/><text x="282.9" y="20.0" text-anchor="middle" font-size="15" font-weight="700" fill="#000">29</text><text x="282.9" y="219" text-anchor="middle" font-size="14" fill="#000">2566</text><text x="282.9" y="238" text-anchor="middle" font-size="12.5" fill="var(--uv)" font-weight="600">ขังอยู่ 9</text></g><g><title>พ.ศ. 2567: ทั้งหมด 26 คน · ยังถูกคุมขัง 13 คน · ออกแล้ว/สถานะอื่น 13 คน</title><rect x="323.7" y="44.0" width="44" height="76.0" fill="#c9c6db"/><rect x="323.7" y="122.0" width="44" height="78.0" fill="var(--uv)"/><rect x="314.3" y="0" width="62.9" height="250" fill="transparent"/><text x="345.7" y="38.0" text-anchor="middle" font-size="15" font-weight="700" fill="#000">26</text><text x="345.7" y="219" text-anchor="middle" font-size="14" fill="#000">2567</text><text x="345.7" y="238" text-anchor="middle" font-size="12.5" fill="var(--uv)" font-weight="600">ขังอยู่ 13</text></g><g><title>พ.ศ. 2568: ทั้งหมด 5 คน · ยังถูกคุมขัง 1 คน · ออกแล้ว/สถานะอื่น 4 คน</title><rect x="386.6" y="170.0" width="44" height="22.0" fill="#c9c6db"/><rect x="386.6" y="194.0" width="44" height="6.0" fill="var(--uv)"/><rect x="377.1" y="0" width="62.9" height="250" fill="transparent"/><text x="408.6" y="164.0" text-anchor="middle" font-size="15" font-weight="700" fill="#000">5</text><text x="408.6" y="219" text-anchor="middle" font-size="14" fill="#000">2568</text><text x="408.6" y="238" text-anchor="middle" font-size="12.5" fill="var(--uv)" font-weight="600">ขังอยู่ 1</text></g></svg></div>
+<div class="k6mid"><div><div class="k6lg"><span><i style="background:var(--red)"></i>ยังถูกคุมขัง</span><span><i style="background:#CFC6B4"></i>ออกจากเรือนจำหรือสถานะอื่น</span></div><p class="k6cap">จำนวนคนแยกตามปีที่ถูกคุมขัง (พ.ศ.)</p><svg class="pbar" viewBox="0 0 440 250" role="img" aria-label="จำนวนผู้ต้องขังคดีการเมืองแยกตามปีที่ถูกคุมขัง พ.ศ. 2558 ถึง 2568"><line x1="0" x2="440" y1="200" y2="200" stroke="#373746" stroke-width="1"/><g><title>พ.ศ. 2558: ทั้งหมด 6 คน · ยังถูกคุมขัง 2 คน · ออกแล้ว/สถานะอื่น 4 คน</title><rect x="9.4" y="164.0" width="44" height="22.0" fill="#CFC6B4"/><rect x="9.4" y="188.0" width="44" height="12.0" fill="var(--red)"/><rect x="0.0" y="0" width="62.9" height="250" fill="transparent"/><text x="31.4" y="158.0" text-anchor="middle" font-size="15" font-weight="700" fill="#000">6</text><text x="31.4" y="219" text-anchor="middle" font-size="14" fill="#000">2558</text><text x="31.4" y="238" text-anchor="middle" font-size="12.5" fill="var(--red)" font-weight="600">ขังอยู่ 2</text></g><g><title>พ.ศ. 2563: ทั้งหมด 1 คน · ยังถูกคุมขัง 1 คน · ออกแล้ว/สถานะอื่น 0 คน</title><rect x="72.3" y="194.0" width="44" height="6.0" fill="var(--red)"/><rect x="62.9" y="0" width="62.9" height="250" fill="transparent"/><text x="94.3" y="188.0" text-anchor="middle" font-size="15" font-weight="700" fill="#000">1</text><text x="94.3" y="219" text-anchor="middle" font-size="14" fill="#000">2563</text><text x="94.3" y="238" text-anchor="middle" font-size="12.5" fill="var(--red)" font-weight="600">ขังอยู่ 1</text></g><g><title>พ.ศ. 2564: ทั้งหมด 1 คน · ยังถูกคุมขัง 0 คน · ออกแล้ว/สถานะอื่น 1 คน</title><rect x="135.1" y="194.0" width="44" height="6.0" fill="#CFC6B4"/><rect x="125.7" y="0" width="62.9" height="250" fill="transparent"/><text x="157.1" y="188.0" text-anchor="middle" font-size="15" font-weight="700" fill="#000">1</text><text x="157.1" y="219" text-anchor="middle" font-size="14" fill="#000">2564</text><text x="157.1" y="238" text-anchor="middle" font-size="12.5" fill="#5c5c68" font-weight="400">ขังอยู่ 0</text></g><g><title>พ.ศ. 2565: ทั้งหมด 5 คน · ยังถูกคุมขัง 0 คน · ออกแล้ว/สถานะอื่น 5 คน</title><rect x="198.0" y="170.0" width="44" height="30.0" fill="#CFC6B4"/><rect x="188.6" y="0" width="62.9" height="250" fill="transparent"/><text x="220.0" y="164.0" text-anchor="middle" font-size="15" font-weight="700" fill="#000">5</text><text x="220.0" y="219" text-anchor="middle" font-size="14" fill="#000">2565</text><text x="220.0" y="238" text-anchor="middle" font-size="12.5" fill="#5c5c68" font-weight="400">ขังอยู่ 0</text></g><g><title>พ.ศ. 2566: ทั้งหมด 29 คน · ยังถูกคุมขัง 9 คน · ออกแล้ว/สถานะอื่น 20 คน</title><rect x="260.9" y="26.0" width="44" height="118.0" fill="#CFC6B4"/><rect x="260.9" y="146.0" width="44" height="54.0" fill="var(--red)"/><rect x="251.4" y="0" width="62.9" height="250" fill="transparent"/><text x="282.9" y="20.0" text-anchor="middle" font-size="15" font-weight="700" fill="#000">29</text><text x="282.9" y="219" text-anchor="middle" font-size="14" fill="#000">2566</text><text x="282.9" y="238" text-anchor="middle" font-size="12.5" fill="var(--red)" font-weight="600">ขังอยู่ 9</text></g><g><title>พ.ศ. 2567: ทั้งหมด 26 คน · ยังถูกคุมขัง 13 คน · ออกแล้ว/สถานะอื่น 13 คน</title><rect x="323.7" y="44.0" width="44" height="76.0" fill="#CFC6B4"/><rect x="323.7" y="122.0" width="44" height="78.0" fill="var(--red)"/><rect x="314.3" y="0" width="62.9" height="250" fill="transparent"/><text x="345.7" y="38.0" text-anchor="middle" font-size="15" font-weight="700" fill="#000">26</text><text x="345.7" y="219" text-anchor="middle" font-size="14" fill="#000">2567</text><text x="345.7" y="238" text-anchor="middle" font-size="12.5" fill="var(--red)" font-weight="600">ขังอยู่ 13</text></g><g><title>พ.ศ. 2568: ทั้งหมด 5 คน · ยังถูกคุมขัง 1 คน · ออกแล้ว/สถานะอื่น 4 คน</title><rect x="386.6" y="170.0" width="44" height="22.0" fill="#CFC6B4"/><rect x="386.6" y="194.0" width="44" height="6.0" fill="var(--red)"/><rect x="377.1" y="0" width="62.9" height="250" fill="transparent"/><text x="408.6" y="164.0" text-anchor="middle" font-size="15" font-weight="700" fill="#000">5</text><text x="408.6" y="219" text-anchor="middle" font-size="14" fill="#000">2568</text><text x="408.6" y="238" text-anchor="middle" font-size="12.5" fill="var(--red)" font-weight="600">ขังอยู่ 1</text></g></svg></div>
 <div><p class="k6cap" style="margin-top:0">สถานะปัจจุบันของทั้ง 73 คน</p><table class="k6t"><tr class="hl"><td>ยังถูกคุมขัง</td><td>26</td></tr><tr><td>ได้รับพระราชทานอภัยโทษ</td><td>20</td></tr><tr><td>พ้นโทษครบกำหนดแล้ว</td><td>14</td></tr><tr><td>ได้รับการประกันตัว</td><td>6</td></tr><tr><td>ปล่อยตัวเพราะคดีถูกยกเลิก</td><td>4</td></tr><tr><td>ปล่อยตัวก่อนกำหนด (กำไล EM)</td><td>1</td></tr><tr><td>รอการลงโทษ</td><td>1</td></tr><tr><td>เสียชีวิตในเรือนจำ</td><td>1</td></tr><tr class="tot"><td>รวม</td><td>73</td></tr></table></div></div>
 <div class="k6nm"><b>26 คนที่ยังถูกคุมขัง</b><p>อานนท์ นำภา · โสภณ สุรฤทธิ์ธำรง · อุดม · วุฒิ · เวหา แสนชนชนะศึก · กัลยา · สุขสันต์ · ไพฑูรย์ · จิรวัฒน์ · มงคล ถิรโคตร · แม็กกี้ · อุกฤษฏ์ · ชินวัตร จันทร์กระจ่าง · พรชัย วิมลศุภวงศ์ · กันต์ฤทัย · ทิวากร วิถีตน · เชน ชีวบัญชา · เงินตา (มานี) · อัฐสิษฎ · ณวรรษ เลี้ยงวัฒนา · จตุภัทร บุญภัทรรักษา · อรรถพล บัวพัฒน์ · จินนี่ จิรัชยา · กฤดา · ยุทธนา เย็นภิญโญ · มหาหิน ขุนทอง</p></div>
 <p class="note src" style="margin:4px 0 0;font-size:11.5px">ที่มา: Freedom Bridge (freedombridge.network/thai-political-prisoners) · นับปีจาก “วันที่ถูกจำคุก” ครั้งแรกที่เว็บไซต์ระบุ · ตัวเลขต่างจาก TLHR เพราะเกณฑ์การนับต่างกัน</p>
@@ -336,7 +336,7 @@ table th{color:var(--ink3);font-weight:700}
     </div>
   </div>
   <style>.majbox{margin:4px 0 8px;display:flex;flex-direction:column;gap:6px}.chk{display:inline-flex;gap:8px;align-items:center;cursor:pointer;font-size:14px}.chk input{width:18px;height:18px;accent-color:var(--s1)}
-  .majinfo{border-left:3px solid var(--ink);padding:4px 0 4px 12px;font-size:14px}.majinfo p{margin:0 0 4px}.majinfo b{font-variant-numeric:tabular-nums}
+  .majinfo{border-left:3px solid var(--red);padding:4px 0 4px 12px;font-size:14px}.majinfo p{margin:0 0 4px}.majinfo b{font-variant-numeric:tabular-nums}
   .btn{margin-top:6px;padding:7px 14px;border-radius:8px;border:1px solid var(--axis);background:var(--surface);cursor:pointer;font:inherit;color:var(--ink)}</style>
   <style>.play{flex:none;width:44px;height:44px;border-radius:50%;border:0;background:var(--s1);color:#fff;cursor:pointer;display:grid;place-items:center}.play svg{width:18px;height:18px;fill:currentColor}</style>
   
@@ -388,12 +388,12 @@ table th{color:var(--ink3);font-weight:700}
 <div id="rot">หมุนจอเป็นแนวนอนเพื่อดูสไลด์ให้ใหญ่ขึ้น</div><nav id="dn" aria-label="เลื่อนตอน"><button type="button" id="dup" aria-label="ตอนก่อนหน้า"><svg viewBox="0 0 24 24"><path d="M12 7l8 9H4z"/></svg></button><span id="dcount" aria-live="polite"></span><button type="button" id="ddn" aria-label="ตอนถัดไป"><svg viewBox="0 0 24 24"><path d="M12 17L4 8h16z"/></svg></button></nav><div id="ddots" role="tablist" aria-label="สารบัญตอน"></div>
 <style>
 /* ---------- deck: 16:9 slides (1280x720 design units, scaled to the screen: 1920x1080 on a full-HD display) ---------- */
-html,body{height:100%;overflow:hidden;background:#e9e7f1}
+html,body{height:100%;overflow:hidden;background:#ECE4D3}
 body{font-size:16px}
 #deck{position:fixed;inset:0;overflow-y:auto;overflow-x:hidden;scroll-snap-type:y mandatory;scroll-behavior:smooth;overscroll-behavior:contain;scrollbar-width:none}
 #deck::-webkit-scrollbar{display:none}
 .frame{position:relative;width:100vw;height:100vh;height:100dvh;scroll-snap-align:start;scroll-snap-stop:always;overflow:hidden}
-.slide{position:absolute;left:50%;top:50%;width:1280px;height:720px;background:#fff;transform:translate(-50%,-50%) scale(var(--s,1));transform-origin:center center;box-shadow:0 0 0 1px #d9d6e6;overflow:hidden}
+.slide{position:absolute;left:50%;top:50%;width:1280px;height:720px;background:var(--bg);transform:translate(-50%,-50%) scale(var(--s,1));transform-origin:center center;box-shadow:0 0 0 1px #DCD1BC;overflow:hidden}
 .sin{position:absolute;left:0;right:0;top:0;bottom:0;padding:32px 56px 44px;display:flex;flex-direction:column;gap:8px;min-height:0}
 .sfoot{position:absolute;left:56px;right:56px;bottom:12px;font-size:11px;color:var(--ink2);border-top:1px solid var(--grid);padding-top:5px}
 .sin>.card{border:0!important;padding:0!important;margin:0;flex:1;min-height:0;display:flex;flex-direction:column;background:transparent}
@@ -497,7 +497,7 @@ body{font-size:16px}
 .wg .note{margin:0 0 8px}
 .wf{display:grid;grid-template-columns:repeat(10,46px);gap:7px}
 .wf i{width:46px;height:46px;display:block}
-.w112{background:var(--uv)}.w110{background:#f47230}.wo{background:#fff;box-shadow:inset 0 0 0 1.5px #000}
+.w112{background:var(--uv)}.w110{background:#f47230}.wo{background:var(--surface);box-shadow:inset 0 0 0 1.5px #000}
 .pts{display:grid;grid-template-columns:repeat(4,1fr);margin-top:18px;border-left:1px solid var(--ring)}
 .pts .ft{margin:0;border-left:0}
 .pts .ft:first-child{background:var(--mint)}
@@ -994,12 +994,12 @@ function drawTable(){
   var raw=idx.map(function(i){var r=R[i];return [r.yr,r.total,r.g,r.births,r.deaths,r.a014/r.total*100,r.a1564/r.total*100,r.a65/r.total*100,(r.a014+r.a65)/r.a1564*100,r.median,zPlus(r.gen.ad)/r.gen.T*100,null];});
   var lo=[],hi=[];for(var c=1;c<=10;c++){var v=raw.map(function(r){return r[c];});lo[c]=Math.min.apply(null,v);hi[c]=Math.max.apply(null,v);}
   function mix(a,b,u){return 'rgb('+[0,1,2].map(function(k){return Math.round(a[k]+(b[k]-a[k])*u);}).join(',')+')';}
-  var W=[255,255,255],UV=[58,15,224],MT=[165,235,215],OR=[244,114,48];
+  var W=[255,252,245],UV=[28,61,140],MT=[143,230,255],OR=[244,114,48];
   var tb=document.createElement('tbody'),cross=null;
   txt.forEach(function(row,ri){var tr=document.createElement('tr');
     row.forEach(function(v,c){var td=document.createElement('td');td.textContent=v;
       if(c>=1&&c<=10){var x=raw[ri][c],u,bg,dark=false;
-        if(c===10){td.className='gz';if(x>=50){bg='#000';dark=true;if(cross===null)cross=raw[ri][0];}else{u=(x-lo[c])/(50-lo[c]||1);bg=mix(W,UV,.06+.5*u);dark=false;}}
+        if(c===10){td.className='gz';if(x>=50){bg='#D7263D';dark=true;if(cross===null)cross=raw[ri][0];}else{u=(x-lo[c])/(50-lo[c]||1);bg=mix(W,UV,.06+.5*u);dark=false;}}
         else if(c===2){var m=Math.max(Math.abs(lo[c]),Math.abs(hi[c]))||1;u=Math.min(1,Math.abs(x)/m);bg=x>=0?mix(W,MT,.15+.85*u):mix(W,OR,.12+.6*u);}
         else{u=(x-lo[c])/((hi[c]-lo[c])||1);var a=.06+.84*u;bg=mix(W,UV,a);dark=a>.65;}
         td.style.background=bg;td.style.color=dark?'#fff':'#000';}
@@ -1007,7 +1007,7 @@ function drawTable(){
     tb.appendChild(tr);});
   t.appendChild(tb);
   var ex=null;for(var q=0;q<R.length;q++){if(zPlus(R[q].gen.ad)/R[q].gen.T>=.5){ex=R[q].yr;break;}}
-  var n=$('tblNote');if(n)n.textContent='สีเข้มแสดงค่ามากในแต่ละคอลัมน์ (ไล่สีแยกตามคอลัมน์) ช่องสีดำคือปีที่ Gen Z และรุ่นถัดไปเกินครึ่งของคนอายุ 18 ปีขึ้นไป'+(ex!==null?' โดยปีแรกที่เกินครึ่งคือ พ.ศ. '+ex+' (ตารางแสดงทุกห้าปี จึงเห็นช่องดำเริ่มที่ พ.ศ. '+cross+')':' ยังไม่เกินครึ่งภายในช่วงที่คาดการณ์')+' อัตราเพิ่ม: เขียวมิ้นต์คือเพิ่ม ส้มคือลด';
+  var n=$('tblNote');if(n)n.textContent='สีเข้มแสดงค่ามากในแต่ละคอลัมน์ (ไล่สีแยกตามคอลัมน์) ช่องสีแดงคือปีที่ Gen Z และรุ่นถัดไปเกินครึ่งของคนอายุ 18 ปีขึ้นไป'+(ex!==null?' โดยปีแรกที่เกินครึ่งคือ พ.ศ. '+ex+' (ตารางแสดงทุกห้าปี จึงเห็นช่องแดงเริ่มที่ พ.ศ. '+cross+')':' ยังไม่เกินครึ่งภายในช่วงที่คาดการณ์')+' อัตราเพิ่ม: ฟ้าคือเพิ่ม ส้มคือลด';
 }
 function csv(){var all=[];for(var i=0;i<=N;i++)all.push(i);var head=['year_BE','population','growth_pct','births','deaths','pop_0_14','pop_15_64','pop_65plus','median_age','tfr','adults_18plus','genZplus_share_of_18plus'];
   var lines=[head.join(',')];R.forEach(function(r){lines.push([r.yr,Math.round(r.total),r.g.toFixed(3),Math.round(r.births),Math.round(r.deaths),Math.round(r.a014),Math.round(r.a1564),Math.round(r.a65),r.median.toFixed(2),r.tfr.toFixed(3),Math.round(r.gen.T),(zPlus(r.gen.ad)/r.gen.T*100).toFixed(2)].join(','));});return lines.join('\n');}

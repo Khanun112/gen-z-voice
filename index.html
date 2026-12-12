@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>อนาคตไทย 50 ปี : คาดการณ์ประชากรไทย คนรุ่นเปลี่ยน</title>
-<meta name="claude:search" content="หน้าภาพฉายประชากรไทยแบบโต้ตอบ พ.ศ. 2569–2619 จากโครงสร้างอายุรายปีและเพศ ทุกกราฟมีแถบเลื่อนปีและปุ่มเล่นทีละปี แสดงประชากรรวม อัตราเพิ่ม สัดส่วนวัย ปิรามิดแบ่งสีตามเจเนอเรชัน และปีที่ Gen Z กับรุ่นถัดไปเกินครึ่งของคนอายุ 18 ปีขึ้นไป ท้ายหน้ามีแผนที่ 77 จังหวัดที่เปลี่ยนสีเมื่อแต่ละจังหวัดเกินครึ่ง ปรับอัตราเจริญพันธุ์ อายุขัย และการย้ายถิ่นได้">
+<meta name="claude:search" content="หน้าภาพฉายประชากรไทยแบบโต้ตอบ พ.ศ. 2569–2619 จากโครงสร้างอายุรายปีและเพศ ทุกกราฟมีแถบเลื่อนปีและปุ่มเล่นทีละปี แสดงประชากรรวม อัตราเพิ่ม สัดส่วนวัย ปิรามิดแบ่งสีตามเจเนอเรชัน และปีที่ Gen Z กับรุ่นถัดไปเกินครึ่งของคนอายุ 18 ปีขึ้นไป ท้ายหน้ามีแผนที่ 77 จังหวัดที่เปลี่ยนสีเมื่อแต่ละจังหวัดเกินครึ่ง ปรับอัตราเจริญพันธุ์และอัตราการตายได้">
 <style>
 @font-face{font-family:'Sukhumvit Set';src:url(fonts/SukhumvitSet-Thin.ttf) format('truetype');font-weight:100 299;font-display:swap}
 @font-face{font-family:'Sukhumvit Set';src:url(fonts/SukhumvitSet-Light.ttf) format('truetype');font-weight:300;font-display:swap}
@@ -286,7 +286,7 @@ table th{color:var(--ink3);font-weight:700}
       </div></div>
     <div class="field"><label for="tfr"><span>TFR<b class="ast">*</b> เป้าหมาย (ระดับประเทศ)</span> <output id="tfrO"></output></label><input id="tfr" type="range" min="0.6" max="2.4" step="0.01" value="1.36"><span class="hint" id="tfrHint"></span></div>
     <div class="field"><label for="imp">อัตราตายลดลงต่อปี <output id="impO"></output></label><input id="imp" type="range" min="0" max="2" step="0.1" value="0.8"><span class="hint" id="impHint"></span></div>
-    <div class="field"><label for="mig">ย้ายถิ่นสุทธิเข้าประเทศ (พันคน/ปี) <output id="migO"></output></label><input id="mig" type="range" min="-100" max="300" step="10" value="0"><span class="hint" id="migHint">ระดับพื้นที่คิดตามสัดส่วนประชากร</span></div>
+    <div class="field"><label for="lv">ระดับอัตราการตาย (เทียบปี 2569) <output id="lvO"></output></label><input id="lv" type="range" min="50" max="150" step="5" value="100"><span class="hint" id="lvHint"></span></div>
     <p class="note fn"><b class="ast" style="margin-left:0">*</b> TFR (Total Fertility Rate) คืออัตราเจริญพันธุ์รวม หมายถึงจำนวนลูกเฉลี่ยที่ผู้หญิงหนึ่งคนจะมีตลอดวัยเจริญพันธุ์ (อายุ 15–49 ปี) ระดับทดแทนคือราว 2.1 คน</p>
   </div>
 </section><section class="card" aria-label="เลือกปีของตัวเลขสรุป" style="padding:10px 16px"><div class="yc" data-n="2"></div></section><section class="kpis" id="kpis" aria-label="ตัวเลขสรุป"></section></div><div class="sfoot"><span>เสียงคนรุ่นใหม่ ยังมีที่ยืนไหม? · สิรภพ พุ่มพึ่งพุทธ</span></div></div></div>
@@ -303,7 +303,7 @@ table th{color:var(--ink3);font-weight:700}
   <div class="chead"><h2>อัตราเพิ่มประชากรต่อปี (%)</h2>
     <div class="legend"><span><i style="border-color:var(--s1)"></i>สถานการณ์ที่เลือก</span><span><i class="box" style="background:var(--band)"></i>ช่วง TFR 0.9–1.8</span></div></div>
   <p class="headline" id="sum2"></p>
-  <p class="note" style="margin-bottom:4px">ต่ำกว่าเส้น 0 หมายถึงประชากรลดลงในปีนั้น (เกิด − ตาย + ย้ายถิ่นสุทธิ)</p>
+  <p class="note" style="margin-bottom:4px">ต่ำกว่าเส้น 0 หมายถึงประชากรลดลงในปีนั้น (เกิด − ตาย)</p>
   <div class="yc" data-n="5"></div>
   <div class="chart" id="c2" tabindex="0" role="img" aria-label="กราฟเส้นอัตราเพิ่มประชากรรายปี"></div>
   <div class="dec" id="dec2" aria-label="อัตราเพิ่มเฉลี่ยต่อปีในแต่ละช่วง 10 ปี"></div>
@@ -613,7 +613,7 @@ function tfr0(m,f){var d=0;for(var a=0;a<96;a++)d+=f[a]*W[a];return (m[0]/sbirth
 function project(m0,f0,o){ // o:{target,imp,mig,tYears}
   var m=Float64Array.from(m0),f=Float64Array.from(f0),t0=tfr0(m0,f0),out=[];
   for(var t=0;t<=N;t++){
-    var k=Math.exp(-o.imp*t),pm=new Float64Array(96),pf=new Float64Array(96),mum=new Float64Array(96),muf=new Float64Array(96);
+    var k=(o.lv||1)*Math.exp(-o.imp*t),pm=new Float64Array(96),pf=new Float64Array(96),mum=new Float64Array(96),muf=new Float64Array(96);
     for(var a=0;a<96;a++){mum[a]=MU.M[a]*k;muf[a]=MU.F[a]*k;pm[a]=Math.exp(-mum[a]);pf[a]=Math.exp(-muf[a]);}
     var tm=sum(m,0,96),tf=sum(f,0,96),tot=tm+tf;
     var a014=sum(m,0,15)+sum(f,0,15),a1564=sum(m,15,65)+sum(f,15,65),a65=sum(m,65,96)+sum(f,65,96);
@@ -657,7 +657,7 @@ function crossYear(rows,key){ // first year Gen Z+ share >50%
 function legend(el,idxs){el.textContent='';idxs.forEach(function(i){var sp=document.createElement('span'),k=document.createElement('i');k.className='box';k.style.background=GENS[i].c;sp.appendChild(k);sp.appendChild(document.createTextNode(GENS[i].n));el.appendChild(sp);});}
 
 /* ---------- state ---------- */
-var DATA=[],geo=null,nat=null,T0nat=1.36,state={mode:'hold',tfr:1.36,imp:0.8,mig:0,yr:0},R={},LO=null,HI=null;
+var DATA=[],geo=null,nat=null,T0nat=1.36,state={mode:'hold',tfr:1.36,imp:0.8,mig:0,lv:100,yr:0},R={},LO=null,HI=null;
 var $=function(id){return document.getElementById(id);};
 function fm(v,d){return v.toLocaleString('th-TH',{minimumFractionDigits:d||0,maximumFractionDigits:d||0});}
 function mil(v){return fm(v/1e6,1);}
@@ -668,7 +668,7 @@ function run(target){
   var share=(sum(geo.m,0,96)+sum(geo.f,0,96))/(sum(nat.m,0,96)+sum(nat.f,0,96));
   var T=target===null?T0nat:target;
   var t0=tfr0(geo.m,geo.f),tg=t0*(T/T0nat);
-  return project(geo.m,geo.f,{target:tg,imp:state.imp/100,mig:state.mig*1000*share,tYears:20});
+  return project(geo.m,geo.f,{target:tg,imp:state.imp/100,mig:0,lv:state.lv/100,tYears:20});
 }
 function compute(){
   var T=state.mode==='hold'?null:state.tfr;
@@ -930,17 +930,17 @@ function fromLab(L){var l=Math.pow(L[0]+0.3963377774*L[1]+0.2158037573*L[2],3),m
 var MLO,MHI,MX;
 function mapColors(){var cs=getComputedStyle(document.documentElement);MLO=toLab(hex2rgb(cs.getPropertyValue('--mlo')));MHI=toLab(hex2rgb(cs.getPropertyValue('--mhi')));MX=cs.getPropertyValue('--mx').trim();}
 function mcol(v){if(v>0.5)return MX;var t=Math.max(0,Math.min(1,(v-0.10)/0.40));return fromLab([MLO[0]+(MHI[0]-MLO[0])*t,MLO[1]+(MHI[1]-MLO[1])*t,MLO[2]+(MHI[2]-MLO[2])*t]);}
-function zShares(m0,f0,target,imp){ // Gen Z+ share of 18+, years 0..N
+function zShares(m0,f0,target,imp,lv){ // Gen Z+ share of 18+, years 0..N
   var m=Float64Array.from(m0),f=Float64Array.from(f0),t0=tfr0(m0,f0),out=new Float64Array(N+1);
   for(var t=0;t<=N;t++){var yr=YEAR0+t,z=0,T=0;for(var a=VOTE;a<96;a++){var v=m[a]+f[a];T+=v;if(yr-a>=2540)z+=v;}out[t]=z/T;if(t===N)break;
-    var k=Math.exp(-imp*t),tfr=t0+(target-t0)*Math.min(1,t/20),fb=0;for(a=15;a<50;a++)fb+=f[a]*W[a];
+    var k=(lv||1)*Math.exp(-imp*t),tfr=t0+(target-t0)*Math.min(1,t/20),fb=0;for(a=15;a<50;a++)fb+=f[a]*W[a];
     var births=fb*tfr,nm=new Float64Array(96),nf=new Float64Array(96);
     for(a=1;a<96;a++){nm[a]=m[a-1]*Math.exp(-MU.M[a-1]*k);nf[a]=f[a-1]*Math.exp(-MU.F[a-1]*k);}
     nm[95]+=m[95]*Math.exp(-MU.M[95]*k);nf[95]+=f[95]*Math.exp(-MU.F[95]*k);
     nm[0]=births*SRB*Math.exp(-0.5*haz(P.M,0.25)*k);nf[0]=births*(1-SRB)*Math.exp(-0.5*haz(P.F,0.25)*k);m=nm;f=nf;}
   return out;}
 function mapCompute(){if(!GEO)return;var T=state.mode==='hold'?T0nat:state.tfr;
-  MP.forEach(function(p){var s=zShares(p.m,p.f,tfr0(p.m,p.f)*(T/T0nat),state.imp/100),cy=null;for(var i=0;i<=N;i++)if(s[i]>0.5){cy=YEAR0+i;break;}MRES[p.n]={s:s,cy:cy,reg:p.reg};});
+  MP.forEach(function(p){var s=zShares(p.m,p.f,tfr0(p.m,p.f)*(T/T0nat),state.imp/100,state.lv/100),cy=null;for(var i=0;i<=N;i++)if(s[i]>0.5){cy=YEAR0+i;break;}MRES[p.n]={s:s,cy:cy,reg:p.reg};});
   MCUM=[];for(var i=0;i<=N;i++){var c=0;MP.forEach(function(p){if(MRES[p.n].s[i]>0.5)c++;});MCUM.push(c);}
   var all=MP.map(function(p){return MRES[p.n].cy;}).filter(Boolean).sort(function(a,b){return a-b;});
   var t=all.length?'จังหวัดแรกเกินครึ่งใน พ.ศ. '+all[0]:'ยังไม่มีจังหวัดใดเกินครึ่งภายใน พ.ศ. '+(YEAR0+N);
@@ -1015,7 +1015,7 @@ function csv(){var all=[];for(var i=0;i<=N;i++)all.push(i);var head=['year_BE','
 /* ---------- wiring ---------- */
 function syncCtl(){
   $('tfr').value=state.mode==='hold'?T0nat.toFixed(2):state.tfr;$('tfrO').textContent=fm(+$('tfr').value,2);
-  $('imp').value=state.imp;$('impO').textContent=fm(state.imp,1)+'%';$('mig').value=state.mig;$('migO').textContent=(state.mig>0?'+':'')+fm(state.mig);
+  $('imp').value=state.imp;$('impO').textContent=fm(state.imp,1)+'%';$('lv').value=state.lv;$('lvO').textContent=state.lv+'%';var mm=MU.M.map(function(v){return v*state.lv/100;}),mf=MU.F.map(function(v){return v*state.lv/100;});$('lvHint').textContent=(state.lv===100?'ระดับปัจจุบัน':(state.lv<100?'ตายน้อยกว่าปัจจุบัน':'ตายมากกว่าปัจจุบัน'))+' · อายุคาดเฉลี่ยปี 2569 ช '+fm(e0(mm),1)+' / ญ '+fm(e0(mf),1)+' ปี';
   document.querySelectorAll('#presets button').forEach(function(b){var p=b.dataset.p;b.setAttribute('aria-pressed',String(p==='hold'?state.mode==='hold':state.mode!=='hold'&&Math.abs(+p-state.tfr)<0.005));});
 }
 function wire(){
@@ -1025,7 +1025,7 @@ function wire(){
   document.querySelectorAll('#presets button').forEach(function(b){b.onclick=function(){var p=b.dataset.p;if(p==='hold'){state.mode='hold';}else{state.mode='custom';state.tfr=+p;}syncCtl();compute();};});
   $('tfr').oninput=function(){state.mode='custom';state.tfr=+this.value;syncCtl();compute();};
   $('imp').oninput=function(){state.imp=+this.value;syncCtl();compute();};
-  $('mig').oninput=function(){state.mig=+this.value;syncCtl();compute();};
+  $('lv').oninput=function(){state.lv=+this.value;syncCtl();compute();};
   $('play').onclick=play;$('play3').onclick=play;
   $('yr3').oninput=function(){stop();state.yr=+this.value;showYear();};
   $('maj').onchange=function(){drawPyramid();};

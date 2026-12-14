@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>อนาคตไทย 50 ปี : คาดการณ์ประชากรไทย คนรุ่นเปลี่ยน</title>
-<meta name="claude:search" content="หน้าภาพฉายประชากรไทยแบบโต้ตอบ พ.ศ. 2569–2619 จากโครงสร้างอายุรายปีและเพศ ทุกกราฟมีแถบเลื่อนปีและปุ่มเล่นทีละปี แสดงประชากรรวม อัตราเพิ่ม สัดส่วนวัย ปิรามิดแบ่งสีตามเจเนอเรชัน และปีที่ Gen Z กับรุ่นถัดไปเกินครึ่งของคนอายุ 18 ปีขึ้นไป ท้ายหน้ามีแผนที่ 77 จังหวัดที่เปลี่ยนสีเมื่อแต่ละจังหวัดเกินครึ่ง ปรับอัตราเจริญพันธุ์และอัตราการตายได้">
+<meta name="claude:search" content="หน้าภาพฉายประชากรไทยแบบโต้ตอบ พ.ศ. 2569–2619 จากโครงสร้างอายุรายปีและเพศ ทุกกราฟมีแถบเลื่อนปีและปุ่มเล่นทีละปี แสดงประชากรรวม อัตราเพิ่ม สัดส่วนวัย ปิรามิดแบ่งสีตามเจเนอเรชัน และปีที่ Gen Z กับรุ่นถัดไปเกินครึ่งของผู้มีสิทธิเลือกตั้ง ท้ายหน้ามีแผนที่ 77 จังหวัดที่เปลี่ยนสีเมื่อแต่ละจังหวัดเกินครึ่ง ปรับอัตราเจริญพันธุ์และอัตราการเสียชีวิตได้ มีหน้าเส้นจำนวนเกิดและเสียชีวิตต่อปี ข้อมูลจริง พ.ศ. 2563–2568 ต่อด้วยเส้นปะค่าคาดการณ์">
 <style>
 @font-face{font-family:'Sukhumvit Set';src:url(fonts/SukhumvitSet-Thin.ttf) format('truetype');font-weight:100 299;font-display:swap}
 @font-face{font-family:'Sukhumvit Set';src:url(fonts/SukhumvitSet-Light.ttf) format('truetype');font-weight:300;font-display:swap}
@@ -51,7 +51,7 @@ h2{font-size:16px;line-height:1.4;margin:0;font-weight:600;text-wrap:balance}
 .k6r{display:flex;flex-direction:column;min-height:0}
 .k6kp{display:grid;grid-template-columns:repeat(3,1fr);border-left:1px solid var(--ring)}
 .k6kp .ft{margin:0;border-left:0;padding:8px 14px}
-.k6kp .ft b{font-size:30px}
+.k6kp .ft b{font-size:30px;display:block}
 .k6kp .ft.hl{background:var(--uv);border-color:var(--uv)}
 .k6kp .ft.hl .l,.k6kp .ft.hl b,.k6kp .ft.hl small{color:#fff}
 .k6mid{display:grid;grid-template-columns:440px minmax(0,1fr);gap:24px;margin-top:12px}
@@ -66,9 +66,111 @@ h2{font-size:16px;line-height:1.4;margin:0;font-weight:600;text-wrap:balance}
 .k6t td:last-child{text-align:right;font-weight:600;font-variant-numeric:tabular-nums;width:40px}
 .k6t tr.hl td{background:var(--uv);color:#fff;font-weight:700}
 .k6t tr.tot td{border-top:2px solid var(--ink);border-bottom:0;font-weight:700}
-.k6nm{margin-top:8px;font-size:12.5px;line-height:1.55}
+.k6nm{margin-top:4px;font-size:12.5px;line-height:1.55}
 .k6nm b{font-size:14px;color:var(--uv)}
 .k6nm p{margin:2px 0 0;color:var(--ink3)}
+.wmark{position:absolute;inset:0;display:grid;place-items:center;z-index:5;pointer-events:none;font-family:var(--display);font-weight:700;font-size:210px;letter-spacing:.02em;color:rgba(14,27,51,.09);transform:rotate(-16deg);white-space:nowrap;user-select:none}
+.ast{color:#d62828;font-weight:700;margin-left:2px}
+.pfn{color:#d62828;font-size:14px;line-height:1.55;margin:14px 0 0;max-width:520px}
+.kpi .l{display:block;line-height:1.5;min-height:3em}
+@supports (grid-template-rows:subgrid){#kpis.kpis{grid-template-rows:auto auto auto}#kpis .kpi{display:grid;grid-row:span 3;grid-template-rows:subgrid;align-content:start;row-gap:2px}#kpis .kpi .l{min-height:0;align-self:end}}
+#dec2 .dl{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}#dec2 .dl2{padding-left:1.6em;margin-bottom:2px}
+.k6kp .ft .l.s{font-size:12px;display:block}
+.hyh{font-size:17px;font-weight:700;margin:14px 0 6px;color:var(--ink)}
+.hyg{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--ring);border-left:1px solid var(--ring)}
+.hy{border-right:1px solid var(--ring);border-bottom:1px solid var(--ring);padding:6px 12px;display:grid;grid-template-columns:168px 1fr;column-gap:10px;align-items:baseline}
+.hy b{grid-row:span 2;font-family:var(--display);font-size:23px;font-weight:700;color:var(--uv);white-space:nowrap;align-self:center}
+.hy .t{font-size:13.5px;font-weight:600;line-height:1.35}
+.hy .d{font-size:11.5px;line-height:1.4;color:var(--ink2)}
+.lg{white-space:nowrap;font-size:14px;margin-left:6px}.lg i{display:inline-block;width:11px;height:11px;margin-right:4px;vertical-align:-1px}
+.pg2{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.ph{font-size:15px;font-weight:700;margin:0;color:var(--ink)}.ph small{font-weight:400;color:var(--ink2);font-size:12.5px;margin-left:4px}
+.pc{font-size:11.5px;color:var(--ink2);margin:0 0 4px}
+.bl{display:flex;flex-direction:column;gap:1px}
+.br{display:grid;grid-template-columns:92px 1fr;align-items:center;column-gap:6px;font-size:11px;line-height:1;height:14.6px}
+.br .n{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;text-align:right;color:var(--ink)}
+.br .bt{position:relative;display:flex;align-items:center;height:100%}
+.br .bt i{display:block;height:11px;min-width:2px}
+.br .bt em{font-style:normal;font-size:10.5px;color:var(--ink);margin-left:5px;white-space:nowrap;font-variant-numeric:tabular-nums}
+.br:hover{background:var(--grid)}
+.s-k7 .hyg{grid-template-columns:1fr 1fr}.s-k7 .hy{padding:12px 16px;grid-template-columns:210px 1fr}.s-k7 .hy b{font-size:32px}.s-k7 .hy .t{font-size:16px}.s-k7 .hy .d{font-size:13.5px}
+.k6new .pg3{display:grid;grid-template-columns:auto auto;justify-content:space-between;gap:16px;align-items:start}
+.sq{display:inline-block;width:10px;height:10px;margin-right:5px;vertical-align:0}
+.k6new .chead h2{font-size:26px}
+.k6new .ph{font-size:13.5px;margin:0 0 2px}.k6new .ph small{font-size:10.5px}
+.pt{border-collapse:collapse;font-size:10px;line-height:1.12;width:auto!important;min-width:0!important}
+.pt th{font-weight:600;text-align:left;color:var(--ink2);font-size:9.5px;padding:1px 5px;border-bottom:1px solid var(--ring)}
+.pt td{text-align:left!important;padding:1px 6px;border-bottom:1px solid var(--grid);white-space:nowrap;vertical-align:middle}
+.pt tr.sg td{font-weight:700;font-size:10px;color:var(--ink);background:var(--grid);padding:1.5px 5px}
+.pt .nm{font-weight:600}.pt .lw{color:var(--ink2)}.pt .sn{text-align:left}
+.pt .dy{font-variant-numeric:tabular-nums}.pt .db{display:inline-block;width:34px;height:6px;background:var(--grid);margin-right:5px;vertical-align:0}.pt .db i{display:block;height:100%}
+.pt .st{color:var(--uv)}.pt .st.fin{color:var(--ink2)}
+.k6v .chead h2{font-size:26px}.k6s{margin:-2px 0 8px!important;font-size:14px}
+.g3{display:grid;grid-template-columns:minmax(0,.92fr) minmax(0,1.03fr) minmax(0,1.4fr);grid-template-rows:auto 1fr;column-gap:14px;row-gap:4px;align-items:start}
+.g3 .gh{grid-row:1}.g3 .gh112{grid-column:1 / span 2}.g3 .c1{grid-column:1}.g3 .c2{grid-column:2}.g3 .c3{grid-column:3;display:flex;flex-direction:column;gap:10px}
+.g3 h3{font-size:16px;font-weight:700;margin:0;padding-bottom:4px;border-bottom:2px solid var(--ink)}.g3 h3 small{font-size:12px;font-weight:400;color:var(--ink2)}
+.pt2{border-collapse:collapse;width:100%!important;min-width:0!important;font-size:12px;line-height:1.2}
+.pt2 th{font-weight:600;text-align:left!important;color:var(--ink2);font-size:11px;padding:2px 5px;border-bottom:1px solid var(--ring)}
+.pt2 tr.sg th{font-size:12.5px;color:var(--ink);background:var(--grid);font-weight:700;padding:3px 5px;border:0}
+.pt2 td{text-align:left!important;padding:2.2px 5px;border-bottom:1px solid var(--grid);white-space:nowrap;vertical-align:middle}
+.pt2 .nm{font-weight:600}.pt2 .lw{color:var(--ink2);font-size:11.5px}
+.pt2 .dy{font-variant-numeric:tabular-nums}.pt2 .db{display:inline-block;width:24px;height:7px;background:var(--grid);margin-right:5px;vertical-align:0}.pt2 .db i{display:block;height:100%}
+.pt2 .st{color:var(--uv);font-weight:600}.pt2 .st.fin{color:var(--ink2);font-weight:400}
+.pt2 tbody tr:hover td{background:var(--grid)}
+.g3 .c3 .pt2{font-size:11.6px}.g3 .c3 .pt2 td{padding:2.2px 4px}.g3 .c3 .pt2 .lw{font-size:11px}
+#kpis .kpi .d,#kpis .kpi .l{white-space:pre-line}
+
+.sfoot .asm{color:#d62828;margin-left:18px;font-size:10.5px}
+.frame .sfoot:has(.asm){display:flex;align-items:baseline;padding-right:150px}
+.sfoot .asm{flex:1;min-width:0}
+.k6v .chead h2{font-size:26px}.k6s{margin:-2px 0 8px!important;font-size:14px}
+.g3{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.02fr) minmax(0,1.36fr);grid-template-rows:auto 1fr;column-gap:12px;row-gap:4px;align-items:start}
+.g3 .gh{grid-row:1}.g3 .gh112{grid-column:1 / span 2}.g3 .c1{grid-column:1}.g3 .c2{grid-column:2}.g3 .c3{grid-column:3;display:flex;flex-direction:column;gap:10px}
+.g3 h3{font-size:16px;font-weight:700;margin:0;padding-bottom:4px;border-bottom:2px solid var(--ink)}.g3 h3 small{font-size:12px;font-weight:400;color:var(--ink2)}
+.pt2{border-collapse:collapse;width:100%!important;min-width:0!important;font-size:11.6px;line-height:1.2}
+.pt2 th{font-weight:600;text-align:left!important;color:var(--ink2);font-size:11px;padding:2px 5px;border-bottom:1px solid var(--ring)}
+.pt2 tr.sg th{font-size:12.5px;color:var(--ink);background:var(--grid);font-weight:700;padding:3px 5px;border:0}
+.pt2 td{text-align:left!important;padding:2.2px 4px;border-bottom:1px solid var(--grid);white-space:nowrap;vertical-align:middle}
+.pt2 .nm{font-weight:600}.pt2 .lw{color:var(--ink2);font-size:11.5px}
+.pt2 .dy{font-variant-numeric:tabular-nums}.pt2 .db{display:inline-block;width:20px;height:7px;background:var(--grid);margin-right:5px;vertical-align:0}.pt2 .db i{display:block;height:100%}
+.pt2 .st{color:var(--uv);font-weight:600}.pt2 .st.fin{color:var(--ink2);font-weight:400}
+.pt2 tbody tr:hover td{background:var(--grid)}
+.g3 .c3 .pt2{font-size:11.6px}.g3 .c3 .pt2 td{padding:2.2px 4px}.g3 .c3 .pt2 .lw{font-size:11px}
+.slide:not(.dk) p{text-align:justify;text-justify:inter-character}
+.slide:not(.dk) .hint2,.slide:not(.dk) .c4sub,.slide:not(.dk) .k6s{text-align:left}
+.refs p{text-align:left!important;padding-left:2.2em;text-indent:-2.2em;margin:0 0 7px;font-size:13.5px;line-height:1.5;overflow-wrap:anywhere}
+.refs p.refnote{text-indent:0;padding-left:0;margin-top:12px;font-size:12px;color:var(--ink2)}
+.refs h2{margin-bottom:12px}
+.k6s2{text-align:justify!important;text-justify:inter-character;font-size:13.5px!important;line-height:1.45}
+#mEnds{white-space:pre-line;text-align:left!important}
+.pleg{text-align:left!important;line-height:1.6}.pleg b{color:var(--ink)}
+</style>
+<style>
+#c8 .tip{max-width:300px}
+#c8{align-items:flex-start}
+.legend.l8{gap:2px 16px;font-size:12px;margin:0 0 4px}
+.legend.l8 i.dsh{border-top-style:dashed}
+.s-c8 .legend.l8{margin:0}
+.s-c8 #cap8,.s-c8 #dec8,.s-c8 .row8{order:2}
+.s-c8 .chead{margin-bottom:2px;align-items:center;justify-content:flex-end}
+.row8{display:grid;grid-template-columns:3fr 2fr;gap:12px;margin:10px 0 0;align-items:stretch}
+.row8 .sum8{margin:0;font-size:13px;line-height:1.6}
+.row8 .nb8{margin:0;padding:7px 12px;border-left:3px solid var(--bad);background:color-mix(in srgb,var(--bad) 7%,var(--surface));font-size:11px;line-height:1.55;display:flex;align-items:center}
+.row8 .nb8 .todo{font-size:11px;font-weight:500}
+.s-c8 .src{font-size:11px;line-height:1.5;margin:6px 0 0!important}
+.cap8{display:flex;margin:2px 0 0}
+.cap8>div{min-width:0;font-size:11px;line-height:1.5;color:var(--ink2);text-align:left}
+.cap8 b{color:var(--ink);font-weight:700}
+.cap8 .cl{margin-top:1px}
+.sum8{margin:10px 0 8px;padding:7px 14px;border-left:3px solid var(--ink);background:var(--band);font-size:13.5px;line-height:1.6;color:var(--ink)}
+.ref8{margin:4px 0 0!important;font-size:10.5px!important;line-height:1.45!important;overflow-wrap:anywhere}
+.ref8 p{margin:0 0 1px;padding-left:1.6em;text-indent:-1.6em}
+#dec8{grid-template-rows:auto auto auto;align-items:stretch}
+#dec8 div{display:grid;grid-row:span 3;grid-template-rows:subgrid;row-gap:3px;align-content:start;min-width:0}
+#dec8 .l{line-height:1.4;text-wrap:balance;align-self:start;color:var(--ink)}
+#dec8 b{line-height:1.25;align-self:center;white-space:nowrap}
+#dec8 .d{white-space:nowrap;color:var(--ink2);align-self:end}
+@supports not (grid-template-rows:subgrid){#dec8 div{grid-row:auto;grid-template-rows:auto}#dec8 .l{min-height:2.8em}}
 </style>
 </head>
 <body>
@@ -155,6 +257,7 @@ th{color:var(--ink2);font-weight:500}
 .ycw .field{max-width:480px}
 .ro{display:flex;flex-wrap:wrap;gap:4px 18px;font-size:13px;color:var(--ink2)}
 .ro b{color:var(--ink);font-variant-numeric:tabular-nums;font-weight:600}
+#ro5:empty{display:none}
 .mapgrid{display:grid;grid-template-columns:1fr;gap:16px}
 @media (min-width:820px){.mapgrid{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
 .mapbox{position:relative}
@@ -237,6 +340,7 @@ details summary{font-family:var(--display);font-weight:700;font-size:18px}
 table th{color:var(--ink3);font-weight:700}
 .refs p{font-size:15px}
 .refs h2,#mapsec h2{align-self:flex-start}
+.mhl{font-size:19px!important;font-weight:700;display:inline-block;background:linear-gradient(transparent 38%,#F2F7A0 38%,#F2F7A0 92%,transparent 92%);padding:0 8px 0 0}
 .mcount .v{font-family:var(--display);font-weight:700}
 #mBigY{font-family:var(--display);font-weight:700!important}
 </style>
@@ -248,33 +352,33 @@ table th{color:var(--ink3);font-weight:700}
 <div class="c1t"><h2 class="ktitle">เสียงคนรุ่นใหม่<br><span>ยังมีที่ยืนไหม?</span></h2><p class="byl">สิรภพ พุ่มพึ่งพุทธ</p></div><p class="pcred">ภาพโดย : กันต์ แสงทอง</p></div></div></div>
 <div class="frame s-k2"><div class="slide dk"><div class="sin"><img class="bg" src="img/protest-stage.jpg" alt="ผู้ปราศรัยในเสื้อดำยืนหันหลัง หันหน้าเข้าหาผู้ชุมนุมจำนวนมาก">
 <blockquote class="bq"><span class="qm">“</span>ให้มันจบที่รุ่นเรา<span class="qm">”</span></blockquote><p class="pcred">ภาพโดย : กันต์ แสงทอง</p></div></div></div>
-<div class="frame s-tl"><div class="slide"><div class="sin"><section class="card"><div class="chead"><h2>ปี 2563: การชุมนุมรายวันและเหตุการณ์สำคัญ</h2></div>
+<div class="frame s-tl"><div class="slide"><div class="wmark" aria-hidden="true">ห้ามเผยแพร่</div><div class="sin"><section class="card"><div class="chead"><h2>ตารางที่ 1.1 จำนวนการชุมนุมและเหตุการณ์สำคัญในการชุมนุม พ.ศ. 2563</h2></div>
 <p class="headline">การชุมนุมเพิ่มขึ้นชัดตั้งแต่กลางปี ข้อเรียกร้องปฏิรูปสถาบัน (สีฟ้า) เริ่มปรากฏตั้งแต่เดือนสิงหาคม และพุ่งสูงสุดช่วงตุลาคม–พฤศจิกายน</p>
-<div class="tlg"><figure class="tlimg"><img src="img/timeline-2020.png" alt="กราฟจำนวนการชุมนุมรายวัน ค.ศ. 2020 แบ่งตามข้อเรียกร้องทางสังคมและข้อเรียกร้องปฏิรูปสถาบัน พร้อมป้ายเหตุการณ์สำคัญ"><figcaption>สถิติการชุมนุมแบ่งตามข้อเรียกร้อง ค.ศ. 2020 · แดง: ข้อเรียกร้องทางสังคม · ฟ้า: ข้อเรียกร้องปฏิรูปสถาบัน · เทา: รวมทุกการชุมนุม</figcaption></figure>
-<ol class="evl"><li><b>ม.ค. 2563</b><span>วิ่งไล่ลุง</span></li><li><b>ก.พ.</b><span>ศาลรัฐธรรมนูญยุบพรรคอนาคตใหม่ ตามด้วยแฟลชม็อบนักศึกษาทั่วประเทศ</span></li><li><b>มี.ค.–พ.ค.</b><span>รัฐบาลประกาศ พ.ร.ก.ฉุกเฉิน การชุมนุมเว้นว่างช่วงโควิด-19</span></li><li><b>10 ส.ค.</b><span>ชุมนุมที่ มธ. รังสิต ประกาศข้อเรียกร้อง 10 ข้อ ปฏิรูปสถาบัน</span></li><li><b>14–15 ต.ค.</b><span>ชุมนุมที่ทำเนียบรัฐบาล ประกาศ พ.ร.ก.ฉุกเฉินร้ายแรง สลายการชุมนุม</span></li><li><b>17 พ.ย.</b><span>ชุมนุมหน้ารัฐสภาเรื่องร่างรัฐธรรมนูญฉบับประชาชน ถูกสลายอย่างรุนแรง</span></li><li><b>ปลาย พ.ย.</b><span>นายกรัฐมนตรีประกาศใช้กฎหมายทุกมาตรา รวมถึง ม.112</span></li></ol></div></section></div><div class="sfoot"><span>เสียงคนรุ่นใหม่ ยังมีที่ยืนไหม? · สิรภพ พุ่มพึ่งพุทธ</span></div></div></div>
+<div class="tlg"><figure class="tlimg"><img src="img/timeline-2020.png" alt="กราฟจำนวนการชุมนุมรายวัน ค.ศ. 2020 แบ่งตามข้อเรียกร้องทางสังคมและข้อเรียกร้องปฏิรูปสถาบัน พร้อมป้ายเหตุการณ์สำคัญ"><figcaption>สถิติการชุมนุมแบ่งตามข้อเรียกร้อง พ.ศ. 2563 · แดง: ข้อเรียกร้องทางสังคม · ฟ้า: ข้อเรียกร้องปฏิรูปสถาบัน · เทา: รวมทุกการชุมนุม · ที่มา: จัดทำโดยผู้เขียน</figcaption></figure>
+<ol class="evl"><li><b>ม.ค. 2563</b><span>วิ่งไล่ลุง</span></li><li><b>ก.พ.</b><span>ศาลรัฐธรรมนูญยุบพรรคอนาคตใหม่ ตามด้วยแฟลชม็อบนักศึกษาทั่วประเทศ</span></li><li><b>มี.ค.–พ.ค.</b><span>รัฐบาลประกาศ พ.ร.ก.ฉุกเฉิน การชุมนุมเว้นว่างช่วงโควิด-19</span></li><li><b>10 ส.ค.</b><span>ชุมนุมที่ มธ. รังสิต ประกาศข้อเรียกร้อง 10 ข้อ ปฏิรูปสถาบัน</span></li><li><b>14–15 ต.ค.</b><span>ชุมนุมที่ทำเนียบรัฐบาล ประกาศ พ.ร.ก.ฉุกเฉินร้ายแรง สลายการชุมนุม</span></li><li><b>17 พ.ย.</b><span>ชุมนุมหน้ารัฐสภาเรื่องร่างรัฐธรรมนูญฉบับประชาชน ถูกสลายอย่างรุนแรง</span></li><li><b>19 พ.ย.</b><span>นายกรัฐมนตรีประกาศใช้กฎหมายทุกมาตรา รวมถึง ม.112</span></li></ol></div></section></div><div class="sfoot"><span>เสียงคนรุ่นใหม่ ยังมีที่ยืนไหม? · สิรภพ พุ่มพึ่งพุทธ</span></div></div></div>
 <div class="frame s-k4"><div class="slide"><div class="sin"><div class="c4g solo">
-<section class="c4l"><div class="chead"><h2>สถิติการชุมนุม</h2></div><p class="c4sub">ตั้งแต่กรกฎาคม 2563 – ปี 2566</p>
+<section class="c4l"><div class="chead"><h2>สถิติการชุมนุม</h2></div><p class="c4sub"><b>ตารางที่ 1.2</b> จำนวนการชุมนุมและการสลายการชุมนุม ตั้งแต่กรกฎาคม 2563 – ปี 2566</p>
 <table class="stt"><thead><tr><th>ปี</th><th>จำนวนการชุมนุม</th><th>จำนวนสลายการชุมนุม</th></tr></thead><tbody><tr><th>2563</th><td class="a">799</td><td class="b">7</td></tr><tr><th>2564</th><td class="a">1,516</td><td class="b">60</td></tr><tr><th>2565</th><td class="a">753</td><td class="b">7</td></tr><tr><th>2566</th><td class="a">514</td><td class="b">–</td></tr></tbody></table>
 <div class="ft4"><div class="ft"><span class="l">ใช้แก๊สน้ำตา</span><span class="q">ไม่ต่ำกว่า&nbsp;</span><b>13 <small>ครั้ง</small></b></div><div class="ft"><span class="l">ใช้รถฉีดน้ำแรงดันสูง</span><span class="q">ไม่ต่ำกว่า&nbsp;</span><b>15 <small>ครั้ง</small></b></div><div class="ft"><span class="l">ฉีดน้ำผสมสารเคมี</span><span class="q">&nbsp;</span><b>5 <small>ครั้ง</small></b></div><div class="ft"><span class="l">ใช้กระสุนยาง</span><span class="q">ไม่ต่ำกว่า&nbsp;</span><b>29 <small>ครั้ง</small></b></div></div>
-<p class="note src">ที่มา: Mob Data Thailand (https://www.mobdatathailand.org/)</p></section>
+<p class="note src">ตารางที่ 1.2 ที่มา: Mob Data Thailand (n.d.)</p></section>
 
 </div></div><div class="sfoot"><span>เสียงคนรุ่นใหม่ ยังมีที่ยืนไหม? · สิรภพ พุ่มพึ่งพุทธ</span></div></div></div>
-<div class="frame s-k6"><div class="slide"><div class="sin"><div class="k6g">
-<figure class="k6img"><img src="img/tlhr-prisoners-2569-11-30.jpg" alt="ภาพสรุปสถานการณ์ผู้ต้องขังคดีการเมือง 51 ราย ข้อมูลวันที่ 30 พ.ย. 2569 ของศูนย์ทนายความเพื่อสิทธิมนุษยชน แบ่งเป็นระหว่างพิจารณาคดีและคดีสิ้นสุด พร้อมภาพและชื่อผู้ต้องขังแต่ละคน">
-<figcaption>ผู้ต้องขังคดีการเมือง 51 ราย ข้อมูล ณ 30 พ.ย. 2569<br>ภาพ: ศูนย์ทนายความเพื่อสิทธิมนุษยชน (TLHR) · tlhr2014.com/archives/80978</figcaption></figure>
-<section class="k6r"><div class="chead"><h2>ผู้ต้องขังคดีการเมือง</h2></div>
-<p class="c4sub" style="margin-bottom:12px">ฐานข้อมูล Freedom Bridge มี 73 คน ยังถูกคุมขัง 26 คน <span style="color:var(--ink2);font-size:14px">(ข้อมูล ณ 12 ธ.ค. 2569)</span></p>
-<div class="k6kp"><div class="ft"><span class="l">ผู้ต้องขังทั้งหมดในฐานข้อมูล</span><b>73 <small>คน</small></b></div><div class="ft"><span class="l">ปีแรกที่มีผู้ถูกคุมขัง</span><b>2558 <small>(ค.ศ. 2015)</small></b></div><div class="ft hl"><span class="l">ยังถูกคุมขังอยู่ในปัจจุบัน</span><b>26 <small>คน</small></b></div></div>
-<div class="k6mid"><div><div class="k6lg"><span><i style="background:var(--uv)"></i>ยังถูกคุมขัง</span><span><i style="background:#BFE9F8"></i>ออกจากเรือนจำหรือสถานะอื่น</span></div><p class="k6cap">จำนวนคนแยกตามปีที่ถูกคุมขัง (พ.ศ.)</p><svg class="pbar" viewBox="0 0 440 250" role="img" aria-label="จำนวนผู้ต้องขังคดีการเมืองแยกตามปีที่ถูกคุมขัง พ.ศ. 2558 ถึง 2568"><line x1="0" x2="440" y1="200" y2="200" stroke="#373746" stroke-width="1"/><g><title>พ.ศ. 2558: ทั้งหมด 6 คน · ยังถูกคุมขัง 2 คน · ออกแล้ว/สถานะอื่น 4 คน</title><rect x="9.4" y="164.0" width="44" height="22.0" fill="#BFE9F8"/><rect x="9.4" y="188.0" width="44" height="12.0" fill="var(--uv)"/><rect x="0.0" y="0" width="62.9" height="250" fill="transparent"/><text x="31.4" y="158.0" text-anchor="middle" font-size="15" font-weight="700" fill="#000">6</text><text x="31.4" y="219" text-anchor="middle" font-size="14" fill="#000">2558</text><text x="31.4" y="238" text-anchor="middle" font-size="12.5" fill="var(--uv)" font-weight="600">ขังอยู่ 2</text></g><g><title>พ.ศ. 2563: ทั้งหมด 1 คน · ยังถูกคุมขัง 1 คน · ออกแล้ว/สถานะอื่น 0 คน</title><rect x="72.3" y="194.0" width="44" height="6.0" fill="var(--uv)"/><rect x="62.9" y="0" width="62.9" height="250" fill="transparent"/><text x="94.3" y="188.0" text-anchor="middle" font-size="15" font-weight="700" fill="#000">1</text><text x="94.3" y="219" text-anchor="middle" font-size="14" fill="#000">2563</text><text x="94.3" y="238" text-anchor="middle" font-size="12.5" fill="var(--uv)" font-weight="600">ขังอยู่ 1</text></g><g><title>พ.ศ. 2564: ทั้งหมด 1 คน · ยังถูกคุมขัง 0 คน · ออกแล้ว/สถานะอื่น 1 คน</title><rect x="135.1" y="194.0" width="44" height="6.0" fill="#BFE9F8"/><rect x="125.7" y="0" width="62.9" height="250" fill="transparent"/><text x="157.1" y="188.0" text-anchor="middle" font-size="15" font-weight="700" fill="#000">1</text><text x="157.1" y="219" text-anchor="middle" font-size="14" fill="#000">2564</text><text x="157.1" y="238" text-anchor="middle" font-size="12.5" fill="#5c5c68" font-weight="400">ขังอยู่ 0</text></g><g><title>พ.ศ. 2565: ทั้งหมด 5 คน · ยังถูกคุมขัง 0 คน · ออกแล้ว/สถานะอื่น 5 คน</title><rect x="198.0" y="170.0" width="44" height="30.0" fill="#BFE9F8"/><rect x="188.6" y="0" width="62.9" height="250" fill="transparent"/><text x="220.0" y="164.0" text-anchor="middle" font-size="15" font-weight="700" fill="#000">5</text><text x="220.0" y="219" text-anchor="middle" font-size="14" fill="#000">2565</text><text x="220.0" y="238" text-anchor="middle" font-size="12.5" fill="#5c5c68" font-weight="400">ขังอยู่ 0</text></g><g><title>พ.ศ. 2566: ทั้งหมด 29 คน · ยังถูกคุมขัง 9 คน · ออกแล้ว/สถานะอื่น 20 คน</title><rect x="260.9" y="26.0" width="44" height="118.0" fill="#BFE9F8"/><rect x="260.9" y="146.0" width="44" height="54.0" fill="var(--uv)"/><rect x="251.4" y="0" width="62.9" height="250" fill="transparent"/><text x="282.9" y="20.0" text-anchor="middle" font-size="15" font-weight="700" fill="#000">29</text><text x="282.9" y="219" text-anchor="middle" font-size="14" fill="#000">2566</text><text x="282.9" y="238" text-anchor="middle" font-size="12.5" fill="var(--uv)" font-weight="600">ขังอยู่ 9</text></g><g><title>พ.ศ. 2567: ทั้งหมด 26 คน · ยังถูกคุมขัง 13 คน · ออกแล้ว/สถานะอื่น 13 คน</title><rect x="323.7" y="44.0" width="44" height="76.0" fill="#BFE9F8"/><rect x="323.7" y="122.0" width="44" height="78.0" fill="var(--uv)"/><rect x="314.3" y="0" width="62.9" height="250" fill="transparent"/><text x="345.7" y="38.0" text-anchor="middle" font-size="15" font-weight="700" fill="#000">26</text><text x="345.7" y="219" text-anchor="middle" font-size="14" fill="#000">2567</text><text x="345.7" y="238" text-anchor="middle" font-size="12.5" fill="var(--uv)" font-weight="600">ขังอยู่ 13</text></g><g><title>พ.ศ. 2568: ทั้งหมด 5 คน · ยังถูกคุมขัง 1 คน · ออกแล้ว/สถานะอื่น 4 คน</title><rect x="386.6" y="170.0" width="44" height="22.0" fill="#BFE9F8"/><rect x="386.6" y="194.0" width="44" height="6.0" fill="var(--uv)"/><rect x="377.1" y="0" width="62.9" height="250" fill="transparent"/><text x="408.6" y="164.0" text-anchor="middle" font-size="15" font-weight="700" fill="#000">5</text><text x="408.6" y="219" text-anchor="middle" font-size="14" fill="#000">2568</text><text x="408.6" y="238" text-anchor="middle" font-size="12.5" fill="var(--uv)" font-weight="600">ขังอยู่ 1</text></g></svg></div>
-<div><p class="k6cap" style="margin-top:0">สถานะปัจจุบันของทั้ง 73 คน</p><table class="k6t"><tr class="hl"><td>ยังถูกคุมขัง</td><td>26</td></tr><tr><td>ได้รับพระราชทานอภัยโทษ</td><td>20</td></tr><tr><td>พ้นโทษครบกำหนดแล้ว</td><td>14</td></tr><tr><td>ได้รับการประกันตัว</td><td>6</td></tr><tr><td>ปล่อยตัวเพราะคดีถูกยกเลิก</td><td>4</td></tr><tr><td>ปล่อยตัวก่อนกำหนด (กำไล EM)</td><td>1</td></tr><tr><td>รอการลงโทษ</td><td>1</td></tr><tr><td>เสียชีวิตในเรือนจำ</td><td>1</td></tr><tr class="tot"><td>รวม</td><td>73</td></tr></table></div></div>
-<div class="k6nm"><b>26 คนที่ยังถูกคุมขัง</b><p>อานนท์ นำภา · โสภณ สุรฤทธิ์ธำรง · อุดม · วุฒิ · เวหา แสนชนชนะศึก · กัลยา · สุขสันต์ · ไพฑูรย์ · จิรวัฒน์ · มงคล ถิรโคตร · แม็กกี้ · อุกฤษฏ์ · ชินวัตร จันทร์กระจ่าง · พรชัย วิมลศุภวงศ์ · กันต์ฤทัย · ทิวากร วิถีตน · เชน ชีวบัญชา · เงินตา (มานี) · อัฐสิษฎ · ณวรรษ เลี้ยงวัฒนา · จตุภัทร บุญภัทรรักษา · อรรถพล บัวพัฒน์ · จินนี่ จิรัชยา · กฤดา · ยุทธนา เย็นภิญโญ · มหาหิน ขุนทอง</p></div>
-<p class="note src" style="margin:4px 0 0;font-size:11.5px">ที่มา: Freedom Bridge (freedombridge.network/thai-political-prisoners) · นับปีจาก “วันที่ถูกจำคุก” ครั้งแรกที่เว็บไซต์ระบุ · ตัวเลขต่างจาก TLHR เพราะเกณฑ์การนับต่างกัน</p>
-</section></div></div><div class="sfoot"><span>เสียงคนรุ่นใหม่ ยังมีที่ยืนไหม? · สิรภพ พุ่มพึ่งพุทธ</span></div></div></div>
+<div class="frame s-k6"><div class="slide"><div class="sin"><section class="card k6v"><div class="chead"><h2>ตารางที่ 1.3–1.6 ผู้ต้องขังคดีทางการเมืองในปัจจุบัน 51 คน</h2></div>
+<p class="c4sub k6s k6s2">ผู้ต้องขังจากการถูกดำเนินคดีจากการใช้สิทธิเสรีภาพในทางการเมืองที่ไม่เข้าข่ายใน พ.ร.บ.สร้างเสริมสันติสุขฯ แบ่งเป็น ผู้ต้องขังระหว่างพิจารณาคดีที่ไม่ได้รับสิทธิในการประกันตัว 23 คน และผู้ต้องขังคดีถึงที่สุด 28 คน ปรากฏตามรายละเอียดด้านล่าง (ข้อมูล ณ 30 พ.ย. 2569)</p>
+<div class="g3">
+<div class="gh gh112"><h3><i class="sq" style="background:var(--uv)"></i>คดี ม.112 · 33 คน</h3></div>
+<div class="gh"><h3><i class="sq" style="background:#4a4f5c"></i>คดีอื่น ๆ · 18 คน <small>(<i class="sq" style="background:#F5A400"></i>ม.110 5 คน · คดีการเมืองอื่น 13 คน)</small></h3></div>
+<div class="c1"><table class="pt2"><thead><tr class="sg"><th colspan="4">ตารางที่ 1.3 คดี ม.112 ที่คดีถึงที่สุด · 22 คน</th></tr><tr><th>ชื่อ</th><th>โทษ</th><th>ถูกขังมาแล้ว</th><th>ชั้นคดี</th></tr></thead><tbody><tr title="“วุฒิ” · ม.112 · โทษ 12 ปี 72 เดือน · ถูกขังมาแล้ว 1,344 วัน (3 ปี 8 เดือน) · คดีถึงที่สุด"><td class="nm">“วุฒิ”</td><td class="sn">12 ปี 72 เดือน</td><td class="dy"><span class="db"><i style="width:31.4%;background:var(--uv)"></i></span>1,344 วัน</td><td class="st fin">ถึงที่สุด</td></tr><tr title="อุดม · ม.112 · โทษ 10 ปี · ถูกขังมาแล้ว 1,188 วัน (3 ปี 3 เดือน) · คดีถึงที่สุด"><td class="nm">อุดม</td><td class="sn">10 ปี</td><td class="dy"><span class="db"><i style="width:27.7%;background:var(--uv)"></i></span>1,188 วัน</td><td class="st fin">ถึงที่สุด</td></tr><tr title="“กัลยา” · ม.112 · โทษ 6 ปี · ถูกขังมาแล้ว 1,137 วัน (3 ปี 1 เดือน) · คดีถึงที่สุด"><td class="nm">“กัลยา”</td><td class="sn">6 ปี</td><td class="dy"><span class="db"><i style="width:26.5%;background:var(--uv)"></i></span>1,137 วัน</td><td class="st fin">ถึงที่สุด</td></tr><tr title="“แม็กกี้” · ม.112 · โทษ 25 ปี · ถูกขังมาแล้ว 1,135 วัน (3 ปี 1 เดือน) · คดีถึงที่สุด"><td class="nm">“แม็กกี้”</td><td class="sn">25 ปี</td><td class="dy"><span class="db"><i style="width:26.5%;background:var(--uv)"></i></span>1,135 วัน</td><td class="st fin">ถึงที่สุด</td></tr><tr title="“บัสบาส” มงคล · ม.112 (2 คดี) · โทษ 46 ปี + 4 ปี 6 เดือน · ถูกขังมาแล้ว 1,047 วัน (2 ปี 10 เดือน) · คดีถึงที่สุด"><td class="nm">“บัสบาส” มงคล</td><td class="sn">46 ปี + 4 ปี 6 เดือน</td><td class="dy"><span class="db"><i style="width:24.4%;background:var(--uv)"></i></span>1,047 วัน</td><td class="st fin">ถึงที่สุด*</td></tr><tr title="“ก้อง” อุกฤษฏ์ · ม.112 (2 คดี) · โทษ 5 ปี 30 เดือน + 2 ปี · ถูกขังมาแล้ว 1,021 วัน (2 ปี 9 เดือน) · คดีถึงที่สุด"><td class="nm">“ก้อง” อุกฤษฏ์</td><td class="sn">5 ปี 30 เดือน + 2 ปี</td><td class="dy"><span class="db"><i style="width:23.8%;background:var(--uv)"></i></span>1,021 วัน</td><td class="st fin">ถึงที่สุด</td></tr><tr title="“ไบรท์” ชินวัตร · ม.112 (7 คดี) · โทษ 15 ปี 24 เดือน · ถูกขังมาแล้ว 1,005 วัน (2 ปี 9 เดือน) · คดีถึงที่สุด"><td class="nm">“ไบรท์” ชินวัตร</td><td class="sn">15 ปี 24 เดือน</td><td class="dy"><span class="db"><i style="width:23.5%;background:var(--uv)"></i></span>1,005 วัน</td><td class="st fin">ถึงที่สุด</td></tr><tr title="พรชัย วิมลศุภวงศ์ · ม.112 (2 คดี) · โทษ 12 ปี + 2 ปี · ถูกขังมาแล้ว 970 วัน (2 ปี 8 เดือน) · คดีถึงที่สุด"><td class="nm">พรชัย วิมลศุภวงศ์</td><td class="sn">12 ปี + 2 ปี</td><td class="dy"><span class="db"><i style="width:22.6%;background:var(--uv)"></i></span>970 วัน</td><td class="st fin">ถึงที่สุด</td></tr><tr title="ทิวากร · ม.112 · โทษ 6 ปี · ถูกขังมาแล้ว 838 วัน (2 ปี 3 เดือน) · คดีถึงที่สุด"><td class="nm">ทิวากร</td><td class="sn">6 ปี</td><td class="dy"><span class="db"><i style="width:19.6%;background:var(--uv)"></i></span>838 วัน</td><td class="st fin">ถึงที่สุด</td></tr><tr title="“จินนี่” · ม.112 + ละเมิดอำนาจศาล · โทษ รวม 2 ปี 12 เดือน · ถูกขังมาแล้ว 684 วัน (1 ปี 10 เดือน) · คดีถึงที่สุด"><td class="nm">“จินนี่”</td><td class="sn">รวม 2 ปี 12 เดือน</td><td class="dy"><span class="db"><i style="width:16.0%;background:var(--uv)"></i></span>684 วัน</td><td class="st fin">ถึงที่สุด</td></tr><tr title="“จิรวัฒน์” · ม.112 · โทษ 6 ปี · ถูกขังมาแล้ว 529 วัน (1 ปี 5 เดือน) · คดีถึงที่สุด"><td class="nm">“จิรวัฒน์”</td><td class="sn">6 ปี</td><td class="dy"><span class="db"><i style="width:12.3%;background:var(--uv)"></i></span>529 วัน</td><td class="st fin">ถึงที่สุด</td></tr><tr title="“ไผ่” จตุภัทร์ · ม.112 · โทษ 2 ปี 12 เดือน · ถูกขังมาแล้ว 453 วัน (1 ปี 2 เดือน) · คดีถึงที่สุด"><td class="nm">“ไผ่” จตุภัทร์</td><td class="sn">2 ปี 12 เดือน</td><td class="dy"><span class="db"><i style="width:10.6%;background:var(--uv)"></i></span>453 วัน</td><td class="st fin">ถึงที่สุด</td></tr><tr title="“ครูใหญ่” อรรถพล · ม.112 (2 คดี) · โทษ 2 ปี + 3 ปี · ถูกขังมาแล้ว 453 วัน (1 ปี 2 เดือน) · คดีถึงที่สุด"><td class="nm">“ครูใหญ่” อรรถพล</td><td class="sn">2 ปี + 3 ปี</td><td class="dy"><span class="db"><i style="width:10.6%;background:var(--uv)"></i></span>453 วัน</td><td class="st fin">ถึงที่สุด*</td></tr><tr title="“บอส” ฉัตรมงคล · ม.112 · โทษ 2 ปี · ถูกขังมาแล้ว 438 วัน (1 ปี 2 เดือน) · คดีถึงที่สุด"><td class="nm">“บอส” ฉัตรมงคล</td><td class="sn">2 ปี</td><td class="dy"><span class="db"><i style="width:10.2%;background:var(--uv)"></i></span>438 วัน</td><td class="st fin">ถึงที่สุด</td></tr><tr title="นัฏฐพล · ม.112 · โทษ 1 ปี 6 เดือน · ถูกขังมาแล้ว 357 วัน (11 เดือน) · คดีถึงที่สุด"><td class="nm">นัฏฐพล</td><td class="sn">1 ปี 6 เดือน</td><td class="dy"><span class="db"><i style="width:8.3%;background:var(--uv)"></i></span>357 วัน</td><td class="st fin">ถึงที่สุด</td></tr><tr title="“วุฒิภัทร” · ม.112 · โทษ 3 ปี 4 เดือน · ถูกขังมาแล้ว 285 วัน (9 เดือน) · คดีถึงที่สุด"><td class="nm">“วุฒิภัทร”</td><td class="sn">3 ปี 4 เดือน</td><td class="dy"><span class="db"><i style="width:6.7%;background:var(--uv)"></i></span>285 วัน</td><td class="st fin">ถึงที่สุด</td></tr><tr title="“สิงโต” · ม.112 · โทษ 1 ปี 6 เดือน · ถูกขังมาแล้ว 284 วัน (9 เดือน) · คดีถึงที่สุด"><td class="nm">“สิงโต”</td><td class="sn">1 ปี 6 เดือน</td><td class="dy"><span class="db"><i style="width:6.6%;background:var(--uv)"></i></span>284 วัน</td><td class="st fin">ถึงที่สุด</td></tr><tr title="อติรุจ · ม.112 · โทษ 1 ปี 8 เดือน · ถูกขังมาแล้ว 138 วัน (4 เดือน) · คดีถึงที่สุด"><td class="nm">อติรุจ</td><td class="sn">1 ปี 8 เดือน</td><td class="dy"><span class="db"><i style="width:3.2%;background:var(--uv)"></i></span>138 วัน</td><td class="st fin">ถึงที่สุด</td></tr><tr title="“พีระ” · ม.112 · โทษ 2 ปี · ถูกขังมาแล้ว 104 วัน (3 เดือน) · คดีถึงที่สุด"><td class="nm">“พีระ”</td><td class="sn">2 ปี</td><td class="dy"><span class="db"><i style="width:2.4%;background:var(--uv)"></i></span>104 วัน</td><td class="st fin">ถึงที่สุด</td></tr><tr title="“โด่ง” ประสงค์ · ม.112 · โทษ 2 ปี 12 เดือน · ถูกขังมาแล้ว 96 วัน (3 เดือน) · คดีถึงที่สุด"><td class="nm">“โด่ง” ประสงค์</td><td class="sn">2 ปี 12 เดือน</td><td class="dy"><span class="db"><i style="width:2.2%;background:var(--uv)"></i></span>96 วัน</td><td class="st fin">ถึงที่สุด</td></tr><tr title="“ไจโกะ” · ม.112 · โทษ 2 ปี · ถูกขังมาแล้ว 46 วัน (1 เดือน) · คดีถึงที่สุด"><td class="nm">“ไจโกะ”</td><td class="sn">2 ปี</td><td class="dy"><span class="db"><i style="width:2.0%;background:var(--uv)"></i></span>46 วัน</td><td class="st fin">ถึงที่สุด</td></tr><tr title="พิมชนก · ม.112 · โทษ 2 ปี · ถูกขังมาแล้ว 11 วัน () · คดีถึงที่สุด"><td class="nm">พิมชนก</td><td class="sn">2 ปี</td><td class="dy"><span class="db"><i style="width:2.0%;background:var(--uv)"></i></span>11 วัน</td><td class="st fin">ถึงที่สุด</td></tr></tbody></table></div>
+<div class="c2"><table class="pt2"><thead><tr class="sg"><th colspan="4">ตารางที่ 1.4 คดี ม.112 ระหว่างต่อสู้คดี · 11 คน</th></tr><tr><th>ชื่อ</th><th>โทษ</th><th>ถูกขังมาแล้ว</th><th>ชั้นคดี</th></tr></thead><tbody><tr title="“เก็ท” โสภณ · ม.112 (4 คดี) · โทษ รวม 10 ปี · ถูกขังมาแล้ว 1,194 วัน (3 ปี 3 เดือน) · ระหว่างอุทธรณ์"><td class="nm">“เก็ท” โสภณ</td><td class="sn">รวม 10 ปี</td><td class="dy"><span class="db"><i style="width:27.9%;background:var(--uv)"></i></span>1,194 วัน</td><td class="st">อุทธรณ์</td></tr><tr title="อานนท์ นำภา · ม.112 (12 คดี) · โทษ 30 ปี 53 เดือน 20 วัน · ถูกขังมาแล้ว 1,161 วัน (3 ปี 2 เดือน) · ระหว่างอุทธรณ์"><td class="nm">อานนท์ นำภา</td><td class="sn">30 ปี 53 เดือน 20 วัน</td><td class="dy"><span class="db"><i style="width:27.1%;background:var(--uv)"></i></span>1,161 วัน</td><td class="st">อุทธรณ์</td></tr><tr title="อัฐสิษฎ · ม.112 · โทษ 2 ปี 12 เดือน · ถูกขังมาแล้ว 1,006 วัน (2 ปี 9 เดือน) · ระหว่างฎีกา"><td class="nm">อัฐสิษฎ</td><td class="sn">2 ปี 12 เดือน</td><td class="dy"><span class="db"><i style="width:23.5%;background:var(--uv)"></i></span>1,006 วัน</td><td class="st">ฎีกา</td></tr><tr title="“มานี” เงินตา · ม.112 + ละเมิดอำนาจศาล · โทษ 3 ปี 6 เดือน (+6 เดือน) · ถูกขังมาแล้ว 865 วัน (2 ปี 4 เดือน) · ระหว่างอุทธรณ์"><td class="nm">“มานี” เงินตา</td><td class="sn">3 ปี 6 เดือน (+6 เดือน)</td><td class="dy"><span class="db"><i style="width:20.2%;background:var(--uv)"></i></span>865 วัน</td><td class="st">อุทธรณ์</td></tr><tr title="“ขุนแผน” เชน · ม.112 · โทษ 3 ปี 6 เดือน · ถูกขังมาแล้ว 865 วัน (2 ปี 4 เดือน) · ระหว่างอุทธรณ์"><td class="nm">“ขุนแผน” เชน</td><td class="sn">3 ปี 6 เดือน</td><td class="dy"><span class="db"><i style="width:20.2%;background:var(--uv)"></i></span>865 วัน</td><td class="st">อุทธรณ์</td></tr><tr title="“อาย” กันต์ฤทัย · ม.112 (2 คดี) · โทษ รวม 10 ปี 60 เดือน · ถูกขังมาแล้ว 825 วัน (2 ปี 3 เดือน) · ระหว่างอุทธรณ์"><td class="nm">“อาย” กันต์ฤทัย</td><td class="sn">รวม 10 ปี 60 เดือน</td><td class="dy"><span class="db"><i style="width:19.3%;background:var(--uv)"></i></span>825 วัน</td><td class="st">อุทธรณ์</td></tr><tr title="“แอมป์” ณวรรษ · ม.112 + ชุมนุม · โทษ ยังไม่มีคำพิพากษา · ถูกขังมาแล้ว 721 วัน (1 ปี 11 เดือน) · ระหว่างพิจารณา"><td class="nm">“แอมป์” ณวรรษ</td><td class="sn">ยังไม่มีคำพิพากษา</td><td class="dy"><span class="db"><i style="width:16.8%;background:var(--uv)"></i></span>721 วัน</td><td class="st">ชั้นต้น</td></tr><tr title="“ภราดร” · ม.112 · โทษ 3 ปี (ชั้นต้น) · ถูกขังมาแล้ว 308 วัน (10 เดือน) · ระหว่างอุทธรณ์"><td class="nm">“ภราดร”</td><td class="sn">3 ปี (ชั้นต้น)</td><td class="dy"><span class="db"><i style="width:7.2%;background:var(--uv)"></i></span>308 วัน</td><td class="st">อุทธรณ์</td></tr><tr title="“ฟ้า” พรหมศร · ม.112 · โทษ 2 ปี 10 เดือน · ถูกขังมาแล้ว 266 วัน (8 เดือน) · ระหว่างฎีกา"><td class="nm">“ฟ้า” พรหมศร</td><td class="sn">2 ปี 10 เดือน</td><td class="dy"><span class="db"><i style="width:6.2%;background:var(--uv)"></i></span>266 วัน</td><td class="st">ฎีกา</td></tr><tr title="“ตี้” วรรณวลี · ม.112 · โทษ 2 ปี 8 เดือน · ถูกขังมาแล้ว 31 วัน (1 เดือน) · ระหว่างอุทธรณ์"><td class="nm">“ตี้” วรรณวลี</td><td class="sn">2 ปี 8 เดือน</td><td class="dy"><span class="db"><i style="width:2.0%;background:var(--uv)"></i></span>31 วัน</td><td class="st">อุทธรณ์</td></tr><tr title="“บอย” พงศธรณ์ · ม.112 · โทษ 2 ปี 8 เดือน · ถูกขังมาแล้ว 31 วัน (1 เดือน) · ระหว่างอุทธรณ์"><td class="nm">“บอย” พงศธรณ์</td><td class="sn">2 ปี 8 เดือน</td><td class="dy"><span class="db"><i style="width:2.0%;background:var(--uv)"></i></span>31 วัน</td><td class="st">อุทธรณ์</td></tr></tbody></table></div>
+<div class="c3"><table class="pt2"><thead><tr class="sg"><th colspan="5">ตารางที่ 1.5 คดีอื่น ๆ ระหว่างต่อสู้คดี · 12 คน</th></tr><tr><th>ชื่อ</th><th>ข้อหา</th><th>โทษ</th><th>ถูกขังมาแล้ว</th><th>ชั้นคดี</th></tr></thead><tbody><tr title="สุขสันต์ · วัตถุระเบิด/ทำร้ายเจ้าหน้าที่ · โทษ 22 ปี 2 เดือน 20 วัน · ถูกขังมาแล้ว 1,173 วัน (3 ปี 2 เดือน) · ระหว่างอุทธรณ์"><td class="nm">สุขสันต์</td><td class="lw">ระเบิด/ทำร้าย จนท.</td><td class="sn">22 ปี 2 เดือน 20 วัน</td><td class="dy"><span class="db"><i style="width:27.4%;background:#4a4f5c"></i></span>1,173 วัน</td><td class="st">อุทธรณ์</td></tr><tr title="“แบงค์” ณัฐพล · คดีชุมนุม · โทษ ยังไม่มีคำพิพากษา · ถูกขังมาแล้ว 668 วัน (1 ปี 10 เดือน) · ระหว่างพิจารณา"><td class="nm">“แบงค์” ณัฐพล</td><td class="lw">คดีชุมนุม</td><td class="sn">ยังไม่มีคำพิพากษา</td><td class="dy"><span class="db"><i style="width:15.6%;background:#4a4f5c"></i></span>668 วัน</td><td class="st">ชั้นต้น</td></tr><tr title="“วิจิตร” · พ.ร.บ.คอมพิวเตอร์ · โทษ 10 ปี · ถูกขังมาแล้ว 622 วัน (1 ปี 8 เดือน) · ระหว่างอุทธรณ์"><td class="nm">“วิจิตร”</td><td class="lw">พ.ร.บ.คอมพิวเตอร์</td><td class="sn">10 ปี</td><td class="dy"><span class="db"><i style="width:14.5%;background:#4a4f5c"></i></span>622 วัน</td><td class="st">อุทธรณ์</td></tr><tr title="ณัฐสุต · วัตถุระเบิด (#ม็อบ16มกรา64) · โทษ 33 ปี 4 เดือน · ถูกขังมาแล้ว 461 วัน (1 ปี 3 เดือน) · ระหว่างฎีกา"><td class="nm">ณัฐสุต</td><td class="lw">ระเบิด #ม็อบ16มกรา64</td><td class="sn">33 ปี 4 เดือน</td><td class="dy"><span class="db"><i style="width:10.8%;background:#4a4f5c"></i></span>461 วัน</td><td class="st">ฎีกา</td></tr><tr title="พรชัย · วัตถุระเบิด (#ม็อบ16มกรา64) · โทษ 33 ปี 4 เดือน · ถูกขังมาแล้ว 461 วัน (1 ปี 3 เดือน) · ระหว่างฎีกา"><td class="nm">พรชัย</td><td class="lw">ระเบิด #ม็อบ16มกรา64</td><td class="sn">33 ปี 4 เดือน</td><td class="dy"><span class="db"><i style="width:10.8%;background:#4a4f5c"></i></span>461 วัน</td><td class="st">ฎีกา</td></tr><tr title="วีรยุทธ · วัตถุระเบิด (#ม็อบ16มกรา64) · โทษ 33 ปี 4 เดือน · ถูกขังมาแล้ว 461 วัน (1 ปี 3 เดือน) · ระหว่างฎีกา"><td class="nm">วีรยุทธ</td><td class="lw">ระเบิด #ม็อบ16มกรา64</td><td class="sn">33 ปี 4 เดือน</td><td class="dy"><span class="db"><i style="width:10.8%;background:#4a4f5c"></i></span>461 วัน</td><td class="st">ฎีกา</td></tr><tr title="เอกชัย หงส์กังวาน · ม.110 · โทษ 21 ปี 4 เดือน · ถูกขังมาแล้ว 451 วัน (1 ปี 2 เดือน) · ระหว่างฎีกา"><td class="nm">เอกชัย หงส์กังวาน</td><td class="lw">ม.110</td><td class="sn">21 ปี 4 เดือน</td><td class="dy"><span class="db"><i style="width:10.5%;background:#F5A400"></i></span>451 วัน</td><td class="st">ฎีกา</td></tr><tr title="บุญเกื้อหนุน · ม.110 · โทษ 16 ปี · ถูกขังมาแล้ว 451 วัน (1 ปี 2 เดือน) · ระหว่างฎีกา"><td class="nm">บุญเกื้อหนุน</td><td class="lw">ม.110</td><td class="sn">16 ปี</td><td class="dy"><span class="db"><i style="width:10.5%;background:#F5A400"></i></span>451 วัน</td><td class="st">ฎีกา</td></tr><tr title="สุรนาถ · ม.110 · โทษ 16 ปี · ถูกขังมาแล้ว 451 วัน (1 ปี 2 เดือน) · ระหว่างฎีกา"><td class="nm">สุรนาถ</td><td class="lw">ม.110</td><td class="sn">16 ปี</td><td class="dy"><span class="db"><i style="width:10.5%;background:#F5A400"></i></span>451 วัน</td><td class="st">ฎีกา</td></tr><tr title="ภาณุภัทร · ม.110 · โทษ 16 ปี · ถูกขังมาแล้ว 451 วัน (1 ปี 2 เดือน) · ระหว่างฎีกา"><td class="nm">ภาณุภัทร</td><td class="lw">ม.110</td><td class="sn">16 ปี</td><td class="dy"><span class="db"><i style="width:10.5%;background:#F5A400"></i></span>451 วัน</td><td class="st">ฎีกา</td></tr><tr title="ชนาธิป · ม.110 · โทษ 16 ปี · ถูกขังมาแล้ว 451 วัน (1 ปี 2 เดือน) · ระหว่างฎีกา"><td class="nm">ชนาธิป</td><td class="lw">ม.110</td><td class="sn">16 ปี</td><td class="dy"><span class="db"><i style="width:10.5%;background:#F5A400"></i></span>451 วัน</td><td class="st">ฎีกา</td></tr><tr title="ชัยรัตน์ · คดีการเมืองอื่น · โทษ ยังไม่มีคำพิพากษา · ถูกขังมาแล้ว 31 วัน (1 เดือน) · ชั้นสอบสวน"><td class="nm">ชัยรัตน์</td><td class="lw">คดีการเมืองอื่น</td><td class="sn">ยังไม่มีคำพิพากษา</td><td class="dy"><span class="db"><i style="width:2.0%;background:#4a4f5c"></i></span>31 วัน</td><td class="st">สอบสวน</td></tr></tbody></table><table class="pt2"><thead><tr class="sg"><th colspan="5">ตารางที่ 1.6 คดีอื่น ๆ ที่คดีถึงที่สุด · 6 คน</th></tr><tr><th>ชื่อ</th><th>ข้อหา</th><th>โทษ</th><th>ถูกขังมาแล้ว</th><th>ชั้นคดี</th></tr></thead><tbody><tr title="ยุทธนา · วัตถุระเบิด · โทษ 34 ปี 4 เดือน · ถูกขังมาแล้ว 4,285 วัน (11 ปี 9 เดือน) · คดีถึงที่สุด"><td class="nm">ยุทธนา</td><td class="lw">วัตถุระเบิด</td><td class="sn">34 ปี 4 เดือน</td><td class="dy"><span class="db"><i style="width:100.0%;background:#4a4f5c"></i></span>4,285 วัน</td><td class="st fin">ถึงที่สุด</td></tr><tr title="มหาหิน · วัตถุระเบิด · โทษ 34 ปี 4 เดือน · ถูกขังมาแล้ว 4,285 วัน (11 ปี 9 เดือน) · คดีถึงที่สุด"><td class="nm">มหาหิน</td><td class="lw">วัตถุระเบิด</td><td class="sn">34 ปี 4 เดือน</td><td class="dy"><span class="db"><i style="width:100.0%;background:#4a4f5c"></i></span>4,285 วัน</td><td class="st fin">ถึงที่สุด</td></tr><tr title="กฤษดา · วัตถุระเบิด · โทษ จำคุกตลอดชีวิต · ถูกขังมาแล้ว 2,908 วัน (7 ปี 11 เดือน) · คดีถึงที่สุด"><td class="nm">กฤษดา</td><td class="lw">วัตถุระเบิด</td><td class="sn">จำคุกตลอดชีวิต</td><td class="dy"><span class="db"><i style="width:67.9%;background:#4a4f5c"></i></span>2,908 วัน</td><td class="st fin">ถึงที่สุด</td></tr><tr title="ไพฑูรย์ · วัตถุระเบิด (2 คดี) · โทษ 8 ปี + 33 ปี 12 เดือน · ถูกขังมาแล้ว 1,173 วัน (3 ปี 2 เดือน) · คดีถึงที่สุด"><td class="nm">ไพฑูรย์</td><td class="lw">วัตถุระเบิด (2 คดี)</td><td class="sn">8 ปี + 33 ปี 12 เดือน</td><td class="dy"><span class="db"><i style="width:27.4%;background:#4a4f5c"></i></span>1,173 วัน</td><td class="st fin">ถึงที่สุด*</td></tr><tr title="“เจ๋ง ดอกจิก” ยศวริศ · ชุมนุม นปช. 2553 · โทษ 5 ปี 4 เดือน · ถูกขังมาแล้ว 314 วัน (10 เดือน) · คดีถึงที่สุด"><td class="nm">“เจ๋ง ดอกจิก” ยศวริศ</td><td class="lw">ชุมนุม นปช. 2553</td><td class="sn">5 ปี 4 เดือน</td><td class="dy"><span class="db"><i style="width:7.3%;background:#4a4f5c"></i></span>314 วัน</td><td class="st fin">ถึงที่สุด</td></tr><tr title="สุข พลตื้อ · ชุมนุม นปช. 2553 · โทษ จำคุกตลอดชีวิต · ถูกขังมาแล้ว 314 วัน (10 เดือน) · คดีถึงที่สุด"><td class="nm">สุข พลตื้อ</td><td class="lw">ชุมนุม นปช. 2553</td><td class="sn">จำคุกตลอดชีวิต</td><td class="dy"><span class="db"><i style="width:7.3%;background:#4a4f5c"></i></span>314 วัน</td><td class="st fin">ถึงที่สุด</td></tr></tbody></table></div>
+</div>
+<p class="note src" style="margin:4px 0 0;font-size:10.5px">ตารางที่ 1.3–1.6 ที่มา: ศูนย์ทนายความเพื่อสิทธิมนุษยชน (2569)<br>หมายเหตุ: จำนวนวันกลุ่มต่อสู้คดีตามภาพอินโฟกราฟิก กลุ่มคดีถึงที่สุดนับจากวันที่ถูกคุมขังครั้งล่าสุดถึง 30 พ.ย. 2569 · ความยาวแท่งเทียบกับผู้ถูกขังนานที่สุด<br><span style="color:var(--ink)">* มีอีกคดีที่ยังไม่สิ้นสุด: “บัสบาส” 4 ปี 6 เดือน ระหว่างฎีกา · “ครูใหญ่” 3 ปี ระหว่างอุทธรณ์ · ไพฑูรย์ 33 ปี 12 เดือน ระหว่างอุทธรณ์</span></p>
+</section></div><div class="sfoot"><span>เสียงคนรุ่นใหม่ ยังมีที่ยืนไหม? · สิรภพ พุ่มพึ่งพุทธ</span></div></div></div>
 <div class="frame s-title"><div class="slide"><div class="sin"><header>
   <h1><span class="h1a">อนาคตไทย <span class="hn">๕๐</span> ปี</span> <span class="h1b">: คาดการณ์ประชากรไทย</span> <span class="h1c">คนรุ่นเปลี่ยน</span></h1>
-  <p class="note" style="margin-top:6px">ข้อมูลตั้งต้น: <i>จำนวนประชากรคาดประมาณเป็นรายอายุ</i> [ชุดข้อมูล], 2569 · ภาพฉาย พ.ศ. 2570–2619 คำนวณโดยผู้จัดทำ · <a href="#refs" id="toRefs">ดูรายการอ้างอิง</a></p>
-<p class="hint2">กดปุ่ม ▼ หรือลูกศรบนคีย์บอร์ดเพื่อเลื่อนดูทีละตอน</p></header></div><div class="sfoot"><span>เสียงคนรุ่นใหม่ ยังมีที่ยืนไหม? · สิรภพ พุ่มพึ่งพุทธ</span></div></div></div>
-<div class="frame s-set"><div class="slide"><div class="sin"><div class="chead"><h2>ปรับสมมติฐานของภาพฉาย</h2></div><section class="card" aria-label="ตั้งค่าสถานการณ์">
+  <p class="note" style="margin-top:6px">ข้อมูลตั้งต้น: <i>จำนวนประชากรคาดประมาณเป็นรายอายุ</i> (2569) · คาดการณ์ พ.ศ. 2570–2619<br>คำนวณโดยผู้จัดทำ</p>
+</header></div><div class="sfoot"><span>เสียงคนรุ่นใหม่ ยังมีที่ยืนไหม? · สิรภพ พุ่มพึ่งพุทธ</span></div></div></div>
+<div class="frame s-set"><div class="slide"><div class="sin"><div class="chead"><h2>ปรับสมมติฐานการคาดการณ์</h2></div><section class="card" aria-label="ตั้งค่าสถานการณ์">
   <div class="controls">
     <div class="field"><label for="geo">พื้นที่</label><select id="geo"></select></div>
     <div class="field wide"><span class="lab">สถานการณ์เจริญพันธุ์ (ภายใน 20 ปี)</span>
@@ -285,31 +389,47 @@ table th{color:var(--ink3);font-weight:700}
         <button type="button" data-p="2.1" aria-pressed="false">ระดับทดแทน 2.1</button>
       </div></div>
     <div class="field"><label for="tfr"><span>TFR<b class="ast">*</b> เป้าหมาย (ระดับประเทศ)</span> <output id="tfrO"></output></label><input id="tfr" type="range" min="0.6" max="2.4" step="0.01" value="1.36"><span class="hint" id="tfrHint"></span></div>
-    <div class="field"><label for="imp">อัตราตายลดลงต่อปี <output id="impO"></output></label><input id="imp" type="range" min="0" max="2" step="0.1" value="0.8"><span class="hint" id="impHint"></span></div>
-    <div class="field"><label for="lv">ระดับอัตราการตาย (เทียบปี 2569) <output id="lvO"></output></label><input id="lv" type="range" min="50" max="150" step="5" value="100"><span class="hint" id="lvHint"></span></div>
-    <p class="note fn"><b class="ast" style="margin-left:0">*</b> TFR (Total Fertility Rate) คืออัตราเจริญพันธุ์รวม หมายถึงจำนวนลูกเฉลี่ยที่ผู้หญิงหนึ่งคนจะมีตลอดวัยเจริญพันธุ์ (อายุ 15–49 ปี) ระดับทดแทนคือราว 2.1 คน</p>
+    <div class="field"><label for="imp">อัตราการเสียชีวิตลดลงต่อปี <output id="impO"></output></label><input id="imp" type="range" min="0" max="2" step="0.1" value="0.8"><span class="hint" id="impHint"></span></div>
+    <div class="field"><label for="lv">ระดับอัตราการเสียชีวิต (เทียบปี 2569) <output id="lvO"></output></label><input id="lv" type="range" min="50" max="150" step="5" value="100"><span class="hint" id="lvHint"></span></div>
+    <p class="note fn"><b class="ast" style="margin-left:0">*</b> TFR (Total Fertility Rate) คืออัตราเจริญพันธุ์รวม หมายถึงจำนวนลูกเฉลี่ยที่ผู้หญิงหนึ่งคนจะมีตลอดวัยเจริญพันธุ์ (อายุ 15–49 ปี) ระดับทดแทนคือราว 2.1 คน · คำนวณด้วยวิธีองค์ประกอบประชากร (cohort-component) และแบบจำลองอัตราการเสียชีวิต Gompertz–Makeham</p>
   </div>
-</section><section class="card" aria-label="เลือกปีของตัวเลขสรุป" style="padding:10px 16px"><div class="yc" data-n="2"></div></section><section class="kpis" id="kpis" aria-label="ตัวเลขสรุป"></section></div><div class="sfoot"><span>เสียงคนรุ่นใหม่ ยังมีที่ยืนไหม? · สิรภพ พุ่มพึ่งพุทธ</span></div></div></div>
+</section><section class="card" aria-label="เลือกปีของตัวเลขสรุป" style="padding:10px 16px"><div class="yc" data-n="2"></div></section><section class="kpis" id="kpis" aria-label="ตัวเลขสรุป"></section></div><div class="sfoot"><span>เสียงคนรุ่นใหม่ ยังมีที่ยืนไหม? · สิรภพ พุ่มพึ่งพุทธ</span><span class="asm"></span></div></div></div>
 <div class="frame s-c1"><div class="slide"><div class="sin"><section class="card">
-  <div class="chead"><h2 id="h1">ประชากรรวม (ล้านคน)</h2>
+  <div class="chead">
     <div class="legend"><span><i style="border-color:var(--s1)"></i>สถานการณ์ที่เลือก</span><span><i class="box" style="background:var(--band)"></i>ช่วง TFR 0.9–1.8</span></div></div>
   <p class="headline" id="sum1"></p>
   <div class="yc" data-n="4"></div>
   <div class="chart" id="c1" tabindex="0" role="img" aria-label="กราฟเส้นประชากรรวมรายปี"></div>
+  <h2 id="h1" style="font-size:16px;font-weight:700;text-align:center;margin:6px 0 0">ตารางที่ 2.1 ประชากรรวม (ล้านคน)</h2>
   <style>.dec{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:8px;margin-top:12px}.dec div{border:1px solid var(--ring);border-radius:8px;padding:6px 10px;font-size:13px;color:var(--ink2);font-variant-numeric:tabular-nums}.dec b{display:block;font-size:18px;font-weight:600}</style>
   <div class="dec" id="dec1" aria-label="การเปลี่ยนแปลงประชากรทุก 10 ปี"></div>
-</section></div><div class="sfoot"><span>เสียงคนรุ่นใหม่ ยังมีที่ยืนไหม? · สิรภพ พุ่มพึ่งพุทธ</span></div></div></div>
+</section></div><div class="sfoot"><span>เสียงคนรุ่นใหม่ ยังมีที่ยืนไหม? · สิรภพ พุ่มพึ่งพุทธ</span><span class="asm"></span></div></div></div>
+<div class="frame s-c8"><div class="slide"><div class="sin"><section class="card">
+  <div class="chead">    <div class="legend l8" aria-hidden="true">
+    <span><i style="border-color:var(--s1)"></i>เกิด</span>
+    <span><i style="border-color:var(--s2)"></i>เสียชีวิต</span>
+    <span><i class="dsh" style="border-color:var(--ink2)"></i>ค่าคาดการณ์</span>
+    <span><i class="box" style="background:var(--band)"></i>ช่วง TFR 0.9–1.8</span>
+  </div></div>
+  <div class="chart" id="c8" tabindex="0" role="img" aria-label="กราฟเส้นจำนวนการเกิดและการเสียชีวิตต่อปี แยกเป็นสองกราฟ: ข้อมูลจริง และค่าคาดการณ์"></div>
+  <div id="cap8" class="cap8"></div>
+  
+  <div class="dec" id="dec8" aria-label="สรุปการเปลี่ยนแปลงของการเกิดและการเสียชีวิต"></div>
+  <div class="row8"><p class="sum8" id="sum8"></p>
+  <p class="nb8"><span class="todo" id="bdBase"></span></p></div>
+  
+</section></div><div class="sfoot"><span>เสียงคนรุ่นใหม่ ยังมีที่ยืนไหม? · สิรภพ พุ่มพึ่งพุทธ</span><span class="asm"></span></div></div></div>
 <div class="frame s-c2"><div class="slide"><div class="sin"><section class="card">
-  <div class="chead"><h2>อัตราเพิ่มประชากรต่อปี (%)</h2>
+  <div class="chead"><h2>ตารางที่ 2.4 คาดการณ์อัตราการเพิ่มขึ้นของประชากรต่อปี (%)</h2>
     <div class="legend"><span><i style="border-color:var(--s1)"></i>สถานการณ์ที่เลือก</span><span><i class="box" style="background:var(--band)"></i>ช่วง TFR 0.9–1.8</span></div></div>
   <p class="headline" id="sum2"></p>
-  <p class="note" style="margin-bottom:4px">ต่ำกว่าเส้น 0 หมายถึงประชากรลดลงในปีนั้น (เกิด − ตาย)</p>
+  <p class="note" style="margin-bottom:4px">อัตราเพิ่ม = (เกิด − เสียชีวิต) ÷ ประชากรต้นปี · ต่ำกว่า 0 = ประชากรลดลง</p>
   <div class="yc" data-n="5"></div>
   <div class="chart" id="c2" tabindex="0" role="img" aria-label="กราฟเส้นอัตราเพิ่มประชากรรายปี"></div>
-  <div class="dec" id="dec2" aria-label="อัตราเพิ่มเฉลี่ยต่อปีในแต่ละช่วง 10 ปี"></div>
-</section></div><div class="sfoot"><span>เสียงคนรุ่นใหม่ ยังมีที่ยืนไหม? · สิรภพ พุ่มพึ่งพุทธ</span></div></div></div>
+  <div class="dec" id="dec2" aria-label="อัตราเพิ่มเฉลี่ยต่อปี ช่วง 10 ปี จำนวนเกิดและเสียชีวิต"></div>
+</section></div><div class="sfoot"><span>เสียงคนรุ่นใหม่ ยังมีที่ยืนไหม? · สิรภพ พุ่มพึ่งพุทธ</span><span class="asm"></span></div></div></div>
 <div class="frame s-c3"><div class="slide"><div class="sin"><section class="card">
-  <div class="chead"><h2>สัดส่วนประชากรตามช่วงวัย (%)</h2>
+  <div class="chead"><h2>ตารางที่ 2.5 สัดส่วนประชากรตามช่วงวัย (%)</h2>
     <div class="legend"><span><i class="box" style="background:var(--g2)"></i>0–14 ปี</span><span><i class="box" style="background:var(--g6)"></i>15–64 ปี</span><span><i class="box" style="background:var(--g1)"></i>65 ปีขึ้นไป</span></div></div>
   <div class="field" style="max-width:480px;margin-bottom:6px"><label for="yr3">เลือกปี <output id="yr3O"></output></label>
     <div style="display:flex;gap:12px;align-items:center"><button class="play" id="play3" type="button" aria-label="เล่นทีละปี"><svg viewBox="0 0 24 24"><path d="M7 4l13 8-13 8z"/></svg></button>
@@ -319,71 +439,64 @@ table th{color:var(--ink3);font-weight:700}
   <div class="agebar" id="ageBar" aria-hidden="true"><div style="background:var(--g2)"></div><div style="background:var(--g6)"></div><div style="background:var(--g1)"></div></div>
   <div class="agestats" id="ageStats"></div>
   <div class="chart" id="c3" tabindex="0" role="img" aria-label="กราฟพื้นที่สัดส่วนประชากรตามช่วงวัย"></div>
-</section></div><div class="sfoot"><span>เสียงคนรุ่นใหม่ ยังมีที่ยืนไหม? · สิรภพ พุ่มพึ่งพุทธ</span></div></div></div>
-<div class="frame s-pyr"><div class="slide"><div class="sin"><section class="card"><div class="chead"><h2>ปิรามิดประชากร <span id="pyY"></span></h2>
+</section></div><div class="sfoot"><span>เสียงคนรุ่นใหม่ ยังมีที่ยืนไหม? · สิรภพ พุ่มพึ่งพุทธ</span><span class="asm"></span></div></div></div>
+<div class="frame s-pyr"><div class="slide"><div class="sin"><section class="card"><div class="chead"><h2>ตารางที่ 2.6 ปิรามิดประชากร <span id="pyY"></span></h2>
     <div class="legend" id="pyLeg"></div></div><div class="pgrid"><div class="pl"><div class="chart" id="c4" tabindex="0" role="img" aria-label="ปิรามิดประชากรตามอายุและเพศ"></div></div><div class="pr">
   
-  <p class="note" style="margin-bottom:6px">สีแบ่งตามปีเกิด ซ้ายคือชาย ขวาคือหญิง เส้นประคือโครงสร้าง พ.ศ. 2569 เส้นดำหนาคือรอยต่อ Gen Y กับ Gen Z ลูกศรชี้ฝั่งที่เป็นเสียงข้างมากของคนอายุ 18 ปีขึ้นไป</p>
+  <p class="note pleg" style="margin-bottom:6px"><b>รายละเอียดประกอบภาพ</b><span class="ast">*</span><br>• สีแบ่งตามรุ่นของประชากร (แบ่งรุ่นตาม Dimock, 2019; McCrindle, n.d.)<br>• ซ้ายคือเพศชาย ขวาคือเพศหญิง<br>• เส้นประคือโครงสร้างประชากร พ.ศ. 2569<br>• เส้นดำหนาคือรอยต่อระหว่าง Gen Y กับ Gen Z<br>• ลูกศรชี้กลุ่มที่เป็นเสียงข้างมากของผู้มีสิทธิเลือกตั้งในปีนั้น</p>
   <div class="field" style="max-width:480px;margin-bottom:6px"><label for="yr">เลือกปี <output id="yrO"></output></label>
     <div style="display:flex;gap:12px;align-items:center"><button class="play" id="play" type="button" aria-label="เล่นทีละปี"><svg viewBox="0 0 24 24" id="playIco"><path d="M7 4l13 8-13 8z"/></svg></button>
     <input id="yr" type="range" min="0" max="50" step="1" value="0" style="flex:1;min-width:0"></div></div>
   <div class="majbox">
-    <label class="chk"><input type="checkbox" id="maj"> แสดงเส้นเสียงข้างมาก 50% ของคนอายุ 18 ปีขึ้นไป</label>
+    <label class="chk"><input type="checkbox" id="maj"> แสดงเส้นเสียงข้างมาก 50% ของผู้มีสิทธิเลือกตั้ง</label>
     <div id="majInfo" class="majinfo" hidden>
       <p id="majNow"></p>
       <p id="majCross"></p>
       <button type="button" class="btn" id="majGo"></button>
     </div>
   </div>
+  <p class="note" id="majNote" style="margin-top:6px">เส้นทึบคืออายุที่แบ่งผู้มีสิทธิเลือกตั้งเป็นสองครึ่งเท่ากัน เส้นจุดสีทองคือขอบบนของ Gen Z (เกิด พ.ศ. 2540) เมื่อเส้นจุดอยู่สูงกว่าเส้นทึบ แปลว่า Gen Z และรุ่นถัดไปเกินครึ่งแล้ว</p>
   <style>.majbox{margin:4px 0 8px;display:flex;flex-direction:column;gap:6px}.chk{display:inline-flex;gap:8px;align-items:center;cursor:pointer;font-size:14px}.chk input{width:18px;height:18px;accent-color:var(--s1)}
   .majinfo{border-left:3px solid var(--ink);padding:4px 0 4px 12px;font-size:14px}.majinfo p{margin:0 0 4px}.majinfo b{font-variant-numeric:tabular-nums}
   .btn{margin-top:6px;padding:7px 14px;border-radius:8px;border:1px solid var(--axis);background:var(--surface);cursor:pointer;font:inherit;color:var(--ink)}</style>
   <style>.play{flex:none;width:44px;height:44px;border-radius:50%;border:0;background:var(--s1);color:#fff;cursor:pointer;display:grid;place-items:center}.play svg{width:18px;height:18px;fill:currentColor}</style>
   
-  <p class="note" id="majNote" style="margin-top:6px">เมื่อติ๊ก: เส้นทึบคืออายุที่แบ่งคนอายุ 18+ เป็นสองครึ่งเท่ากัน เส้นจุดสีทองคือขอบบนของ Gen Z (เกิด พ.ศ. 2540) เมื่อเส้นจุดอยู่สูงกว่าเส้นทึบ แปลว่า Gen Z และรุ่นถัดไปเกินครึ่งแล้ว</p>
-</div></div></section></div><div class="sfoot"><span>เสียงคนรุ่นใหม่ ยังมีที่ยืนไหม? · สิรภพ พุ่มพึ่งพุทธ</span></div></div></div>
+  <p class="pfn"><span class="ast">*</span> แผนภาพนี้หยิบยกเฉพาะจำนวนประชากรตามช่วงวัยที่มีสิทธิเลือกตั้ง ตามค่าประมาณอัตราการเกิดและการเสียชีวิตของประชากรในปัจจุบัน เพื่อดูว่าเมื่อใด Gen Z และรุ่นถัดไปจะกลายเป็นเสียงส่วนใหญ่ของประเทศ โดยไม่นับรวมความคิดทางการเมือง จำนวนผู้ไปใช้สิทธิเลือกตั้ง และพลวัตทางการเมืองในอนาคต</p>
+</div></div></section></div><div class="sfoot"><span>เสียงคนรุ่นใหม่ ยังมีที่ยืนไหม? · สิรภพ พุ่มพึ่งพุทธ</span><span class="asm"></span></div></div></div>
 <div class="frame s-map"><div class="slide"><div class="sin"><section class="card" id="mapsec">
 <div class="mapgrid">
     <div>
-      <div class="mapbox" id="map" role="img" aria-label="แผนที่ประเทศไทยรายจังหวัด สีตามสัดส่วน Gen Z และรุ่นถัดไปในคนอายุ 18 ปีขึ้นไป"></div>
+      <div class="mapbox" id="map" role="img" aria-label="แผนที่ประเทศไทยรายจังหวัด สีตามสัดส่วน Gen Z และรุ่นถัดไปในผู้มีสิทธิเลือกตั้ง"></div>
       <div class="mleg"><div><div class="mramp"></div><div class="mrl"><span>≤ 10%</span><span>50%</span></div></div><span><i class="box" style="display:inline-block;width:14px;height:14px;border-radius:3px;vertical-align:middle;margin-right:6px;background:var(--mx)"></i>เกิน 50% แล้ว</span></div>
     </div>
-    <div class="mr">  <div class="chead"><h2>แผนที่รายจังหวัด: Gen Z และรุ่นถัดไปเกินครึ่งของคนอายุ 18 ปีขึ้นไป</h2></div>
-  <p class="note" style="margin-bottom:4px">ใช้สมมติฐาน TFR และอัตราตายเดียวกับด้านบน แต่ละจังหวัดฉายแยกกัน ไม่รวมการย้ายถิ่นระหว่างจังหวัด ขอบเขตจังหวัดจาก <a href="https://github.com/chingchai/OpenGISData-Thailand" target="_blank" rel="noopener">OpenGISData-Thailand</a></p>
+    <div class="mr">  <div class="chead"><h2>ตารางที่ 2.7 คาดการณ์ Gen Z และรุ่นถัดไปที่เกินครึ่งของประชากรผู้มีสิทธิเลือกตั้ง</h2></div>
+  <p class="note" style="margin-bottom:4px">ใช้สมมติฐาน TFR และอัตราการเสียชีวิตเดียวกับหน้าปรับสมมติฐาน แต่ละจังหวัดคำนวณแยกกัน ไม่รวมการย้ายถิ่นระหว่างจังหวัด ขอบเขตจังหวัดจาก <a href="https://github.com/chingchai/OpenGISData-Thailand" target="_blank" rel="noopener">OpenGISData-Thailand</a> (chingchai, n.d.)</p>
   <div class="yc" data-n="7"></div>
   <div style="display:flex;flex-direction:column;gap:14px;min-width:0">
       <div class="mcount"><span class="v" id="mCnt"></span> <span class="note">จาก 77 จังหวัด เกินครึ่งแล้ว</span></div>
       <p class="note" id="mSum"></p>
-      <div><h2 style="font-size:15px">ปีสำคัญ (กดเพื่อไปที่ปีนั้น)</h2><div class="seg" id="mKey" style="margin-top:6px"></div></div>
-      <div><h2 id="mNewH" style="font-size:15px"></h2><div class="chips" id="mNew"></div></div>
-      <div><h2 style="font-size:15px">เร็วที่สุดและช้าที่สุด</h2><p class="note" id="mEnds"></p></div></div></div></section></div><div class="sfoot"><span>เสียงคนรุ่นใหม่ ยังมีที่ยืนไหม? · สิรภพ พุ่มพึ่งพุทธ</span></div></div></div>
+      <div><h2 class="mhl" style="font-size:15px">เหตุการณ์ปีสำคัญ (กดเพื่อไปที่ปีนั้น)</h2><div class="seg" id="mKey" style="margin-top:6px"></div></div>
+      <div><h2 id="mNewH" class="mhl" style="font-size:15px"></h2><div class="chips" id="mNew"></div></div>
+      <div><h2 class="mhl" style="font-size:15px">เร็วที่สุดและช้าที่สุด</h2><p class="note" id="mEnds"></p></div></div></div></section></div><div class="sfoot"><span>เสียงคนรุ่นใหม่ ยังมีที่ยืนไหม? · สิรภพ พุ่มพึ่งพุทธ</span><span class="asm"></span></div></div></div>
 <div class="frame s-vot"><div class="slide"><div class="sin"><section class="card" id="voters">
-  <div class="chead"><h2>ผู้มีอายุ 18 ปีขึ้นไป แยกตามเจเนอเรชัน (%)</h2>
+  <div class="chead"><h2>ตารางที่ 2.8 ผู้มีสิทธิเลือกตั้ง แยกตามเจเนอเรชัน (%)</h2>
     <div class="legend" id="vLeg"></div></div>
   <p class="headline" id="sumV"></p>
   <p class="note" id="sumV2" style="margin-bottom:4px"></p>
-  <p class="note" style="margin-bottom:4px">เส้นทึบคือสัดส่วนรวมของ Gen Z และรุ่นถัดไป เส้นประคือ 50% (เสียงข้างมาก)</p>
+  
   <div class="yc" data-n="6"></div>
-  <div class="chart" id="c5" tabindex="0" role="img" aria-label="กราฟพื้นที่สัดส่วนผู้มีอายุ 18 ปีขึ้นไปตามเจเนอเรชัน"></div>
-</section></div><div class="sfoot"><span>เสียงคนรุ่นใหม่ ยังมีที่ยืนไหม? · สิรภพ พุ่มพึ่งพุทธ</span></div></div></div>
+  <div class="chart" id="c5" tabindex="0" role="img" aria-label="กราฟพื้นที่สัดส่วนผู้มีสิทธิเลือกตั้งตามเจเนอเรชัน"></div>
+</section></div><div class="sfoot"><span>เสียงคนรุ่นใหม่ ยังมีที่ยืนไหม? · สิรภพ พุ่มพึ่งพุทธ</span><span class="asm"></span></div></div></div>
 <div class="frame s-tbl"><div class="slide"><div class="sin"><section class="card" id="tblsec">
-  <div class="chead"><h2>ตารางสรุปรายห้าปี</h2></div>
+  <div class="chead"><h2>ตารางที่ 2.9 สรุปการคาดการณ์ประชากรไทยรายห้าปี</h2></div>
   <p class="note" id="tblNote" style="margin-bottom:6px"></p>
   <div class="tw"><table id="tbl"></table></div>
-  <div class="tleg" aria-hidden="true"><span>น้อย</span><i class="ramp"></i><span>มาก</span><span class="sw k"></span><span>Gen Z และรุ่นถัดไปเกินครึ่งของคนอายุ 18+</span></div>
+  <div class="tleg" aria-hidden="true"><span>น้อย</span><i class="ramp"></i><span>มาก</span><span class="sw k"></span><span>Gen Z และรุ่นถัดไปเกินครึ่งของผู้มีสิทธิเลือกตั้ง</span></div>
   <button class="btn" id="copy" type="button">คัดลอกเป็น CSV (ทุกปี)</button> <span class="note" id="copyMsg" role="status"></span>
-</section></div><div class="sfoot"><span>เสียงคนรุ่นใหม่ ยังมีที่ยืนไหม? · สิรภพ พุ่มพึ่งพุทธ</span></div></div></div>
-<div class="frame s-ref"><div class="slide"><div class="sin"><section class="card refs" id="refs">
-  <h2>รายการอ้างอิง</h2>
-  <p><i>จำนวนประชากรคาดประมาณเป็นรายอายุ</i> [ชุดข้อมูล]. (2569). Government Data Catalog. สืบค้นเมื่อ 11 ธันวาคม 2569, จาก <a href="https://gdcatalog.go.th/dataset/gdpublish-0403-01-0002" target="_blank" rel="noopener">https://gdcatalog.go.th/dataset/gdpublish-0403-01-0002</a></p>
-  <p>chingchai. (ม.ป.ป.). <i>OpenGISData-Thailand</i> [ชุดข้อมูล]. GitHub. สืบค้นเมื่อ 11 ธันวาคม 2569, จาก <a href="https://github.com/chingchai/OpenGISData-Thailand" target="_blank" rel="noopener">https://github.com/chingchai/OpenGISData-Thailand</a></p>
-
-  <p>Mob Data Thailand. (ม.ป.ป.). <i>Mob Data Thailand</i> [ฐานข้อมูล]. สืบค้นเมื่อ 12 ธันวาคม 2569, จาก <a href="https://www.mobdatathailand.org/" target="_blank" rel="noopener">https://www.mobdatathailand.org/</a></p>
-  <p>ศูนย์ทนายความเพื่อสิทธิมนุษยชน. (2569). <i>สถานการณ์ผู้ต้องขังคดีการเมือง ข้อมูล ณ วันที่ 30 พฤศจิกายน 2569</i> [ภาพอินโฟกราฟิก]. สืบค้นเมื่อ 12 ธันวาคม 2569, จาก <a href="https://tlhr2014.com/archives/80978" target="_blank" rel="noopener">https://tlhr2014.com/archives/80978</a></p>
-  <p>Freedom Bridge. (ม.ป.ป.). <i>Thai political prisoners</i> [ฐานข้อมูล]. สืบค้นเมื่อ 12 ธันวาคม 2569, จาก <a href="https://freedombridge.network/thai-political-prisoners/?showall=1" target="_blank" rel="noopener">https://freedombridge.network/thai-political-prisoners/?showall=1</a></p>
-</section></div><div class="sfoot"><span>เสียงคนรุ่นใหม่ ยังมีที่ยืนไหม? · สิรภพ พุ่มพึ่งพุทธ</span></div></div></div>
+</section></div><div class="sfoot"><span>เสียงคนรุ่นใหม่ ยังมีที่ยืนไหม? · สิรภพ พุ่มพึ่งพุทธ</span><span class="asm"></span></div></div></div>
 <div class="frame s-k5"><div class="slide dk"><div class="sin"><img class="bg" src="img/protest-sign.jpg" alt="มือชูป้าย WE GOT GTA 6 BEFORE OUR FUTURE. หน้าอนุสาวรีย์ประชาธิปไตย">
 <blockquote class="bq5"><span class="qm o">“</span>มันจะไม่จบ<br>ถ้าเราไม่จบ<br><span>มันไปด้วยกัน</span><span class="qm c">”</span></blockquote><p class="pcred">ภาพโดย : กันต์ แสงทอง</p></div></div></div>
+<div class="frame s-ref"><div class="slide"><div class="sin"><section class="card refs"><h2>บรรณานุกรม</h2><p>สำนักงานสถิติแห่งชาติ. (2565). <i>รายงานสถิติรายปีประเทศไทย 2565</i> [Statistical yearbook Thailand 2022]. https://www.nso.go.th/public/e-book/Statistical-Yearbook/SYB-2022/index.html</p><p>สำนักงานสถิติแห่งชาติ. (2566). <i>รายงานสถิติรายปีประเทศไทย 2566</i> [Statistical yearbook Thailand 2023]. https://www.nso.go.th/public/e-book/Statistical-Yearbook/SYB-2023/index.html</p><p>สำนักงานสถิติแห่งชาติ. (2567). <i>รายงานสถิติรายปีประเทศไทย 2567</i> [Statistical yearbook Thailand 2024]. https://www.nso.go.th/public/e-book/Statistical-Yearbook/SYB-2024_webPage/Page_SYB_TH.html</p><p>สำนักงานสถิติแห่งชาติ. (2568). <i>รายงานสถิติรายปีประเทศไทย 2568</i> [Statistical yearbook Thailand 2025]. https://www.nso.go.th/public/e-book/Statistical-Yearbook/SYB-2025_webPage/Page_SYB_TH.html</p><p>สำนักงานสถิติแห่งชาติ. (2569). <i>รายงานสถิติรายปีประเทศไทย 2569</i> [Statistical yearbook Thailand 2026]. https://www.nso.go.th/public/e-book/Statistical-Yearbook/SYB-2026_webPage/Page_SYB_TH.html</p></section></div><div class="sfoot"><span>เสียงคนรุ่นใหม่ ยังมีที่ยืนไหม? · สิรภพ พุ่มพึ่งพุทธ</span></div></div></div>
 </div>
 <div id="rot">หมุนจอเป็นแนวนอนเพื่อดูสไลด์ให้ใหญ่ขึ้น</div><nav id="dn" aria-label="เลื่อนตอน"><button type="button" id="dup" aria-label="ตอนก่อนหน้า"><svg viewBox="0 0 24 24"><path d="M12 7l8 9H4z"/></svg></button><span id="dcount" aria-live="polite"></span><button type="button" id="ddn" aria-label="ตอนถัดไป"><svg viewBox="0 0 24 24"><path d="M12 17L4 8h16z"/></svg></button></nav><div id="ddots" role="tablist" aria-label="สารบัญตอน"></div>
 <style>
@@ -558,6 +671,7 @@ body{font-size:16px}
 .s-set .sin{justify-content:center;gap:20px}
 .s-set .kpi .v{font-size:28px}
 .s-set .kpi{padding:20px 20px}
+#kpis .kpi{position:relative;padding-top:62px}#kpis .kpi .em{position:absolute;top:18px;left:20px;font-size:28px;line-height:1}
 #rot{display:none}
 @media (orientation:portrait) and (max-width:700px){#rot{display:block;position:fixed;left:0;right:0;top:0;z-index:30;background:var(--ink);color:#fff;font-size:13px;padding:8px 12px;text-align:center}}
 
@@ -565,7 +679,7 @@ body{font-size:16px}
 <script>
 (function(){
 var deck=document.getElementById('deck'),frames=[].slice.call(document.querySelectorAll('.frame')),cur=0;
-var names=['เสียงคนรุ่นใหม่ ยังมีที่ยืนไหม?','ให้มันจบที่รุ่นเรา','การชุมนุมปี 2563','สถิติการชุมนุม','ผู้ต้องขังคดีการเมือง','อนาคตไทย 50 ปี','ตั้งค่าสถานการณ์','ประชากรรวม','อัตราเพิ่ม','สัดส่วนตามช่วงวัย','ปิรามิดประชากร','แผนที่รายจังหวัด','ผู้มีอายุ 18+ ตามเจเนอเรชัน','ตารางสรุป','รายการอ้างอิง','มันจะไม่จบ ถ้าเราไม่จบ'];
+var names=['เสียงคนรุ่นใหม่ ยังมีที่ยืนไหม?','ให้มันจบที่รุ่นเรา','การชุมนุมปี 2563','สถิติการชุมนุม','ผู้ต้องขังคดีการเมือง','อนาคตไทย 50 ปี','ตั้งค่าสถานการณ์','ประชากรรวม','อัตราเพิ่ม','เกิดและเสียชีวิต','สัดส่วนตามช่วงวัย','ปิรามิดประชากร','แผนที่รายจังหวัด','ผู้มีสิทธิเลือกตั้ง ตามเจเนอเรชัน','ตารางสรุป','มันจะไม่จบ ถ้าเราไม่จบ','บรรณานุกรม'];
 function fit(){var s=Math.min(innerWidth/1280,innerHeight/720);document.documentElement.style.setProperty('--s',s);}
 fit();window.addEventListener('resize',fit);
 function go(i){i=Math.max(0,Math.min(frames.length-1,i));deck.scrollTo({top:frames[i].offsetTop,behavior:'smooth'});}
@@ -621,6 +735,7 @@ function project(m0,f0,o){ // o:{target,imp,mig,tYears}
     var cum=0,med=0,prev=0;for(var a=0;a<96;a++){cum+=m[a]+f[a];if(cum/tot>=0.5){med=a+(0.5*tot-prev)/(m[a]+f[a]);break;}prev=cum;}
     var tfr=t0+(o.target-t0)*Math.min(1,t/o.tYears),fb=0;for(var a=15;a<50;a++)fb+=f[a]*W[a];
     var births=fb*tfr,deaths=0;for(var a=0;a<96;a++)deaths+=m[a]*(1-pm[a])+f[a]*(1-pf[a]);
+    deaths+=births*(1-SRB*Math.exp(-0.5*haz(P.M,0.25)*k)-(1-SRB)*Math.exp(-0.5*haz(P.F,0.25)*k)); /* infants born and dying within the year */
     out.push({t:t,yr:YEAR0+t,total:tot,a014:a014,a1564:a1564,a65:a65,median:med,tfr:tfr,births:births,deaths:deaths,mig:o.mig,
       e0m:e0(mum),e0f:e0(muf),m:Float64Array.from(m),f:Float64Array.from(f)});
     var nm=new Float64Array(96),nf=new Float64Array(96);
@@ -671,10 +786,20 @@ function run(target){
   var t0=tfr0(geo.m,geo.f),tg=t0*(T/T0nat);
   return project(geo.m,geo.f,{target:tg,imp:state.imp/100,mig:0,lv:state.lv/100,tYears:20});
 }
+
+function updAsm(){try{
+  var last=R[R.length-1],k=(state.lv/100)*Math.exp(-state.imp/100*(last.yr-R[0].yr));
+  var s=function(a,f){return a.map(function(v){return v*f;});};
+  var m0=e0(s(MU.M,state.lv/100)),f0=e0(s(MU.F,state.lv/100)),m1=e0(s(MU.M,k)),f1=e0(s(MU.F,k));
+  var b0=(m0+f0)/2,b1=(m1+f1)/2,inc=(b1/b0-1)*100;
+  var tf=state.mode==='hold'?'อัตราการเกิด TFR '+fm(R[0].tfr,2):'อัตราการเกิด TFR '+fm(R[0].tfr,2)+'→'+fm(R[Math.min(20,R.length-1)].tfr,2)+' ใน 20 ปี';
+  var t='* เนื้อหานี้ตั้งอยู่บนสมมติฐานค่าคงที่: '+tf+' · อัตราการเสียชีวิตลดลงปีละ '+fm(state.imp,1)+'% · อายุคาดเฉลี่ยยืนยาวขึ้น '+fm(inc,1)+'% (ช '+fm(m0,1)+'→'+fm(m1,1)+' / ญ '+fm(f0,1)+'→'+fm(f1,1)+' ปี ใน พ.ศ. '+last.yr+')';
+  document.querySelectorAll('.asm').forEach(function(e){e.textContent=t;});
+}catch(err){console.warn(err);}}
 function compute(){
   var T=state.mode==='hold'?null:state.tfr;
   R=run(T);LO=run(0.9);HI=run(1.8);[R,LO,HI].forEach(function(S){S.forEach(function(r){r.gen=genAdults(r);});});
-  render();
+  render();updAsm();
 }
 
 /* ---------- chart infra ---------- */
@@ -726,8 +851,8 @@ function decG(sx,sy,g){var s='';for(var i=0;i<=N;i+=10){var v=g[i],col=v<0?'var(
   s+=endDot(x,y,col)+'<text x="'+x.toFixed(1)+'" y="'+(v<0?y+20:y-12).toFixed(1)+'" text-anchor="'+(i===0?'start':i===N?'end':'middle')+'" style="fill:'+col+';font-weight:700;paint-order:stroke;stroke:var(--surface);stroke-width:4px">'+(v>=0?'+':'−')+fm(Math.abs(v),2)+'%</text>';}return s;}
 function drawDec2(){var el=$('dec2');if(!el)return;el.textContent='';for(var i=10;i<=N;i+=10){var a=R[i-10],b=R[i],p=(Math.pow(b.total/a.total,0.1)-1)*100,d=document.createElement('div'),v=document.createElement('b');
   var bi=0,de=0;for(var j=i-10;j<i;j++){bi+=R[j].births;de+=R[j].deaths;}
-  v.textContent=(p>=0?'+':'−')+fm(Math.abs(p),2)+'% ต่อปี';v.style.color=p<0?'var(--bad)':'var(--good)';d.appendChild(document.createTextNode('พ.ศ. '+a.yr+'–'+b.yr));d.appendChild(v);
-  [['👶 เกิดรวม ',bi],['💀 ตายรวม ',de]].forEach(function(x){var s=document.createElement('span');s.style.display='block';s.textContent=x[0]+mil(x[1])+' ล้านคน (เฉลี่ยปีละ '+thn(x[1]/10)+'คน)';d.appendChild(s);});el.appendChild(d);}}
+  v.textContent=(p>=0?'+':'−')+fm(Math.abs(p),2)+'%';v.style.color=p<0?'var(--bad)':'var(--good)';d.appendChild(document.createTextNode('พ.ศ. '+a.yr+'–'+b.yr));d.appendChild(v);
+  [['👶 เกิด ',bi],['💀 เสียชีวิต ',de]].forEach(function(x){var s=document.createElement('span');s.className='dl';s.textContent=x[0]+mil(x[1])+' ล้าน · ปีละ '+thn(x[1]/10).trim();d.appendChild(s);});el.appendChild(d);}}
 function endDot(x,y,col){return '<circle cx="'+x.toFixed(1)+'" cy="'+y.toFixed(1)+'" r="4.5" fill="'+col+'" stroke="var(--surface)" stroke-width="2"/>';}
 
 /* ---------- renderers ---------- */
@@ -739,16 +864,16 @@ function render(){
   var chg=(last.total/first.total-1)*100,sh65=last.a65/last.total*100,sh65a=first.a65/first.total*100;
   drawKpis();
   var k=[['ประชากร '+YEAR0,mil(first.total)+' ล้านคน','ข้อมูลตั้งต้น'],
-    ['จุดสูงสุด',mil(peak.total)+' ล้านคน','พ.ศ. '+peak.yr],
+    (function(){var lo=R.reduce(function(b,x){return x.total<b.total?x:b;},R[0]);return ['คาดการณ์ประชากรต่ำสุด',mil(lo.total)+' ล้านคน','ในปี พ.ศ. '+lo.yr+(lo.yr===R[R.length-1].yr?' (ปีสุดท้ายที่คาดการณ์)':'')];})(),
     ['ประชากร '+last.yr,mil(last.total)+' ล้านคน',(chg>=0?'+':'−')+fm(Math.abs(chg),1)+'% จาก '+YEAR0],
     ['อายุ 65 ปีขึ้นไป '+last.yr,fm(sh65,1)+'%','จาก '+fm(sh65a,1)+'% ใน '+YEAR0],
     ['อายุกลางของประชากร '+last.yr,fm(last.median,1)+' ปี','จาก '+fm(first.median,1)+' ปี ใน '+YEAR0]];
   var cy=crossYear(R,'ad');
-  k.unshift(['Gen Z+ เกินครึ่งของคนอายุ 18+',cy?'พ.ศ. '+cy:'ไม่ถึงภายใน '+last.yr,cy?'ค.ศ. '+(cy-543)+' · ตอนนี้ '+fm(zPlus(first.gen.ad)/first.gen.T*100,1)+'%':'ตอนนี้ '+fm(zPlus(first.gen.ad)/first.gen.T*100,1)+'%']);
+  k.unshift(['Gen Z+ เกินครึ่งของผู้มีสิทธิเลือกตั้ง',cy?'พ.ศ. '+cy:'ไม่ถึงภายใน '+last.yr,cy?'ค.ศ. '+(cy-543)+' · ตอนนี้ '+fm(zPlus(first.gen.ad)/first.gen.T*100,1)+'%':'ตอนนี้ '+fm(zPlus(first.gen.ad)/first.gen.T*100,1)+'%']);
   if(false)k.forEach(function(x){var d=document.createElement('div');d.className='kpi';['l','v','d'].forEach(function(c,j){var e=document.createElement('div');e.className=c;e.textContent=x[j];d.appendChild(e);});kp.appendChild(d);});
-  var peakTxt=peak.t===0?'ประชากรเริ่มลดลงตั้งแต่ปีแรก':peak.t===N?'ประชากรยังเพิ่มขึ้นตลอดช่วงที่ฉาย':'ประชากรถึงจุดสูงสุดราว พ.ศ. '+peak.yr+' ที่ '+mil(peak.total)+' ล้านคน';
+  var peakTxt=peak.t===0?'ประชากรเริ่มลดลงตั้งแต่ปีแรก':peak.t===N?'ประชากรยังเพิ่มขึ้นตลอดช่วงที่คาดการณ์':'ประชากรถึงจุดสูงสุดราว พ.ศ. '+peak.yr+' ที่ '+mil(peak.total)+' ล้านคน';
   $('sum1').textContent=peakTxt+' แล้ว'+(peak.t===N?'':'ลดเหลือ '+mil(last.total)+' ล้านคนใน พ.ศ. '+last.yr+' ('+(chg>=0?'+':'−')+fm(Math.abs(chg),1)+'% จากปัจจุบัน)')+' เมื่อ TFR '+(state.mode==='hold'?'คงที่ที่ '+fm(R[0].tfr,2):'ไปที่ '+fm(R[20].tfr,2))+' (พื้นที่นี้: '+geo.n+')';
-  if(peak.t===N)$('sum1').textContent='ประชากรยังเพิ่มขึ้นตลอดช่วงที่ฉาย ถึง '+mil(last.total)+' ล้านคนใน พ.ศ. '+last.yr+' (พื้นที่นี้: '+geo.n+')';
+  if(peak.t===N)$('sum1').textContent='ประชากรยังเพิ่มขึ้นตลอดช่วงที่คาดการณ์ ถึง '+mil(last.total)+' ล้านคนใน พ.ศ. '+last.yr+' (พื้นที่นี้: '+geo.n+')';
   if(peak.t===0&&false)$('sum1').textContent='';
 
   drawXY($('c1'),{h:380,yMin:mn*0.97,yMax:mx*1.02,yFmt:function(v){return fm(v,v<10?1:0);},
@@ -759,7 +884,7 @@ function render(){
   var gall=g.concat(gl,gh),gmn=Math.min.apply(null,gall.concat([0])),gmx=Math.max.apply(null,gall.concat([0]));
   drawXY($('c2'),{h:290,yMin:gmn-0.1,yMax:gmx+0.1,yFmt:function(v){return fm(v,1);},
     marks:function(sx,sy){var z=sy(0);return '<path d="'+bandPath(sx,sy,gl,gh)+'" fill="var(--band)"/><line class="ref" x1="'+sx(0)+'" x2="'+sx(N)+'" y1="'+z+'" y2="'+z+'"/><text x="'+(sx(N))+'" y="'+(z-6)+'" text-anchor="end">0% = ประชากรคงที่</text><path d="'+path(sx,sy,g)+'" fill="none" stroke="var(--s1)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>'+decG(sx,sy,g);},
-    tip:function(i){var r=R[i];return {title:be(r.yr),rows:[{label:'อัตราเพิ่ม',value:(r.g>=0?'+':'−')+fm(Math.abs(r.g),2)+'%',color:'var(--s1)'},{label:'เกิด',value:fm(r.births/r.total*1000,1)+' ต่อพันคน'},{label:'ตาย',value:fm(r.deaths/r.total*1000,1)+' ต่อพันคน'},{label:'ผู้เกิดทั้งปี',value:thn(r.births)+'คน'},{label:'ผู้เสียชีวิตทั้งปี',value:thn(r.deaths)+'คน'},{label:'TFR',value:fm(r.tfr,2)}]};}});
+    tip:function(i){var r=R[i];return {title:be(r.yr),rows:[{label:'อัตราเพิ่ม',value:(r.g>=0?'+':'−')+fm(Math.abs(r.g),2)+'%',color:'var(--s1)'},{label:'เกิด',value:fm(r.births/r.total*1000,1)+' ต่อพันคน'},{label:'เสียชีวิต',value:fm(r.deaths/r.total*1000,1)+' ต่อพันคน'},{label:'ผู้เกิดทั้งปี',value:thn(r.births)+'คน'},{label:'ผู้เสียชีวิตทั้งปี',value:thn(r.deaths)+'คน'},{label:'TFR',value:fm(r.tfr,2)}]};}});
 
   var s014=R.map(function(r){return r.a014/r.total*100;}),s65=R.map(function(r){return r.a65/r.total*100;}),s1564=R.map(function(r){return r.a1564/r.total*100;});
   drawXY($('c3'),{h:400,yMin:0,yMax:100,yFmt:function(v){return fm(v)+'%';},
@@ -773,8 +898,8 @@ function render(){
     tip:function(i){var r=R[i];return {title:be(r.yr),rows:[{label:'0–14 ปี',value:fm(s014[i],1)+'%',color:'var(--g2)'},{label:'15–64 ปี',value:fm(s1564[i],1)+'%',color:'var(--g6)'},{label:'65 ปีขึ้นไป',value:fm(s65[i],1)+'%',color:'var(--g1)'},{label:'ภาระพึ่งพิง',value:fm((r.a014+r.a65)/r.a1564*100,0)+' ต่อ 100'},{label:'ผู้สูงอายุต่อเด็ก',value:fm(r.a65/r.a014*100,0)+' ต่อ 100'},{label:'อายุกลางของประชากร',value:fm(r.median,1)+' ปี'},{label:'อายุคาดเฉลี่ย ช/ญ',value:fm(r.e0m,1)+' / '+fm(r.e0f,1)}]};}});
 
   var neg=-1;for(var i2=0;i2<=N;i2++){if(R[i2].g<0){neg=i2;break;}}var gmin=Math.min.apply(null,g),gminY=R[g.indexOf(gmin)].yr;
-  $('sum2').textContent=(neg<0?'อัตราเพิ่มยังเป็นบวกตลอดช่วงที่ฉาย':neg===0?'ประชากรลดลงตั้งแต่ปีแรก':'อัตราเพิ่มเริ่มติดลบตั้งแต่ พ.ศ. '+R[neg].yr)+(gmin<0?' และลดลงเร็วที่สุด '+fm(Math.abs(gmin),2)+'% ต่อปี ใน พ.ศ. '+gminY:'')+' (พื้นที่นี้: '+geo.n+')';
-  drawDec();drawDec2();
+  $('sum2').textContent=(neg<0?'อัตราเพิ่มเป็นบวกตลอดช่วงคาดการณ์':neg===0?'ประชากรลดลงตั้งแต่ปีแรก':'อัตราเพิ่มติดลบตั้งแต่ พ.ศ. '+R[neg].yr)+(gmin<0?' ต่ำสุด −'+fm(Math.abs(gmin),2)+'% ใน พ.ศ. '+gminY:'')+' ('+geo.n+')';
+  drawDec();drawDec2();drawBD();
   drawPyramid();
   drawVoters();
   drawAgeNow();
@@ -783,17 +908,110 @@ function render(){
   drawTable();
 }
 
+
+/* ---------- births & deaths: actual (NSO SYB 2569) + projection ---------- */
+var BDA={reg:{2563:[587368,501438],2564:[544570,563650],2565:[502107,595965],2566:[517934,565992],2567:[462240,571646],2568:[416574,559684]}}; /* ทะเบียนราษฎร์ ตาราง 1.16 สสช. ฉบับ 2565-2569 ต่อเป็นชุดเดียว */
+function natSet(){if(geo===nat)return {R:R,LO:LO,HI:HI};var f=function(T){var t0=tfr0(nat.m,nat.f);return project(nat.m,nat.f,{target:t0*(T===null?1:T/T0nat),imp:state.imp/100,mig:0,lv:state.lv/100,tYears:20});};return {R:f(state.mode==='hold'?null:state.tfr),LO:f(0.9),HI:f(1.8)};}
+function drawBD(){
+  var root=$('c8');if(!root)return;
+  var NS=natSet(),R=NS.R,LO=NS.LO,HI=NS.HI;
+  var C1='var(--s1)',C2='var(--s2)',HALO='paint-order:stroke;stroke:var(--surface);stroke-width:4px';
+  var GAP=14,W0=Math.max(320,root.clientWidth),WA=Math.floor((W0-GAP)*0.38),WB=W0-GAP-WA,H=300;
+  root.textContent='';root.style.display='flex';root.style.gap=GAP+'px';
+  var cap=$('cap8');if(cap){cap.style.gap=GAP+'px';
+    cap.innerHTML='<div style="flex:0 0 '+WA+'px;width:'+WA+'px"><b>ที่มา:</b> ผู้เขียนจัดทำจากข้อมูลทะเบียนราษฎร์ของกรมการปกครอง ในรายงานสถิติรายปีประเทศไทย พ.ศ. 2565–2569 (สำนักงานสถิติแห่งชาติ, 2565, 2566, 2567, 2568, 2569) แสดงถึงจำนวนการเกิดและเสียชีวิตของประชากรไทย พ.ศ. 2563–2568</div>'+
+    '<div style="flex:0 0 '+WB+'px;width:'+WB+'px"><b>ที่มา:</b> ผู้เขียนคาดการณ์จากจำนวนประชากรคาดประมาณรายอายุและเพศ พ.ศ. '+YEAR0+' ของสำนักงานสถิติแห่งชาติ (สำนักงานสถิติแห่งชาติ, 2569) แสดงถึงจำนวนการเกิดและเสียชีวิตของประชากรไทยในอีก '+N+' ปี หรือระหว่าง พ.ศ. '+(YEAR0+1)+'–'+(YEAR0+N)+'</div>';}
+  function mk(w){var d=document.createElement('div');d.className='bdp';d.tabIndex=0;d.style.cssText='position:relative;min-width:0;flex:0 0 '+w+'px;width:'+w+'px;touch-action:pan-y';root.appendChild(d);return d;}
+  function line(sx,sy,pts,col,w,dash){return '<path d="'+pts.map(function(p,i){return (i?'L':'M')+sx(p[0]).toFixed(1)+' '+sy(p[1]).toFixed(1);}).join('')+'" fill="none" stroke="'+col+'" stroke-width="'+w+'"'+(dash?' stroke-dasharray="'+dash+'"':'')+' stroke-linejoin="round" stroke-linecap="round"/>';}
+  function series(o,k){return Object.keys(o).map(Number).sort().map(function(yy){return [yy,o[yy][k]];});}
+  function frame(W,m,vals,title,sub){
+    var iw=W-m.l-m.r,ih=H-m.t-m.b,mn=Math.min.apply(null,vals),mx=Math.max.apply(null,vals),ticks=niceTicks(mn*0.9,mx*1.05,5),lo=ticks[0],hi=ticks[ticks.length-1];
+    var sy=function(v){return m.t+ih*(1-(v-lo)/(hi-lo));};
+    var s='<svg viewBox="0 0 '+W+' '+H+'" width="'+W+'" height="'+H+'" aria-hidden="true"><text x="2" y="22" style="font-weight:700;fill:var(--ink);font-size:21px">'+title+'</text><text x="2" y="44" style="font-size:13px">'+sub+'</text>';
+    ticks.forEach(function(v){s+='<line class="gl" x1="'+m.l+'" x2="'+(W-m.r)+'" y1="'+sy(v)+'" y2="'+sy(v)+'"/><text x="'+(m.l-8)+'" y="'+(sy(v)+4)+'" text-anchor="end">'+fm(v/1e5,Number.isInteger(v/1e5)?0:1)+'</text>';});
+    s+='<text transform="translate(12 '+(m.t+ih/2).toFixed(1)+') rotate(-90)" text-anchor="middle" style="font-weight:600">หน่วย: แสนคน</text>';
+    s+='<line class="ax" x1="'+m.l+'" x2="'+(W-m.r)+'" y1="'+sy(lo)+'" y2="'+sy(lo)+'"/>';
+    return {s:s,sy:sy,iw:iw,ih:ih};
+  }
+  function wire(host,svgEl,W,m,Ya,Yb,sx,inv,info,yearsOK){
+    var tip=mkTip(host),cross=svgEl.querySelector('.cross'),cur=-1;
+    function show(yy,px){yy=Math.max(Ya,Math.min(Yb,yy));cur=yy;var x=sx(yy);cross.setAttribute('x1',x);cross.setAttribute('x2',x);cross.style.display='';setTip(host,tip,0,px===null?x:px,info(yy));}
+    function hide(){cross.style.display='none';tip.style.display='none';}
+    function ev(e){var rc=svgEl.getBoundingClientRect(),x=(e.clientX-rc.left)*(W/rc.width);show(inv(x),x);}
+    host.onpointermove=ev;host.onpointerdown=ev;host.onpointerleave=hide;host.onblur=hide;
+    host.onkeydown=function(e){if(e.key==='ArrowRight'){show((cur<0?Ya-1:cur)+1,null);e.preventDefault();}else if(e.key==='ArrowLeft'){show((cur<0?Yb+1:cur)-1,null);e.preventDefault();}else if(e.key==='Escape')hide();};
+  }
+  /* ---- left: actual data ---- */
+  (function(){
+    var host=mk(WA),W=WA,m={l:46,r:30,t:58,b:30},Ya=2563,Yb=2568,iw=W-m.l-m.r;
+    var vals=[];for(var k in BDA.reg){vals.push(BDA.reg[k][0],BDA.reg[k][1]);}
+    var F=frame(W,m,vals,'ตารางที่ 2.2 จำนวนการเกิดและเสียชีวิตจริง','พ.ศ. 2563–2568'),sy=F.sy;
+    var sx=function(y){return m.l+iw*(y-(Ya-0.5))/(Yb-Ya+1);};
+    var inv=function(x){return Math.round((Ya-0.5)+(x-m.l)/iw*(Yb-Ya+1));};
+    var s=F.s;
+    for(var y=Ya;y<=Yb;y++)s+='<text x="'+sx(y)+'" y="'+(H-8)+'" text-anchor="middle" style="font-size:11px">'+y+'</text>';
+    s+=line(sx,sy,series(BDA.reg,0),C1,2.5)+line(sx,sy,series(BDA.reg,1),C2,2.5);
+    Object.keys(BDA.reg).forEach(function(yy){[[0,C1],[1,C2]].forEach(function(c){
+      s+='<circle cx="'+sx(+yy).toFixed(1)+'" cy="'+sy(BDA.reg[yy][c[0]]).toFixed(1)+'" r="4.5" fill="'+c[1]+'" stroke="var(--surface)" stroke-width="2"/>';});});
+    function lab(yy,v,above,col){var x=sx(yy),an=yy==2568?'start':'middle',dx=yy==2568?-4:0;return '<text x="'+(x+dx).toFixed(1)+'" y="'+(sy(v)+(above?-10:17)).toFixed(1)+'" text-anchor="'+an+'" style="font-size:10.5px;fill:'+col+';font-weight:700;'+HALO+'">'+fm(v)+'</text>';}
+    Object.keys(BDA.reg).forEach(function(yy){var bv=BDA.reg[yy][0],dv=BDA.reg[yy][1];s+=lab(+yy,bv,bv>dv,C1)+lab(+yy,dv,dv>=bv,C2);});
+    s+='<line class="cross" y1="'+m.t+'" y2="'+(m.t+F.ih)+'" x1="0" x2="0" style="display:none"/></svg>';
+    host.innerHTML=s;
+    function info(yy){var rows=[];
+      if(BDA.reg[yy])rows.push({label:'เกิด',value:fm(BDA.reg[yy][0])+' คน',color:C1},{label:'เสียชีวิต',value:fm(BDA.reg[yy][1])+' คน',color:C2});
+      return {title:'พ.ศ. '+yy+' (ค.ศ. '+(yy-543)+')',rows:rows};}
+    wire(host,host.querySelector('svg'),W,m,Ya,Yb,sx,inv,info);
+  })();
+  /* ---- right: projection ---- */
+  (function(){
+    var host=mk(WB),W=WB,m={l:46,r:84,t:58,b:30},Ya=YEAR0,Yb=YEAR0+N,iw=W-m.l-m.r;
+    var vals=[];[R,LO,HI].forEach(function(S){S.forEach(function(r){vals.push(r.births,r.deaths);});});
+    var F=frame(W,m,vals,'ตารางที่ 2.3 คาดการณ์จำนวนการเกิดและเสียชีวิต','พ.ศ. '+Ya+'–'+Yb),sy=F.sy;
+    var sx=function(y){return m.l+iw*(y-Ya)/(Yb-Ya);};
+    var inv=function(x){return Math.round(Ya+(x-m.l)/iw*(Yb-Ya));};
+    var s=F.s;
+    for(var y=Ya;y<=Yb;y+=10)s+='<text x="'+sx(y)+'" y="'+(H-8)+'" text-anchor="middle">'+y+'</text>';
+    var up=HI.map(function(r,i){return (i?'L':'M')+sx(r.yr).toFixed(1)+' '+sy(r.births).toFixed(1);}).join('');
+    var dn=LO.map(function(r,i){var q=LO[N-i];return 'L'+sx(q.yr).toFixed(1)+' '+sy(q.births).toFixed(1);}).join('');
+    s+='<path d="'+up+dn+'Z" fill="var(--band)"/>';
+    s+=line(sx,sy,R.map(function(r){return [r.yr,r.births];}),C1,2,'6 4')+line(sx,sy,R.map(function(r){return [r.yr,r.deaths];}),C2,2,'6 4');
+    var L=R[N];
+    s+='<text x="'+(sx(Yb)+8)+'" y="'+(sy(L.births)+4)+'" style="fill:'+C1+';font-weight:700">เกิด '+fm(L.births/1e5,1)+'</text><text x="'+(sx(Yb)+8)+'" y="'+(sy(L.deaths)+4)+'" style="fill:'+C2+';font-weight:700">เสียชีวิต '+fm(L.deaths/1e5,1)+'</text>';
+    var F0=R[0];
+    s+='<text x="'+(sx(Ya)+2)+'" y="'+(sy(F0.births)-9)+'" style="fill:'+C1+';font-weight:700;'+HALO+'">'+fm(F0.births/1e5,1)+'</text><text x="'+(sx(Ya)+2)+'" y="'+(sy(F0.deaths)+17)+'" style="fill:'+C2+';font-weight:700;'+HALO+'">'+fm(F0.deaths/1e5,1)+'</text>';
+    s+='<line class="cross" y1="'+m.t+'" y2="'+(m.t+F.ih)+'" x1="0" x2="0" style="display:none"/></svg>';
+    host.innerHTML=s;
+    function info(yy){var i=yy-YEAR0,r=R[i];return {title:'พ.ศ. '+yy+' (ค.ศ. '+(yy-543)+')',rows:[{label:'คาดการณ์ เกิด',value:fm(r.births)+' คน',color:C1},{label:'ช่วง TFR 0.9–1.8',value:thn(LO[i].births)+'–'+thn(HI[i].births)+'คน'},{label:'คาดการณ์ เสียชีวิต',value:fm(r.deaths)+' คน',color:C2}]};}
+    wire(host,host.querySelector('svg'),W,m,Ya,Yb,sx,inv,info);
+  })();
+  /* headline + cards */
+  var last=R[N],m0=BDA.reg[2563],m1=BDA.reg[2568],g0=BDA.reg[2567],g1=BDA.reg[2568];
+  function pc(x,y){var p=(y/x-1)*100;return (p>=0?'+':'−')+fm(Math.abs(p),1)+'%';}
+  var fy=Object.keys(BDA.reg).map(Number).sort().filter(function(y){return BDA.reg[y][1]>BDA.reg[y][0];})[0];
+  var yrs=Object.keys(BDA.reg).map(Number).sort(),allAfter=yrs.filter(function(y){return y>=fy;}).every(function(y){return BDA.reg[y][1]>BDA.reg[y][0];});
+  $('sum8').textContent='ข้อมูลจากทะเบียนราษฎร์ชี้ว่า จำนวนการเกิดลดลงอย่างต่อเนื่องจาก '+fm(m0[0])+' คน ใน พ.ศ. 2563 เหลือ '+fm(m1[0])+' คน ใน พ.ศ. 2568 (ลดลงร้อยละ '+fm(Math.abs((m1[0]/m0[0]-1)*100),1)+') ขณะที่จำนวนการเสียชีวิตเพิ่มขึ้นจาก '+fm(m0[1])+' คน เป็น '+fm(m1[1])+' คน (เพิ่มขึ้นร้อยละ '+fm((m1[1]/m0[1]-1)*100,1)+') ส่งผลให้นับตั้งแต่ พ.ศ. '+fy+' จำนวนการเสียชีวิตสูงกว่าจำนวนการเกิด'+(allAfter?'ทุกปี':'')+' ทั้งนี้ ค่าคาดการณ์ตามสมมติฐานที่เลือกระบุว่า ใน พ.ศ. '+last.yr+' จะมีจำนวนการเกิดประมาณ '+thn(last.births)+'คน และจำนวนการเสียชีวิตประมาณ '+thn(last.deaths)+'คน';
+  var cards=[['จำนวนการเกิด พ.ศ. 2563 → 2568',pc(m0[0],m1[0]),fm(m0[0])+' → '+fm(m1[0])+' คน',m1[0]<m0[0]],
+    ['จำนวนการเสียชีวิต พ.ศ. 2563 → 2568',pc(m0[1],m1[1]),fm(m0[1])+' → '+fm(m1[1])+' คน',m1[1]>m0[1]],
+    ['ปีแรกที่จำนวนเสียชีวิตสูงกว่าจำนวนเกิด','พ.ศ. '+fy,'สูงกว่า '+fm(BDA.reg[fy][1]-BDA.reg[fy][0])+' คน',null],
+    ['จำนวนการเกิด พ.ศ. 2567 → 2568',pc(g0[0],g1[0]),fm(g0[0])+' → '+fm(g1[0])+' คน',g1[0]<g0[0]],
+    ['จำนวนการเสียชีวิต พ.ศ. 2567 → 2568',pc(g0[1],g1[1]),fm(g0[1])+' → '+fm(g1[1])+' คน',g1[1]>g0[1]]];
+  $('bdBase').textContent='หมายเหตุ: ค่าคาดการณ์ใน พ.ศ. 2569 สูงกว่าค่าจริงใน พ.ศ. 2568 เนื่องจากฐานประชากรตั้งต้นของแบบจำลอง ('+fm(R[0].total/1e6,1)+' ล้านคน) สูงกว่าประชากรตามทะเบียนราษฎร์ พ.ศ. 2568 (65.8 ล้านคน; ตาราง 1.3 ใน สำนักงานสถิติแห่งชาติ, 2569) (จำนวนการเกิดที่คาดการณ์ประมาณ '+thn(R[0].births)+'คน เทียบกับค่าจริง '+fm(BDA.reg[2568][0])+' คน) จึงควรตีความในเชิงแนวโน้ม มิใช่เปรียบเทียบระดับโดยตรง';
+  var el=$('dec8');el.textContent='';
+  cards.forEach(function(c){var d=document.createElement('div'),v=document.createElement('b');v.textContent=c[1];if(c[3]!==null)v.style.color=c[3]?'var(--bad)':'var(--good)';
+    var l=document.createElement('span'),t=document.createElement('span');l.className='l';l.textContent=c[0];t.className='d';t.textContent=c[2];d.appendChild(l);d.appendChild(v);d.appendChild(t);el.appendChild(d);});
+}
 function drawKpis(){
   var r=R[state.yr],first=R[0],last=R[N],peak=R.reduce(function(b,x){return x.total>b.total?x:b;},R[0]),cy=crossYear(R,'ad'),sh=zPlus(r.gen.ad)/r.gen.T*100,ch=(r.total/first.total-1)*100;
   if($('yr2O'))$('yr2O').textContent='พ.ศ. '+r.yr;
-  var k=[['Gen Z+ เกินครึ่งของคนอายุ 18+',cy?'พ.ศ. '+cy:'ไม่ถึงภายใน '+last.yr,'พ.ศ. '+r.yr+': '+fm(sh,1)+'%'+(cy?' · เกินครึ่ง ค.ศ. '+(cy-543):'')],
-    ['ประชากร พ.ศ. '+r.yr,mil(r.total)+' ล้านคน',state.yr===0?'ข้อมูลตั้งต้น':(ch>=0?'+':'−')+fm(Math.abs(ch),1)+'% จาก '+YEAR0],
-    ['จุดสูงสุด',mil(peak.total)+' ล้านคน','พ.ศ. '+peak.yr],
-    ['อัตราเพิ่ม พ.ศ. '+r.yr,(r.g>=0?'+':'−')+fm(Math.abs(r.g),2)+'%','เกิด '+thn(r.births)+'คน · ตาย '+thn(r.deaths)+'คน'],
-    ['อายุ 65 ปีขึ้นไป '+r.yr,fm(r.a65/r.total*100,1)+'%','จาก '+fm(first.a65/first.total*100,1)+'% ใน '+YEAR0],
-    ['อายุกลางของประชากร '+r.yr,fm(r.median,1)+' ปี','ครึ่งหนึ่งอายุน้อยกว่านี้ · จาก '+fm(first.median,1)+' ปี ใน '+YEAR0]];
+  var k=[['Gen Z และรุ่นถัดไป\nเกินครึ่งของ\nผู้มีสิทธิเลือกตั้ง',cy?'พ.ศ. '+cy:'ไม่ถึงภายใน '+last.yr,state.yr===0?'ปัจจุบันมีเพียง '+fm(sh,1)+'%':'พ.ศ. '+r.yr+': '+fm(sh,1)+'%'],
+    ['ประชากร พ.ศ. '+r.yr,mil(r.total)+' ล้านคน',state.yr===0?'':(ch>=0?'+':'−')+fm(Math.abs(ch),1)+'% จาก '+YEAR0],
+    (function(){var lo=R.reduce(function(b,x){return x.total<b.total?x:b;},R[0]);return ['คาดการณ์ประชากรต่ำสุด',mil(lo.total)+' ล้านคน','ในปี พ.ศ. '+lo.yr+(lo.yr===R[R.length-1].yr?' (ปีสุดท้ายที่คาดการณ์)':'')];})(),
+    (function(){var x=R.filter(function(q){return q.deaths>q.births;})[0];return x?['ปีแรกที่ผู้เสียชีวิต\nมากกว่าผู้เกิด','พ.ศ. '+x.yr,'เสียชีวิตเกินเกิด '+thn(x.deaths-x.births)+'คน'+(R.every(function(q){return q.yr<x.yr||q.deaths>q.births;})?'\nจากนั้นเป็นแบบนี้ทุกปี':'')]:['ปีแรกที่ผู้เสียชีวิต\nมากกว่าผู้เกิด','ไม่เกิดขึ้น','ภายใน พ.ศ. '+R[R.length-1].yr];})(),
+    ['อายุ 65 ปีขึ้นไป พ.ศ. '+r.yr,fm(r.a65/r.total*100,1)+'%',state.yr===0?'คาดการณ์ปี '+last.yr+': '+fm(last.a65/last.total*100,1)+'%':'จาก '+fm(first.a65/first.total*100,1)+'% ใน '+YEAR0],
+    ['อายุกลางของประชากร พ.ศ. '+r.yr,fm(r.median,1)+' ปี',state.yr===0?'ครึ่งหนึ่งอายุน้อยกว่านี้\nคาดการณ์ปี '+last.yr+': '+fm(last.median,1)+' ปี':'ครึ่งหนึ่งอายุน้อยกว่านี้ · จาก '+fm(first.median,1)+' ปี ใน '+YEAR0]];
   var kp=$('kpis');kp.textContent='';
-  k.forEach(function(x){var d=document.createElement('div');d.className='kpi';['l','v','d'].forEach(function(c,j){var e=document.createElement('div');e.className=c;e.textContent=x[j];d.appendChild(e);});kp.appendChild(d);});
+  var EM=['🗳️','👥','📉','⚖️','👴','⏳'];
+  k.forEach(function(x,ki){var d=document.createElement('div');d.className='kpi';['l','v','d'].forEach(function(c,j){var e=document.createElement('div');e.className=c;e.textContent=x[j];d.appendChild(e);});if(EM[ki]){var em=document.createElement('span');em.className='em';em.setAttribute('aria-hidden','true');em.textContent=EM[ki];d.appendChild(em);}kp.appendChild(d);});
 }
 function markYears(){['c1','c2','c3','c5'].forEach(function(id){var h=$(id),l=h.querySelector('.yrm');if(l&&h._sx){var x=h._sx(state.yr);l.setAttribute('x1',x);l.setAttribute('x2',x);}});}
 var timer=null,ICO_P='<path d="M7 4l13 8-13 8z"/>',ICO_S='<path d="M6 4h4v16H6zM14 4h4v16h-4z"/>';
@@ -803,7 +1021,7 @@ function drawAgeNow(){var r=R[state.yr],t=r.total,v=[r.a014/t*100,r.a1564/t*100,
   for(var i=0;i<3;i++){bar[i].style.flexGrow=v[i];bar[i].textContent=v[i]>=7?fm(v[i],1)+'%':'';}
   $('yr3O').textContent='พ.ศ. '+r.yr;$('yr3').value=state.yr;
   var st=$('ageStats');st.textContent='';
-  [['0–14 ปี',fm(v[0],1)+'% · '+mil(r.a014)+' ล้าน'],['15–64 ปี',fm(v[1],1)+'% · '+mil(r.a1564)+' ล้าน'],['65 ปีขึ้นไป',fm(v[2],1)+'% · '+mil(r.a65)+' ล้าน'],['ภาระพึ่งพิง',fm((r.a014+r.a65)/r.a1564*100,0)+' ต่อวัยทำงาน 100 คน'],['ผู้สูงอายุต่อเด็ก 100 คน',fm(r.a65/r.a014*100,0)]].forEach(function(x){
+  [['0–14 ปี',fm(v[0],1)+'% · '+mil(r.a014)+' ล้าน'],['15–64 ปี',fm(v[1],1)+'% · '+mil(r.a1564)+' ล้าน'],['65 ปีขึ้นไป',fm(v[2],1)+'% · '+mil(r.a65)+' ล้าน']].forEach(function(x){
     var sp=document.createElement('span');sp.appendChild(document.createTextNode(x[0]+' '));var b=document.createElement('b');b.textContent=x[1];sp.appendChild(b);st.appendChild(sp);});}
 function buildYC(){Array.prototype.forEach.call(document.querySelectorAll('.yc'),function(h){var n=h.dataset.n;
   h.className='ycw';h.innerHTML='<div class="field"><label for="yr'+n+'">เลือกปี <output id="yr'+n+'O"></output></label><div style="display:flex;gap:12px;align-items:center"><button class="play" id="play'+n+'" type="button" aria-label="เล่นทีละปี"><svg viewBox="0 0 24 24"><path d="M7 4l13 8-13 8z"/></svg></button><input id="yr'+n+'" type="range" min="0" max="50" step="1" value="0" style="flex:1;min-width:0"></div></div><div class="ro" id="ro'+n+'"></div>';
@@ -813,9 +1031,9 @@ function roSet(n,items){var el=$('ro'+n);if(!el)return;el.textContent='';$('yr'+
 function sgn(v,d){return (v>=0?'+':'−')+fm(Math.abs(v),d);}
 function drawRO(){var i=state.yr,r=R[i],f=R[0];
   roSet(4,[['ประชากร',mil(r.total)+' ล้านคน'],['เทียบ 2569',sgn((r.total/f.total-1)*100,1)+'%'],['ช่วง TFR 0.9–1.8',mil(LO[i].total)+'–'+mil(HI[i].total)+' ล้าน'],['ชาย / หญิง',mil(sum(r.m,0,96))+' / '+mil(sum(r.f,0,96))+' ล้าน']]);
-  roSet(5,[['อัตราเพิ่ม',sgn(r.g,2)+'%'],['เกิด',thn(r.births)+'คน'],['ตาย',thn(r.deaths)+'คน'],['เกิดลบตาย',(r.births>=r.deaths?'+':'−')+thn(Math.abs(r.births-r.deaths))+'คน'],['TFR',fm(r.tfr,2)]]);
+  roSet(5,[]); /* readout removed: cards below + chart carry the numbers */
   var G=r.gen,z=zPlus(G.ad);
-  roSet(6,[['Gen Z+ ในคนอายุ 18+',fm(z/G.T*100,1)+'% · '+mil(z)+' ล้าน'],['Gen Z',fm(G.ad[ZI]/G.T*100,1)+'%'],['Gen Y',fm(G.ad[3]/G.T*100,1)+'%'],['Gen X',fm(G.ad[2]/G.T*100,1)+'%'],['คนอายุ 18+',mil(G.T)+' ล้าน']]);
+  roSet(6,[['Gen Z+ ในผู้มีสิทธิเลือกตั้ง',fm(z/G.T*100,1)+'% · '+mil(z)+' ล้าน'],['Gen Z',fm(G.ad[ZI]/G.T*100,1)+'%'],['Gen Y',fm(G.ad[3]/G.T*100,1)+'%'],['Gen X',fm(G.ad[2]/G.T*100,1)+'%'],['ผู้มีสิทธิเลือกตั้ง',mil(G.T)+' ล้าน']]);
   markDots();}
 function markDots(){var defs=[['c1',function(i){return R[i].total/1e6;}],['c2',function(i){return R[i].g;}],['c5',function(i){return zPlus(R[i].gen.ad)/R[i].gen.T*100;}]];
   defs.forEach(function(d){var h=$(d[0]);if(!h||!h._sx||!h._sy)return;var svg=h.querySelector('svg'),c=svg.querySelector('.yrdot');
@@ -846,13 +1064,13 @@ function drawPyramid(){
   var y18=yA(VOTE)+rowH;s+='<line class="ref" x1="'+m.l+'" x2="'+(W-m.r)+'" y1="'+y18+'" y2="'+y18+'" style="stroke:var(--ink)"/><text x="'+(m.l+44)+'" y="'+(y18-4)+'" style="fill:var(--ink);font-weight:600;paint-order:stroke;stroke:var(--surface);stroke-width:4px">อายุ 18 (เลือกตั้งได้)</text>';
   var zB=r.yr-2540;if(zB>=VOTE&&zB<95){var yB=yA(zB),zN=zPlus(r.gen.ad),zW=zN>r.gen.T/2,shB=(zW?zN:r.gen.T-zN)/r.gen.T*100;
     s+='<line x1="'+m.l+'" x2="'+(W-m.r)+'" y1="'+yB+'" y2="'+yB+'" stroke="var(--ink)" stroke-width="3"/>';
-    s+='<text x="'+cx+'" y="'+(zW?yB+17:yB-7)+'" text-anchor="middle" style="fill:var(--ink);font-weight:700;paint-order:stroke;stroke:var(--surface);stroke-width:4px">'+(zW?'▼ เสียงข้างมาก: Gen Z และรุ่นถัดไป ':'▲ เสียงข้างมาก: Gen Y ขึ้นไป ')+fm(shB,1)+'%</text>';}
+    s+='<text x="'+cx+'" y="'+(zW?yB+17:yB-7)+'" text-anchor="middle" style="fill:var(--ink);font-weight:700;paint-order:stroke;stroke:var(--surface);stroke-width:4px">'+(zW?'▼ เสียงข้างมาก: Gen Z และรุ่นถัดไป ':'▲ เสียงข้างมาก: Gen Y และรุ่นก่อนหน้า ')+fm(shB,1)+'%</text>';}
   if($('maj').checked){
     var T18=0;for(var a2=VOTE;a2<96;a2++)T18+=r.m[a2]+r.f[a2];
     var acc=0,a50=VOTE;for(a2=VOTE;a2<96;a2++){acc+=r.m[a2]+r.f[a2];if(acc>=T18/2){a50=a2;break;}}
     var y50=yA(a50);
     s+='<line x1="'+m.l+'" x2="'+(W-m.r)+'" y1="'+y50+'" y2="'+y50+'" stroke="var(--ink)" stroke-width="2.5"/>';
-    s+='<text x="'+(m.l+44)+'" y="'+(y50-5)+'" style="fill:var(--ink);font-weight:700;paint-order:stroke;stroke:var(--surface);stroke-width:4px">ครึ่งหนึ่งของคนอายุ 18+ อายุไม่เกิน '+a50+' ปี ('+fm(T18/2e6,1)+' ล้านคน)</text>';
+    s+='<text x="'+(m.l+44)+'" y="'+(y50-5)+'" style="fill:var(--ink);font-weight:700;paint-order:stroke;stroke:var(--surface);stroke-width:4px">ครึ่งหนึ่งของผู้มีสิทธิเลือกตั้ง อายุไม่เกิน '+a50+' ปี ('+fm(T18/2e6,1)+' ล้านคน)</text>';
     var zTop=r.yr-2540;if(zTop>=VOTE&&zTop<95){var yz=yA(zTop);s+='<line x1="'+m.l+'" x2="'+(W-m.r)+'" y1="'+yz+'" y2="'+yz+'" stroke="#b8860b" stroke-width="2.5" stroke-dasharray="2 3"/>';}
   }
   legend($('pyLeg'),present);
@@ -878,14 +1096,14 @@ function drawVoters(){
   var lowC=crossYear(LO,'ad'),hiC=crossYear(HI,'ad');
   var f0=R[0],z0=zPlus(f0.gen.ad),sp=$('sumV');sp.textContent='';
   function add(t,b){sp.appendChild(document.createTextNode(t));if(b){var e=document.createElement('b');e.textContent=b;sp.appendChild(e);}}
-  add('ปัจจุบัน พ.ศ. '+f0.yr+' Gen Z และรุ่นถัดไปที่อายุ 18 ปีขึ้นไป (วัยที่มีสิทธิเลือกตั้ง) มี ',fm(z0/1e6,1)+' ล้านคน');
-  add(' คิดเป็น ',fm(zp[0],1)+'%');add(' ของคนอายุ 18 ปีขึ้นไปทั้งหมด '+fm(f0.gen.T/1e6,1)+' ล้านคน ');
-  if(cy){var cR=R[cy-YEAR0],cz=zPlus(cR.gen.ad);add('ต้องใช้เวลาอีก ',(cy-YEAR0)+' ปี');add(' จึงจะเป็นเสียงข้างมาก คือใน ','พ.ศ. '+cy+' (ค.ศ. '+(cy-543)+')');add(' ตอนนั้นจะมี '+fm(cz/1e6,1)+' ล้านคน หรือ '+fm(cz/cR.gen.T*100,1)+'% ของคนอายุ 18 ปีขึ้นไป');}
+  add('ปัจจุบัน พ.ศ. '+f0.yr+' Gen Z และรุ่นถัดไปที่เป็นผู้มีสิทธิเลือกตั้ง มี ',fm(z0/1e6,1)+' ล้านคน');
+  add(' คิดเป็น ',fm(zp[0],1)+'%');add(' ของผู้มีสิทธิเลือกตั้งทั้งหมด '+fm(f0.gen.T/1e6,1)+' ล้านคน ');
+  if(cy){var cR=R[cy-YEAR0],cz=zPlus(cR.gen.ad);add('ต้องใช้เวลาอีก ',(cy-YEAR0)+' ปี');add(' จึงจะเป็นเสียงข้างมาก คือใน ','พ.ศ. '+cy+' (ค.ศ. '+(cy-543)+')');add(' ตอนนั้นจะมี '+fm(cz/1e6,1)+' ล้านคน หรือ '+fm(cz/cR.gen.T*100,1)+'% ของผู้มีสิทธิเลือกตั้ง');}
   else add('และยังไม่เป็นเสียงข้างมากภายใน พ.ศ. '+R[N].yr);
   var txt='Gen Z กลุ่มเดียว';
   txt+=''+' · Gen Z กลุ่มเดียวมีสัดส่วนสูงสุด '+fm(zMax,1)+'% ราว พ.ศ. '+zMaxY+' จึงไม่มีทางเป็นเสียงข้างมากได้ลำพัง';
-  if(lowC&&hiC&&lowC!==hiC)txt+=' · ช่วง TFR 0.9–1.8 ให้ปีที่เกินครึ่งต่างกันไม่มาก ('+Math.min(lowC,hiC)+'–'+Math.max(lowC,hiC)+') เพราะคนส่วนใหญ่ที่จะอายุ 18+ ในช่วงนั้นเกิดแล้ว';
-  else if(lowC&&lowC===hiC)txt+=' · ปีนี้แทบไม่ขึ้นกับ TFR (ช่วง 0.9–1.8 ให้ปีเดียวกัน) เพราะคนส่วนใหญ่ที่จะอายุ 18+ ในปีนั้นเกิดแล้ว';
+  if(lowC&&hiC&&lowC!==hiC)txt+=' · ช่วง TFR 0.9–1.8 ให้ปีที่เกินครึ่งต่างกันไม่มาก ('+Math.min(lowC,hiC)+'–'+Math.max(lowC,hiC)+') เพราะคนส่วนใหญ่ที่จะมีสิทธิเลือกตั้งในช่วงนั้นเกิดแล้ว';
+  else if(lowC&&lowC===hiC)txt+=' · ปีที่เกินครึ่งนี้แทบไม่ขึ้นกับ TFR (ช่วง 0.9–1.8 ให้ปีเดียวกัน) เพราะคนส่วนใหญ่ที่จะมีสิทธิเลือกตั้งในปีนั้นเกิดแล้ว';
   if(cyAll)txt+=' · หากนับประชากรทุกวัย Gen Z+ เกินครึ่งตั้งแต่ พ.ศ. '+cyAll;
   txt=txt.replace('Gen Z กลุ่มเดียว · ','');$('sumV2').textContent=txt;
   drawXY($('c5'),{h:340,yMin:0,yMax:100,yFmt:function(v){return fm(v)+'%';},
@@ -904,18 +1122,18 @@ function drawVoters(){
       return out;},
     tip:function(i){var r=R[i],rows=[{label:'Gen Z และรุ่นถัดไป',value:fm(zp[i],1)+'%'}];
       used.slice().reverse().forEach(function(g){if(r.gen.ad[g]>0)rows.push({label:GENS[g].n,value:fm(sh[i][g],1)+'% · '+fm(r.gen.ad[g]/1e6,1)+' ล้าน',color:GENS[g].c});});
-      rows.push({label:'คนอายุ 18+ ทั้งหมด',value:fm(r.gen.T/1e6,1)+' ล้าน'});
+      rows.push({label:'ผู้มีสิทธิเลือกตั้งทั้งหมด',value:fm(r.gen.T/1e6,1)+' ล้าน'});
       return {title:be(r.yr),rows:rows};}});
 }
 function updMaj(r){
   var box=$('majInfo');box.hidden=!$('maj').checked;if(box.hidden)return;
   var G=r.gen,z=zPlus(G.ad),cy=crossYear(R,'ad');
   $('majNow').textContent='';
-  var p=$('majNow');p.appendChild(document.createTextNode('พ.ศ. '+r.yr+': Gen Z และรุ่นถัดไปที่อายุ 18+ '));var b1=document.createElement('b');b1.textContent=fm(z/1e6,1)+' ล้านคน ('+fm(z/G.T*100,1)+'%)';p.appendChild(b1);
-  p.appendChild(document.createTextNode(' จากคนอายุ 18+ ทั้งหมด '+fm(G.T/1e6,1)+' ล้านคน'+(z>G.T/2?' · เกินครึ่งแล้ว':' · ต้องการอีก '+fm((G.T/2-z)/1e6,1)+' ล้านคนจึงจะถึงครึ่ง')));
+  var p=$('majNow');p.appendChild(document.createTextNode('พ.ศ. '+r.yr+': Gen Z และรุ่นถัดไปที่เป็นผู้มีสิทธิเลือกตั้ง '));var b1=document.createElement('b');b1.textContent=fm(z/1e6,1)+' ล้านคน ('+fm(z/G.T*100,1)+'%)';p.appendChild(b1);
+  p.appendChild(document.createTextNode(' จากผู้มีสิทธิเลือกตั้งทั้งหมด '+fm(G.T/1e6,1)+' ล้านคน'+(z>G.T/2?' · เกินครึ่งแล้ว':' · ต้องการอีก '+fm((G.T/2-z)/1e6,1)+' ล้านคนจึงจะถึงครึ่ง')));
   var q=$('majCross');q.textContent='';
   if(cy){var c=R[cy-YEAR0],cz=zPlus(c.gen.ad);q.appendChild(document.createTextNode('เกินครึ่งครั้งแรก: '));var b2=document.createElement('b');b2.textContent='พ.ศ. '+cy+' (ค.ศ. '+(cy-543)+')';q.appendChild(b2);
-    q.appendChild(document.createTextNode(' ตอนนั้น Gen Z+ อายุ 18+ มี '+fm(cz/1e6,2)+' ล้านคน จากคนอายุ 18+ '+fm(c.gen.T/1e6,2)+' ล้านคน ('+fm(cz/c.gen.T*100,1)+'%) ประชากรทั้งพื้นที่ '+fm(c.total/1e6,2)+' ล้านคน'));
+    q.appendChild(document.createTextNode(' ตอนนั้น Gen Z+ ผู้มีสิทธิเลือกตั้ง มี '+fm(cz/1e6,2)+' ล้านคน จากผู้มีสิทธิเลือกตั้ง '+fm(c.gen.T/1e6,2)+' ล้านคน ('+fm(cz/c.gen.T*100,1)+'%) ประชากรทั้งพื้นที่ '+fm(c.total/1e6,2)+' ล้านคน'));
     $('majGo').hidden=false;$('majGo').textContent='ไปที่ พ.ศ. '+cy;$('majGo').onclick=function(){stop();state.yr=cy-YEAR0;showYear();};}
   else{q.textContent='ไม่เกินครึ่งภายใน พ.ศ. '+R[N].yr+' ตามสมมติฐานนี้';$('majGo').hidden=true;}
 }
@@ -960,7 +1178,7 @@ function mapCompute(){if(!GEO)return;var T=state.mode==='hold'?T0nat:state.tfr;
   ks.forEach(function(k){var b=document.createElement('button');b.type='button';b.dataset.y=k[0];b.setAttribute('aria-pressed','false');b.textContent='พ.ศ. '+k[0]+' · '+k[1];b.onclick=function(){stop();state.yr=k[0]-YEAR0;showYear();};kel.appendChild(b);});
   var srt=MP.slice().sort(function(a,b){return (MRES[a.n].cy||9999)-(MRES[b.n].cy||9999)||MRES[b.n].s[0]-MRES[a.n].s[0];});
   function nm(l){return l.map(function(p){return p.n+' ('+(MRES[p.n].cy||'ไม่เกิน')+')';}).join(', ');}
-  $('mEnds').textContent='เร็วสุด: '+nm(srt.slice(0,5))+' · ช้าสุด: '+nm(srt.slice(-5).reverse());
+  $('mEnds').textContent='เร็วสุด: '+nm(srt.slice(0,5))+'\nช้าสุด: '+nm(srt.slice(-5).reverse());
   mapYear();}
 function mapYear(){if(!GEO||!MCUM.length)return;var i=state.yr,yr=YEAR0+i;
   MP.forEach(function(p){mpaths[p.n].setAttribute('fill',mcol(MRES[p.n].s[i]));});
@@ -989,7 +1207,7 @@ function mapInit(g){GEO=g;var host=$('map'),w=GEO.w,h=GEO.h;
   new MutationObserver(function(){mapColors();mapYear();}).observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});}
 function rowsFor(idxs){return idxs.map(function(i){var r=R[i];return [r.yr,mil(r.total),(r.g>=0?'+':'−')+fm(Math.abs(r.g),2),fm(r.births/1000),fm(r.deaths/1000),fm(r.a014/r.total*100,1),fm(r.a1564/r.total*100,1),fm(r.a65/r.total*100,1),fm((r.a014+r.a65)/r.a1564*100,0),fm(r.median,1),fm(zPlus(r.gen.ad)/r.gen.T*100,1),fm(r.e0m,1)+' / '+fm(r.e0f,1)];});}
 function drawTable(){
-  var idx=[];for(var i=0;i<=N;i+=5)idx.push(i);var head=['พ.ศ.','ประชากร (ล้านคน)','อัตราเพิ่ม (%)','เกิด (พันคน)','ตาย (พันคน)','0–14 ปี (%)','15–64 ปี (%)','65+ ปี (%)','ภาระพึ่งพิง (ต่อ 100)','อายุกลาง (ปี)','Gen Z+ ในคนอายุ 18+ (%)','อายุคาดเฉลี่ย ช/ญ'];
+  var idx=[];for(var i=0;i<=N;i+=5)idx.push(i);var head=['พ.ศ.','ประชากร (ล้านคน)','อัตราเพิ่ม (%)','เกิด (พันคน)','เสียชีวิต (พันคน)','0–14 ปี (%)','15–64 ปี (%)','65+ ปี (%)','ภาระพึ่งพิง (ต่อ 100)','อายุกลาง (ปี)','Gen Z+ ในผู้มีสิทธิเลือกตั้ง (%)','อายุคาดเฉลี่ย ช/ญ'];
   var t=$('tbl');if(!t)return;t.textContent='';var th=document.createElement('thead'),tr=document.createElement('tr');head.forEach(function(h){var c=document.createElement('th');c.textContent=h;tr.appendChild(c);});th.appendChild(tr);t.appendChild(th);
   var txt=rowsFor(idx);
   var raw=idx.map(function(i){var r=R[i];return [r.yr,r.total,r.g,r.births,r.deaths,r.a014/r.total*100,r.a1564/r.total*100,r.a65/r.total*100,(r.a014+r.a65)/r.a1564*100,r.median,zPlus(r.gen.ad)/r.gen.T*100,null];});
@@ -1008,7 +1226,7 @@ function drawTable(){
     tb.appendChild(tr);});
   t.appendChild(tb);
   var ex=null;for(var q=0;q<R.length;q++){if(zPlus(R[q].gen.ad)/R[q].gen.T>=.5){ex=R[q].yr;break;}}
-  var n=$('tblNote');if(n)n.textContent='สีเข้มแสดงค่ามากในแต่ละคอลัมน์ (ไล่สีแยกตามคอลัมน์) ช่องสีกรมท่าเข้มคือปีที่ Gen Z และรุ่นถัดไปเกินครึ่งของคนอายุ 18 ปีขึ้นไป'+(ex!==null?' โดยปีแรกที่เกินครึ่งคือ พ.ศ. '+ex+' (ตารางแสดงทุกห้าปี จึงเห็นช่องสีเข้มเริ่มที่ พ.ศ. '+cross+')':' ยังไม่เกินครึ่งภายในช่วงที่คาดการณ์')+' อัตราเพิ่ม: ฟ้าคือเพิ่ม ส้มคือลด';
+  var n=$('tblNote');if(n)n.textContent='ตารางที่ 2.9 ที่มา: คำนวณโดยผู้จัดทำจากแบบจำลองการคาดการณ์ตามสมมติฐานที่เลือก · สีเข้มแสดงค่ามากในแต่ละคอลัมน์ (ไล่สีแยกตามคอลัมน์) ช่องสีกรมท่าเข้มคือปีที่ Gen Z และรุ่นถัดไปเกินครึ่งของผู้มีสิทธิเลือกตั้ง'+(ex!==null?' โดยปีแรกที่เกินครึ่งคือ พ.ศ. '+ex+' (ตารางแสดงทุกห้าปี จึงเห็นช่องสีเข้มเริ่มที่ พ.ศ. '+cross+')':' ยังไม่เกินครึ่งภายในช่วงที่คาดการณ์')+' อัตราเพิ่ม: ฟ้าคือเพิ่ม ส้มคือลด';
 }
 function csv(){var all=[];for(var i=0;i<=N;i++)all.push(i);var head=['year_BE','population','growth_pct','births','deaths','pop_0_14','pop_15_64','pop_65plus','median_age','tfr','adults_18plus','genZplus_share_of_18plus'];
   var lines=[head.join(',')];R.forEach(function(r){lines.push([r.yr,Math.round(r.total),r.g.toFixed(3),Math.round(r.births),Math.round(r.deaths),Math.round(r.a014),Math.round(r.a1564),Math.round(r.a65),r.median.toFixed(2),r.tfr.toFixed(3),Math.round(r.gen.T),(zPlus(r.gen.ad)/r.gen.T*100).toFixed(2)].join(','));});return lines.join('\n');}
@@ -1016,7 +1234,7 @@ function csv(){var all=[];for(var i=0;i<=N;i++)all.push(i);var head=['year_BE','
 /* ---------- wiring ---------- */
 function syncCtl(){
   $('tfr').value=state.mode==='hold'?T0nat.toFixed(2):state.tfr;$('tfrO').textContent=fm(+$('tfr').value,2);
-  $('imp').value=state.imp;$('impO').textContent=fm(state.imp,1)+'%';$('lv').value=state.lv;$('lvO').textContent=state.lv+'%';var mm=MU.M.map(function(v){return v*state.lv/100;}),mf=MU.F.map(function(v){return v*state.lv/100;});$('lvHint').textContent=(state.lv===100?'ระดับปัจจุบัน':(state.lv<100?'ตายน้อยกว่าปัจจุบัน':'ตายมากกว่าปัจจุบัน'))+' · อายุคาดเฉลี่ยปี 2569 ช '+fm(e0(mm),1)+' / ญ '+fm(e0(mf),1)+' ปี';
+  $('imp').value=state.imp;$('impO').textContent=fm(state.imp,1)+'%';$('lv').value=state.lv;$('lvO').textContent=state.lv+'%';var mm=MU.M.map(function(v){return v*state.lv/100;}),mf=MU.F.map(function(v){return v*state.lv/100;});$('lvHint').textContent=(state.lv===100?'ระดับปัจจุบัน':(state.lv<100?'เสียชีวิตน้อยกว่าปัจจุบัน':'เสียชีวิตมากกว่าปัจจุบัน'))+' · อายุคาดเฉลี่ยปี 2569 ช '+fm(e0(mm),1)+' / ญ '+fm(e0(mf),1)+' ปี';
   document.querySelectorAll('#presets button').forEach(function(b){var p=b.dataset.p;b.setAttribute('aria-pressed',String(p==='hold'?state.mode==='hold':state.mode!=='hold'&&Math.abs(+p-state.tfr)<0.005));});
 }
 function wire(){
